@@ -244,9 +244,16 @@ if(process.argv.includes('--offline'))process.exit(fehler?1:0);
      const denied=r=>r.fulfill({status:403,contentType:'application/json',body:JSON.stringify({message:'Synthetic permission failure'})});
      const taskShape=async()=>a.s.evaluate(()=>window.__agStand().aufgaben.map(t=>[t.aufgabe,t.wer,t.zustand]).sort().join('|'));
      const before=await taskShape();
+     // 2.12.2026 (AG-MON-JOURNAL-002): Erst weiter, wenn der Aufbau fertig ist. Am Ende des Aufbaus
+     // klappt die Tafel absichtlich zu ("nach dem Verbinden: eine Zeile"). Wer vorher wieder tippt,
+     // tippt in die zuklappende Tafel. Seit zwei Journale gelesen werden, ist der Aufbau länger und
+     // der Wettlauf wurde sichtbar. `verbunden` und das Zuklappen geschehen ohne await dazwischen.
+     const fertig=()=>a.s.waitForFunction(()=>window.__agGithub.stand().verbunden);
      async function reconnect(){
+       await fertig();
        await a.s.evaluate(()=>document.getElementById('agGhAuf').open=true);
        await a.s.click('#agGhAus');await a.s.fill('#agGhToken','AGVERTRETUNG_Scheintoken_0123456789ab');await a.s.click('#agGhAn');
+       await fertig();
      }
      await a.s.route(actionsURL,denied);await reconnect();
      await a.s.waitForFunction(()=>document.getElementById('agRunStatus').textContent.includes('Status unbekannt'));
