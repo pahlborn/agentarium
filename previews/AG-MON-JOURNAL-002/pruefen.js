@@ -225,6 +225,20 @@ const stand = (s) => s.evaluate(() => {
     o = await oeffnen(b, tisch, quellen, { width: 1194, height: 834 });
     st = await stand(o.s);
     zeile('dieselbe Balllage, nichts doppelt, nichts wiederbelebt', lageText(st.liegend), liveLage);
+    /* Livepruefung 2.12.2026: Trennen und Verbinden auf DERSELBEN Seite. Dort
+       sind alle Ereignisse schon bekannt; F109 nahm sie nur in die Baelle,
+       nicht in den Zustand, und T3 (allein durch Annahme geschlossen) lag
+       wieder bei Sentinel. Eine neue Seite wie oben deckt das nicht ab. */
+    await o.s.evaluate(() => { document.getElementById('agGhAuf').open = true; });
+    await o.s.tap('#agGhAus');
+    await o.s.fill('#agGhToken', 'AGMONJOURNAL002_Scheintoken_0123456789ab');
+    await o.s.tap('#agGhAn');
+    await o.s.waitForFunction(() => window.__agGithub.stand().verbunden, null, { timeout: 30000 });
+    await o.s.waitForTimeout(800);
+    st = await stand(o.s);
+    zeile('dieselbe Seite, Trennen/Verbinden: dieselbe Balllage', lageText(st.liegend), liveLage);
+    zeile('dieselbe Seite: T3 bleibt geschlossen, T2 offen',
+          [st.liegend.some(l => l.aufgabe === 'AG-J2-T3'), st.aufgaben.some(a => a.startsWith('AG-J2-T2|argus'))].join(','), 'false,true');
 
     console.log('\nE — Archiv');
     await o.s.click('#agKopf'); await o.s.click('#agWas li[data-modus="archiv"]');

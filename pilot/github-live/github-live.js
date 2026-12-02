@@ -1219,6 +1219,17 @@
             basisBall.push({ ev: ev, recorded_at: c.created_at || '',
                              kommentar: Number(cid) || 0 });
           }
+          /* AG-MON-JOURNAL-002, Livepruefung 2.12.2026: AUCH DER ZUSTAND
+             GEHOERT ZUR VORGESCHICHTE. Bisher kamen bekannte Ereignisse nur
+             in die Baelle, nicht in `basisLeben`. Nach Trennen/Verbinden
+             auf derselben Seite fehlten damit alle Abschluesse, Regel 1
+             konnte keinen Teilball raeumen, und archibald hielt wieder
+             AG-LAUFZEIT-001-09 -- obwohl Atlas sie am 10.11. angenommen
+             hatte. Erstverbinden und Archiv zeigten es richtig. */
+          if (LEBEN[ev.kind]) {
+            basisLeben.push({ ev: ev, recorded_at: c.created_at || '',
+                              kommentar: Number(cid) || 0 });
+          }
         }
         zahl.duplikate++; vermerk('doppelt ' + ev.id); continue;
       }
