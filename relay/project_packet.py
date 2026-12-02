@@ -325,21 +325,25 @@ def ensure_unique_dispatch(driver, a, parent, head):
         raise ValueError('workflow replay history incomplete')
     if not seen_current:
         raise ValueError('current workflow not proven by platform')
-    for page in range(1, 101):
-        rows = driver.api(f'/issues/2/comments?per_page=100&page={page}')
-        if not isinstance(rows, list):
-            raise ValueError('dispatch history unavailable')
-        for row in rows:
-            if str((row.get('user') or {}).get('id')) != driver.GITHUB_ACTIONS_BOT_ID:
-                continue
-            body = row.get('body', '')
-            first = body.splitlines()[0] if isinstance(body, str) and body else ''
-            prefix = driver.MARKER_PREFIX + a['task_id'] + ':' + parent + ':'
-            if first.startswith(prefix) and any(':' + phase + ':' in first for phase in ('HOST_RECEIVED', 'RESULT_READY', 'BLOCKED')):
-                raise ValueError('task/source dispatch already recorded')
-        if len(rows) < 100:
-            return
-    raise ValueError('dispatch history incomplete')
+    # Alle Journale (journal/quellen.json), nicht nur #2: ein Auftrag, der im
+    # vollen Journal schon versandt wurde, gilt weiter als versandt.
+    for issue in driver.runtime.journal_issues():
+        for page in range(1, 101):
+            rows = driver.api(f'/issues/{issue}/comments?per_page=100&page={page}')
+            if not isinstance(rows, list):
+                raise ValueError('dispatch history unavailable')
+            for row in rows:
+                if str((row.get('user') or {}).get('id')) != driver.GITHUB_ACTIONS_BOT_ID:
+                    continue
+                body = row.get('body', '')
+                first = body.splitlines()[0] if isinstance(body, str) and body else ''
+                prefix = driver.MARKER_PREFIX + a['task_id'] + ':' + parent + ':'
+                if first.startswith(prefix) and any(':' + phase + ':' in first for phase in ('HOST_RECEIVED', 'RESULT_READY', 'BLOCKED')):
+                    raise ValueError('task/source dispatch already recorded')
+            if len(rows) < 100:
+                break
+        else:
+            raise ValueError('dispatch history incomplete')
 
 
 def prepare(driver, a, parent, head, request):
