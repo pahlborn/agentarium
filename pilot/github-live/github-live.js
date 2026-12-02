@@ -32,7 +32,23 @@
      fuer Zeichen. Einmal benannt, damit Platzhalter und Zeile nicht
      auseinanderlaufen koennen. */
   var TOKEN_SATZ = 'Token ist sicher hinterlegt und wird nicht angezeigt.';
-  var ENDPOINT = 'https://api.github.com/repos/pahlborn/agentarium/issues/2/comments?per_page=100';
+  /* ======================= DIE JOURNALE (AG-MON-JOURNAL-002) =======================
+     Issue #2 nimmt seit dem 2.12.2026 nichts mehr an: GitHub sperrt das
+     Kommentieren ab 2.500 Kommentaren (#146). Die Geschichte geht in einem
+     Folgejournal weiter. Welche Journale es gibt und welches aktiv ist, steht
+     an GENAU EINER Stelle: `journal/quellen.json` im Repository, gelesen von
+     derselben Adresse wie das Projektverzeichnis. Hier steht nur der
+     Rueckfall, falls die Datei nicht lesbar ist -- und ein Nachweis
+     (AG-MON-JOURNAL-002) haelt ihn deckungsgleich mit der Datei.
+     Gelesen wird in Reihenfolge, als EINE Geschichte; nachgefragt wird nur
+     beim letzten, dem aktiven. */
+  var JOURNALE_RUECKFALL = [2, 147];
+  var journale = JOURNALE_RUECKFALL.slice(), journalAktiv = journale[journale.length - 1];
+  var JOURNAL_URL = new URL('../../journal/quellen.json', location.href).href;
+  function endpunkt(issue) {
+    return 'https://api.github.com/repos/pahlborn/agentarium/issues/' + issue + '/comments?per_page=100';
+  }
+  var ENDPOINT = endpunkt(2);
   /* DER ORIGINALBELEG IST KEIN FELD DES SENDERS, UND ZWAR NICHT AUS
      BEQUEMLICHKEIT. Atlas verlangt den "eindeutig aufloesbaren Originalbeleg
      als eigenes Feld". Als Pflichtfeld im Vertrag kann es ihn nicht geben:
@@ -50,7 +66,10 @@
   var MARKER = '<!-- AGENTARIUM_EVENT_V1 -->';
   var SCHEMA = 'agentarium.github-event.v1';
   var LOGINS = { 'pahlborn': true, 'github-actions[bot]': true };
-  var TAKT = 2000, MAX_IDS = 5000, MAX_LOG = 20;
+  /* MAX_IDS: Kommentar- und Ereigniskennungen ueber ALLE Journale. 5000 war
+     mit #2 allein schon zur Haelfte belegt; laeuft die Menge ueber, vergisst
+     sie die aeltesten, und ein erneut gelesener Kommentar gaelte als neu. */
+  var TAKT = 2000, MAX_IDS = 50000, MAX_LOG = 20;
   var MAX_KOERPER = 65536, MAX_SEITEN = 100, MAX_TITEL = 200;
   var FELDER = ['schema', 'id', 'project_id', 'run_id', 'task_id', 'actor', 'kind',
                 'title', 'occurred_at', 'source_evidence', 'source_tool_id'];
@@ -199,7 +218,7 @@
   var token = null;                 /* NUR hier */
   var gen = 0, ctrl = null, uhr = null, laufend = false;
   var bekannte = Menge(MAX_IDS);    /* Ereignis-IDs: Basis + gezeigt, ueber Neuverbindungen */
-  var Z = { phase: 'getrennt', seite: 1, anzahl: 0, etags: {}, kommentare: Menge(MAX_IDS),
+  var Z = { phase: 'getrennt', seite: 1, anzahl: 0, etags: {}, kommentare: Menge(MAX_IDS), quelle: 2,
             schnitt: 0, schnittIso: '', intervall: TAKT, fehlerFolge: 0, nichtVor: 0,
             fehler: '', pausiert: false };
   var zahl = { anfragen: 0, n200: 0, n304: 0, basisKommentare: 0, basisMarkiert: 0,
@@ -251,6 +270,33 @@
     });
     if (!liste.length) { vermerk('Projektverzeichnis leer — alle Projekte'); return null; }
     return { liste: liste, nach: nach };
+  }
+  /* Die Journalliste. Streng geprueft: aufsteigende, eindeutige
+     Issue-Nummern, genau das letzte ist aktiv. Ist die Datei nicht lesbar
+     oder ungueltig, gilt der Rueckfall -- im Protokoll vermerkt. */
+  async function journaleLaden() {
+    var d;
+    try {
+      var r = await fetch(JOURNAL_URL, { method: 'GET', cache: 'no-store', credentials: 'omit',
+                                         redirect: 'error', referrerPolicy: 'no-referrer' });
+      if (!r.ok) throw 0;
+      d = await r.json();
+    } catch (x) { d = null; }
+    var q = d && d.schema === 'agentarium.journalquellen.v1' && Array.isArray(d.quellen) ? d.quellen : null;
+    var liste = [];
+    if (q && q.length) {
+      for (var i = 0; i < q.length; i++) {
+        var n = q[i] && q[i].issue, aktiv = q[i] && q[i].status === 'aktiv';
+        if (!(Number.isInteger(n) && n > 0 && n < 1e6) || (liste.length && n <= liste[liste.length - 1]) ||
+            aktiv !== (i === q.length - 1)) { liste = null; break; }
+        liste.push(n);
+      }
+    }
+    if (!liste || !liste.length) {
+      vermerk('Journalliste nicht lesbar — Rückfall ' + JOURNALE_RUECKFALL.map(function (n) { return '#' + n; }).join(', '));
+      liste = JOURNALE_RUECKFALL.slice();
+    }
+    journale = liste; journalAktiv = liste[liste.length - 1];
   }
   /* Was gezeigt wird: ohne Verzeichnis alles; mit Verzeichnis nur
      verzeichnete Projekte, und davon das gewaehlte oder alle. */
@@ -1157,7 +1203,7 @@
           archivAlle.push({ ev: ev, recorded_at: c.created_at || '', kommentar: Number(cid) || 0 });
           laufNameMerken(ev);
           if (ev.kind === 'handoff' || ev.kind === 'contribution' ||
-              (ev.kind === 'accepted' && ev.actor === 'peter') || ev.kind === 'aborted' || ev.kind === 'reassigned') {
+              ev.kind === 'accepted' || ev.kind === 'aborted' || ev.kind === 'reassigned') {
             basisBall.push({ ev: ev, recorded_at: c.created_at || '',
                              kommentar: Number(cid) || 0 });
           }
@@ -1189,7 +1235,7 @@
            wem welcher Ball liegt. Seit Schritt 3 dazu Peters Annahme, die
            seinen Ball wegnimmt. */
         if (ev.kind === 'handoff' || ev.kind === 'contribution' ||
-            (ev.kind === 'accepted' && ev.actor === 'peter') || ev.kind === 'aborted' || ev.kind === 'reassigned') {
+            ev.kind === 'accepted' || ev.kind === 'aborted' || ev.kind === 'reassigned') {
           basisBall.push({ ev: ev, recorded_at: c.created_at || '',
                            kommentar: Number(cid) || 0 });
         }
@@ -1214,15 +1260,17 @@
   }
 
   /* ---------------------------------------------------------- Abruf */
-  function seitenUrl(n) {
+  function seitenUrl(n, issue) {
     if (!(n >= 1 && n <= 10000 && Math.floor(n) === n)) throw fehler('Seitennummer unzulässig', 'intern');
-    return n === 1 ? ENDPOINT : ENDPOINT + '&page=' + n;
+    if (journale.indexOf(issue) < 0) throw fehler('Journal unzulässig', 'intern');
+    var ep = endpunkt(issue);
+    return n === 1 ? ep : ep + '&page=' + n;
   }
   /* Link wird nur GELESEN, nie gefolgt: Die Seitenzahl wird uebernommen,
      die Adresse immer aus ENDPOINT gebaut. GitHub nennt in Link teils
      /repositories/<id>/... statt /repos/<owner>/<name>/... -- beides wird
      als dasselbe Issue anerkannt, alles andere verworfen. */
-  function naechste(link, jetzt) {
+  function naechste(link, jetzt, issue) {
     if (!link) return 0;
     var teile = link.split(',');
     for (var i = 0; i < teile.length; i++) {
@@ -1231,8 +1279,8 @@
       var u;
       try { u = new URL(m[1]); } catch (x) { vermerk('Link unlesbar'); return 0; }
       if (u.protocol !== 'https:' || u.host !== 'api.github.com' ||
-          !(/^\/repos\/pahlborn\/agentarium\/issues\/2\/comments$/.test(u.pathname) ||
-            /^\/repositories\/\d+\/issues\/2\/comments$/.test(u.pathname)) ||
+          !(u.pathname === '/repos/pahlborn/agentarium/issues/' + issue + '/comments' ||
+            new RegExp('^/repositories/\\d+/issues/' + issue + '/comments$').test(u.pathname)) ||
           u.searchParams.get('per_page') !== '100') {
         vermerk('fremder Link verworfen'); return 0;
       }
@@ -1245,10 +1293,10 @@
   function fehler(text, art, warten) { return { text: text, art: art, warten: warten || 0 }; }
   function zahlKopf(r, n) { var v = parseInt(r.headers.get(n), 10); return isNaN(v) ? 0 : v; }
 
-  async function holen(seite, g) {
+  async function holen(seite, g, issue) {
     if (!token) throw ABBRUCH;
-    var url = seitenUrl(seite);
-    if (url.indexOf(ENDPOINT) !== 0) throw fehler('Adresse unzulässig', 'intern');
+    var url = seitenUrl(seite, issue);
+    if (url.indexOf(endpunkt(issue)) !== 0) throw fehler('Adresse unzulässig', 'intern');
     var kopf = { 'Accept': 'application/vnd.github+json', 'Authorization': 'Bearer ' + token };
     if (Z.etags[url]) kopf['If-None-Match'] = Z.etags[url];
     zahl.anfragen++;
@@ -1293,17 +1341,18 @@
   }
 
   /* Ab `seite` vorwaerts, solange es Seiten gibt. */
-  async function vorwaerts(seite, g, modus, spaeter, basisIds) {
+  async function vorwaerts(seite, g, modus, spaeter, basisIds, issue) {
+    issue = issue || journalAktiv;
     for (var n = 0; n < MAX_SEITEN; n++) {
       /* Letzte erlaubte Runde und es ginge weiter? Dann ist nicht alles
          gelesen, und das darf nicht stillschweigend als vollstaendig
          gelten -- die Abdeckung faellt dann auf `unavailable`. */
       if (n === MAX_SEITEN - 1 && modus === 'basis') basisGrenzen.seitenDeckel = true;
-      var a = await holen(seite, g);
+      var a = await holen(seite, g, issue);
       if (a.status === 304 || !a.items.length) return;
       verarbeiten(a.items, modus, spaeter, basisIds);
-      Z.seite = seite; Z.anzahl = a.items.length;
-      var nx = naechste(a.link, seite);
+      if (issue === journalAktiv) { Z.seite = seite; Z.anzahl = a.items.length; }
+      var nx = naechste(a.link, seite, issue);
       if (nx) { seite = nx; continue; }
       if (a.items.length >= 100) { seite++; continue; }   /* volle Seite: dahinter nachsehen */
       return;
@@ -1338,14 +1387,21 @@
      hin (Schritt 3), und erst Peters Annahme (von Atlas gemeldet) nimmt ihn
      weg -- dieselbe Regel wie live (`ballspielGelandet`,
      `ballspielAngenommen` im Original). Was danach uebrig ist, liegt. */
-  function baelleFalten(liste) {
-    var s = liste.slice().sort(function (p, q) {
+  function baelleFalten(liste, schluesse, zeiten) {
+    function vgl(p, q) {
       if (p.ev.occurred_at !== q.ev.occurred_at)
         return p.ev.occurred_at < q.ev.occurred_at ? -1 : 1;
       if (p.recorded_at !== q.recorded_at)
         return p.recorded_at < q.recorded_at ? -1 : 1;
       return p.kommentar - q.kommentar;
-    });
+    }
+    /* Laeuft zu diesem Zeitpunkt eine gueltige Aufgabe mit diesem Schluessel?
+       Dieselbe Ordnung wie ueberall (Ereigniszeit, Erfassung, Kommentar). */
+    function offenBei(kk, x) {
+      var z = zeiten && zeiten[kk];
+      return !!(z && vgl(x, z.auf) > 0 && (!z.zu || vgl(x, z.zu) < 0));
+    }
+    var s = liste.slice().sort(vgl);
     var lage = Object.create(null), reihe = [];
     s.forEach(function (x) {
       var e = x.ev;
@@ -1359,6 +1415,34 @@
         var newKey=current.teil?k+'\u0001'+tr.holder:k;
         if(oldKey!==newKey){lage[oldKey]=null;if(!(newKey in lage))reihe.push(newKey);}
         current.bei=tr.holder;current.vertretungen=tr.history;lage[newKey]=current;return;
+      }
+      /* AG-MON-JOURNAL-002 (#134): EIN GUELTIGER ABSCHLUSS NIMMT DEN TEILBALL
+         MIT. Bis Fassung 108 ging ein Teilball nur mit der Rueckgabe seines
+         Halters weg (Peter, 25.10.: "zur Kontrolle"). Schloss Atlas eine
+         Teilaufgabe ab -- abgebrochen, ersetzt oder angenommen --, war die
+         Aufgabe zu, der Ball blieb liegen: am 2.12. 29 solche Baelle. Jetzt
+         gilt: Hat die Aufgabenfaltung DIESEN Kommentar als Abschluss DIESER
+         Aufgabe bei DIESEM Halter gewertet, geht genau dessen Teilball mit
+         gleichem Elternbezug. Fehlt der Abschluss, bleibt der Ball -- ein
+         fehlender Zustand allein raeumt nichts weg. */
+      if ((e.kind === 'accepted' || e.kind === 'aborted') && schluesse && schluesse[x.kommentar]) {
+        var sc = schluesse[x.kommentar], kz = sc.k + '\u0001' + sc.halter;
+        if (sc.k === k && lage[kz] && lage[kz].teil && (lage[kz].eltern || '') === (sc.eltern || ''))
+          lage[kz] = null;
+      }
+      /* ZWEITE REGEL: WER UEBERGEBEN HAT, KANN ZURUECKZIEHEN. Gibt es zu dem
+         Teilball keine laufende gueltige Aufgabe -- die Vergabe fehlt oder
+         wurde abgewiesen --, nimmt ein eigener Abbruch DESSEN, der den Ball
+         uebergeben hat, genau diesen Ball weg: gleiche Aufgabe, gleicher
+         Lauf, gleiches Projekt, gleicher Elternbezug. Am 2.12. drei Faelle:
+         zwei Relais-Empfaenge ohne Vergabe und eine Vergabe ohne `reporter`.
+         Ein Abbruch eines Dritten raeumt nichts. */
+      if (e.kind === 'aborted' && e.selbstauskunft && !offenBei(k, x)) {
+        reihe.forEach(function (kk) {
+          var b = lage[kk];
+          if (b && b.teil && kk.indexOf(k + '\u0001') === 0 && b.von === e.actor &&
+              (b.eltern || '') === (e.parent_id || '')) lage[kk] = null;
+        });
       }
       var held=reihe.map(function(kk){return lage[kk];}).filter(function(b){return b&&b.project_id===e.project_id&&b.run_id===e.run_id&&b.task_id===e.task_id&&b.vertretungen&&b.vertretungen.length;})[0];
       if(held&&(held.vertretungen.some(function(h){return h.from===e.actor&&e.actor!==held.bei;}) || ((e.kind==='handoff'||e.kind==='assigned')&&e.recipient!==held.bei)))return;
@@ -1403,6 +1487,12 @@
 
   function faltenZuZustand(liste) {
     var nachAufgabe = Object.create(null), reihen = [];
+    /* AG-MON-JOURNAL-002 (#134): Welcher Kommentar hat welche Aufgabe bei
+       welchem Halter geschlossen? Die Ballfaltung braucht genau das, um den
+       zugehoerigen Teilball wegzunehmen -- mit DERSELBEN Pruefung wie hier,
+       nicht mit einer zweiten. Haengt am Rueckgabewert, damit die Funktion
+       ohne aeussere Namen auskommt. */
+    var schluesse = Object.create(null), zeiten = Object.create(null);
     liste.forEach(function (x) {
       var k = x.ev.project_id + '\u0001' + x.ev.run_id + '\u0001' + x.ev.task_id;
       if (!nachAufgabe[k]) { nachAufgabe[k] = []; reihen.push(k); }
@@ -1510,6 +1600,7 @@
              hier kommt nur noch an, was zum Ersten passt oder das Erste ist. */
           eTyp = tPruef; eEltern = pPruef; eTypGesetzt = true;
           eFassung = e.item_version || '';
+          if (!zeiten[k]) zeiten[k] = { auf: x, zu: null };
           return;
         }
         var peterAtlasAnnahme = e.kind === 'accepted' && e.actor === 'peter' &&
@@ -1579,6 +1670,8 @@
           widersprueche++; return;
         }
         if ((e.kind === 'accepted' || e.kind === 'aborted') && halter) {
+          schluesse[x.kommentar] = { k: k, halter: halter, eltern: eEltern };
+          if (zeiten[k]) zeiten[k].zu = x;
           /* ANGENOMMEN ODER ABGEBROCHEN SCHLIESST, GELIEFERT NICHT. Hier
              stand `delivered`; mit Pruefung und Annahme in der Kette waere
              die Aufgabe weg, bevor jemand sie angesehen hat.
@@ -1601,6 +1694,7 @@
       }
     });
     basisGrenzen.konflikte += widersprueche;
+    offen.schluesse = schluesse; offen.zeiten = zeiten;
     return offen;
   }
 
@@ -1647,9 +1741,17 @@
     if (g !== gen) throw ABBRUCH;
     if (verz && wahl !== '*' && !verz.nach[wahl]) wahl = '*';
     projekteMelden();
-    anzeigen('lese alle Basisseiten …');
-    await vorwaerts(1, g, 'basis', spaeter, basisIds);
+    await journaleLaden();
     if (g !== gen) throw ABBRUCH;
+    /* Alle Journale nacheinander, das aktive zuletzt. Seite und Anzahl fuer
+       das Nachfragen gelten nur dem aktiven; ist es noch leer, beginnt das
+       Nachfragen dort bei Seite 1. */
+    Z.quelle = journalAktiv; Z.seite = 1; Z.anzahl = 0;
+    for (var ji = 0; ji < journale.length; ji++) {
+      anzeigen('lese alle Basisseiten … (Journal #' + journale[ji] + ')');
+      await vorwaerts(1, g, 'basis', spaeter, basisIds, journale[ji]);
+      if (g !== gen) throw ABBRUCH;
+    }
     /* Erst jetzt, nach der letzten Basisseite, gilt die Verbindung. */
     basisIds.alle().forEach(function (id) { bekannte.add(id); });
     Z.phase = 'verbunden';
@@ -1696,7 +1798,7 @@
           grenzen: basisGrenzen, schnitt: Z.schnittIso,
           /* Ballspiel, Schritt 1b: Peters noch liegende Baelle. Ein
              aelteres Original kennt das Feld nicht und uebergeht es. */
-          liegend: baelleFalten(basisBall.filter(nurSichtbar)) });
+          liegend: baelleFalten(basisBall.filter(nurSichtbar), offen.schluesse, offen.zeiten) });
         zahl.wieder = (w && typeof w.angenommen === 'number') ? w.angenommen : 0;
         /* Aus dem RUECKGABEWERT, nicht aus der gefalteten Liste: Was das
            Original wirklich angelegt hat, weiss nur das Original. */
@@ -1725,7 +1827,7 @@
   }
 
   async function abfrage(g) {
-    var a = await holen(Z.seite, g);
+    var a = await holen(Z.seite, g, journalAktiv);
     if (a.status === 304) {
       if (Z.anzahl >= 100) await vorwaerts(Z.seite + 1, g, 'live');
       return;
@@ -1733,7 +1835,7 @@
     if (!a.items.length && Z.seite > 1) { Z.seite--; Z.anzahl = 100; return; }  /* geloescht */
     verarbeiten(a.items, 'live');
     Z.anzahl = a.items.length;
-    var nx = naechste(a.link, Z.seite);
+    var nx = naechste(a.link, Z.seite, journalAktiv);
     if (nx) await vorwaerts(nx, g, 'live');
     else if (a.items.length >= 100) await vorwaerts(Z.seite + 1, g, 'live');
   }
@@ -2083,19 +2185,22 @@
     var leben = vorher.filter(function (x) { return LEBEN[x.ev.kind]; });
     var ball = vorher.filter(function (x) {
       var k = x.ev.kind;
-      return k === 'handoff' || k === 'contribution' || k === 'reassigned' || k === 'aborted' || (k === 'accepted' && x.ev.actor === 'peter');
+      return k === 'handoff' || k === 'contribution' || k === 'reassigned' || k === 'aborted' || k === 'accepted';
     });
+    /* Dieselbe Faltung wie beim Verbinden: die Abschluesse der Aufgaben
+       gehen in die Ballfaltung mit (AG-MON-JOURNAL-002, #134). */
+    var gefaltet = faltenZuZustand(leben);
     B.neuBeginnen();
     aktuellerLauf = '';
     var w = null;
     if (typeof window.__agWiederherstellen === 'function') {
       try {
         w = window.__agWiederherstellen({
-          aufgaben: faltenZuZustand(leben), abdeckung: 'partial',
+          aufgaben: gefaltet, abdeckung: 'partial',
           gelesen: idx, markiert: idx,
           grenzen: { seitenDeckel: false, konflikte: 0, fremdaussagen: 0, selbstannahmen: 0 },
           schnitt: idx < archivFolge.length ? archivFolge[idx].ev.occurred_at : '',
-          liegend: baelleFalten(ball) });
+          liegend: baelleFalten(ball, gefaltet.schluesse, gefaltet.zeiten) });
       } catch (x) { vermerk('Archiv: Sprung scheiterte — ' + (x && x.message)); }
     }
     archivIdx = idx;
@@ -2191,6 +2296,8 @@
   window.__agGithub = Object.freeze({
     version: ADAPTER,
     endpoint: ENDPOINT,
+    journale: function () { return { liste: journale.slice(), aktiv: journalAktiv,
+                                     rueckfall: JOURNALE_RUECKFALL.slice() }; },
     /* Die Bezeichnung eines Laufs (Titel des Anstosses), fuer das Schild am
        Ball. Nur lesend; leer, wenn kein Anstoss gemeldet wurde. */
     laufName: function (projekt, lauf) { return laufName(String(projekt), String(lauf)); },

@@ -2503,7 +2503,7 @@
 
      Der Bauzeitpunkt kommt beim Bauen aus der Uhr. Von Hand gepflegte
      Datumsangaben sind nach der zweiten Änderung falsch. */
-  var FASSUNG = '108', GEBAUT = '2026-11-17T12:40Z';
+  var FASSUNG = '109', GEBAUT = '2026-12-02T14:00Z';
 
   /* AG-GH-LIVE-001: JEDE TEXTSENKE MASKIERT.
      Seit Live-Daten von aussen kommen (GitHub-Kommentare, one-event.json),
@@ -3911,6 +3911,36 @@
         liegend.splice(i, 1); return true;
       }
     return false;
+  }
+
+  /* AG-MON-JOURNAL-002 (#134): Ist eine Teilaufgabe gueltig abgeschlossen
+     (angenommen oder abgebrochen, nach denselben Regeln wie die Aufgabe
+     selbst), geht ihr Teilball mit -- genau der Ball dieser Aufgabe bei
+     diesem Halter mit demselben Elternbezug. Bis Fassung 108 blieb er
+     liegen, bis der Halter selbst zurueckgab; am 2.12. lagen so 29 Baelle
+     zu Aufgaben, die laengst geschlossen waren. Derselbe Schritt steht in
+     der Ballfaltung des Adapters (`baelleFalten`). */
+  function teilballSchliessen(spur, wer, eltern) {
+    if (!spur || !spur.task_id || !wer) return false;
+    var kt = ballspielSchluessel(spur) + '\u0001' + wer;
+    for (var i = liegend.length - 1; i >= 0; i--)
+      if (liegend[i].teil && liegend[i].schluessel === kt && (liegend[i].eltern || '') === (eltern || '')) {
+        liegend.splice(i, 1); return true;
+      }
+    return false;
+  }
+
+  /* Zweite Regel, dieselbe wie in `baelleFalten`: Laeuft zu dem Teilball
+     keine gueltige Aufgabe, nimmt ein eigener Abbruch dessen, der den Ball
+     uebergeben hat, genau diesen Ball weg -- gleiche Aufgabe, gleicher
+     Elternbezug. Ein Abbruch eines Dritten raeumt nichts. */
+  function teilballZurueckziehen(E) {
+    if (!(E && E.art === 'aborted' && E.selbstauskunft && E.spur && E.spur.task_id)) return 0;
+    var vor = ballspielSchluessel(E.spur) + '\u0001', n = 0;
+    for (var i = liegend.length - 1; i >= 0; i--)
+      if (liegend[i].teil && liegend[i].schluessel.indexOf(vor) === 0 && liegend[i].von === E.von &&
+          (liegend[i].eltern || '') === (E.eEltern || '')) { liegend.splice(i, 1); n++; }
+    return n;
   }
 
   // #108: Hauptauftrag abgebrochen/ersetzt, ohne Kundenannahme zu erfinden.
@@ -6659,8 +6689,13 @@
               else arbeitStufe(fs.wer, E.spur, ZU_ZUSTAND[E.art], 'stufe');
             } else if (E.art === 'accepted' || E.art === 'aborted') {
               var fz = aufgabeSuchen(kennung(E.spur));
+              if (!fz && E.art === 'aborted') teilballZurueckziehen(E);
               if (!fz || fz.mehrfach) luecke('lieferung');
-              else auftragFertig(fz.wer, E.spur, true);   /* streng */
+              else {
+                var fzEltern = (arbeit[fz.wer].liste[fz.i] || {}).eEltern || '';
+                auftragFertig(fz.wer, E.spur, true);   /* streng */
+                teilballSchliessen(E.spur, fz.wer, fzEltern);
+              }
             }
             /* DAS ERGEBNIS, NICHT DIE AUFGABE. Merge und Veroeffentlichung
                gehen ins Register; die Aufgabe ist mit der Annahme erledigt
