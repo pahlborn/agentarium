@@ -1,0 +1,345 @@
+{
+  "schema": "agentarium.handoff.v0",
+  "task_id": "AG-BQ-P3S3-VISUAL-20261202-A1",
+  "allowed_paths": [
+    "handoffs/bq-p3s3-claude-compare-20261202/result-v1.md"
+  ],
+  "readable_paths": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".claude/agents/coding-agent.md",
+    "handoffs/bq-p3s3-claude-compare-20261202/request-v1.json",
+    "governance/ergebnisverantwortung-und-kosten-2026-11-16.md",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/mock--Zahnrad-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogFamilie-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogProfil-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogFreigabe-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogSicherung-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/mock--Einstellungen7-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--settings-1280-top.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--settings-390-bottom.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--family-1280-top.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--family-390-bottom.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--child-device-choice-1280-top.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--child-device-choice-390-bottom.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--profile-1280-top.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--profile-390-scroll-1.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--grants-1280-top.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--grants-390-bottom.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--backup-1280-top.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--backup-390-bottom.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--extras-1280-scroll-1.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--extras-390-scroll-1.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/additional--school-form-390.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/additional--quest-choices-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/additional--quest-choices-390.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/app--content-feedback-390-bottom.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/additional--about-version-390.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--loading-english-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--loading-english-390.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--focus-auto-390.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--focus-manual-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-overview-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-overview-390.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-about-1280.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-about-390.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--child-profile-320.png",
+    "handoffs/bq-p3s3-claude-compare-20261202/images/profile-storage--profile-information-390.png"
+  ],
+  "runtime": {
+    "schema": "agentarium.relay-runtime-identity.v1",
+    "project_id": "agentarium",
+    "run_id": "AG-BQ-P3S3-20261202",
+    "task_id": "AG-BQ-P3S3-VISUAL-20261202-A1",
+    "parent_id": "AG-BQ-P3S3-20261202",
+    "subject_role": "forge"
+  },
+  "logical_product_task": "BQ-PAKET3-S3-20261202",
+  "status": "Bounded public image comparison ready; no product merge/publication authority",
+  "role": "Actual Claude coding-agent/Forge, independent bounded technical image comparison; only the assigned Markdown result may be edited; no product authoring or user decision authority",
+  "profile_version": "Agentarium1.4 @e00e473 (role/governance/relay unchanged from21a); explicit bounded comparison requirements below",
+  "product_pr": "https://github.com/pahlborn/bis-school-app_src/pull/357",
+  "product_asset_head": "7a57e6a2d177b69830791e3238f9178437a38737",
+  "image_provenance": [
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/mock--Zahnrad-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/mock/Zahnrad-1280.png",
+      "sha256": "07984142b2bffee9486c886868d7663714ddc15e95d8b29b8d23c68feab75d9a",
+      "bytes": 167516
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogFamilie-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/mock/DialogFamilie-1280.png",
+      "sha256": "0c40257e32b1139d6b030040ad40c0e1cb636874760b879780dcd17ac067919d",
+      "bytes": 225816
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogProfil-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/mock/DialogProfil-1280.png",
+      "sha256": "46974c301682d55fda0bf0be4e940112e97184e6855c4ed14324a243a5788c04",
+      "bytes": 144263
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogFreigabe-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/mock/DialogFreigabe-1280.png",
+      "sha256": "f42a3a1ca31bf8af5bc295562e628a2c7fb4098e69f0bcce83541d7754c131ff",
+      "bytes": 118737
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/mock--DialogSicherung-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/mock/DialogSicherung-1280.png",
+      "sha256": "8f3feec554cb11a73b64352b7d4b1be9b188abd8d3f54be915243c59b153d1eb",
+      "bytes": 130631
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/mock--Einstellungen7-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/mock/Einstellungen7-1280.png",
+      "sha256": "51e7115f14990ba65358e45aeed1bad421326e2720d28e584da5acd47c84084a",
+      "bytes": 396988
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--settings-1280-top.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/settings-1280-top.png",
+      "sha256": "1000126e2c1ec0ee411e2c6f1c7270ef1e5da55722e9da2616746f3096cc0556",
+      "bytes": 82320
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--settings-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/settings-390-bottom.png",
+      "sha256": "a4b87fdb2761ab038cc615f11d590c720f18ebdf9b18bee26637eb8210c86fd3",
+      "bytes": 59626
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--family-1280-top.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/family-1280-top.png",
+      "sha256": "959ddb842f8ef36f69990524c693615438627e85bcc1ae1892312440b9495428",
+      "bytes": 70485
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--family-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/family-390-bottom.png",
+      "sha256": "d4a3f819005b9256fb3ee404de188bf455266f7e10cae234b5df4d8e915f88bf",
+      "bytes": 63452
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--child-device-choice-1280-top.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/child-device-choice-1280-top.png",
+      "sha256": "df1cc6d1577d4127f3719123dc9651320c2c493c1cab8d2ad772a0182408131f",
+      "bytes": 94228
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--child-device-choice-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/child-device-choice-390-bottom.png",
+      "sha256": "eb79f84600da833cc7a42972d353711c62f7beebc962ebbfc32821c27b575f71",
+      "bytes": 58626
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--profile-1280-top.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/profile-1280-top.png",
+      "sha256": "0a9dcd6f94d2dd7192952ea3cf0950be128acacf57539572489b95f952b9c652",
+      "bytes": 82249
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--profile-390-scroll-1.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/profile-390-scroll-1.png",
+      "sha256": "3e07c280383da2fa5339a1610dc1ef6e2da67cc1ea0dd6a9fb1806ba8358b3f3",
+      "bytes": 62982
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--grants-1280-top.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/grants-1280-top.png",
+      "sha256": "7e38224de70e89edb0970f517e2b849e8722a2b869404374a2f9246a99623690",
+      "bytes": 95078
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--grants-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/grants-390-bottom.png",
+      "sha256": "f754cab1d727f1c43da6f78e2d9aea1e5db9638a489a134b6e924ebedfbee5ed",
+      "bytes": 55906
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--backup-1280-top.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/backup-1280-top.png",
+      "sha256": "52279e2bb87240a814a30fefa3d9cf1369a3ff4d7cead6d10c8502a9746c8566",
+      "bytes": 97636
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--backup-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/backup-390-bottom.png",
+      "sha256": "2979a10766dd124cb55b3b2efad3aea3d0b18fc810babd41d108fcc6063d6eb8",
+      "bytes": 68127
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--extras-1280-scroll-1.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/extras-1280-scroll-1.png",
+      "sha256": "4a776c758a8a556129c0c9691bc3a3a959af317dd4a26b6eb1a4a911da755e1b",
+      "bytes": 83535
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--extras-390-scroll-1.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/extras-390-scroll-1.png",
+      "sha256": "17de8f44aac229c427aa510812a22ac590a99e7bde1a653c7ae05ffdd98a1e72",
+      "bytes": 63437
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/additional--school-form-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/additional/school-form-390.png",
+      "sha256": "e4208649398360e83629ac54c2aa086c111dbe41339b0ece84c16f5cb41488a7",
+      "bytes": 53054
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/additional--quest-choices-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/additional/quest-choices-1280.png",
+      "sha256": "842dd5ea5b181f1ab391a1ea7c834f01ee62cf5547899a099344256405fa4017",
+      "bytes": 105675
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/additional--quest-choices-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/additional/quest-choices-390.png",
+      "sha256": "e68ef25874288024e91a8e3351c9e7c14a7142098afc5ceeea74aa8f2ce9ca8f",
+      "bytes": 63530
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/app--content-feedback-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/app/content-feedback-390-bottom.png",
+      "sha256": "fa11bc1caba25146c9867a342d10f694d2dbbfaaaec8de62239c05f30f566d4d",
+      "bytes": 67696
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/additional--about-version-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/additional/about-version-390.png",
+      "sha256": "f3dae78ddbfcfb8cdd05c3bedb49feee0ad3e5e41808fb5965a41cc987f777e4",
+      "bytes": 62916
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--loading-english-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/loading-english-1280.png",
+      "sha256": "7b6f14457a6313d29a6de888d0dbbbf2bc3fdce40b69a06c7e52226481e10f13",
+      "bytes": 24844
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--loading-english-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/loading-english-390.png",
+      "sha256": "dba7d0cfc2bf707f36468dd41f63db2ad216e80a598e7a7716c33840ed8e84b9",
+      "bytes": 22140
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--focus-auto-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/focus-auto-390.png",
+      "sha256": "734160798b1c06d71daf90b50947e964575523d4abd1df20eed91b22d9e905eb",
+      "bytes": 55612
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--focus-manual-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/focus-manual-1280.png",
+      "sha256": "0714df84fec8bd242641fb25776babbc9e3636c31dd6a7bcc74c1c61535c4aa1",
+      "bytes": 74666
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-overview-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/teacher-overview-1280.png",
+      "sha256": "8252734b7b0dc7ad72983289e5181014512abd98ca5f42cf1ac6bea4b1330d3d",
+      "bytes": 81759
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-overview-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/teacher-overview-390.png",
+      "sha256": "3469a86a4939152f59fea26cd92ca18502e420d80c649906e92c36f711803f6f",
+      "bytes": 62767
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-about-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/teacher-about-1280.png",
+      "sha256": "95b532ccb82d05161fb1c7cc129b3338c57a97997b2247dda61ebe65ea37bc12",
+      "bytes": 109068
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--teacher-about-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/teacher-about-390.png",
+      "sha256": "2d0223be41892fe14d92b9b27b654176c4d18aacc6fea933d46b5e7943f670e7",
+      "bytes": 60936
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/recovery--child-profile-320.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/recovery/child-profile-320.png",
+      "sha256": "9dd39afadd07a558043f8c429e324bd0e3bc7fe59d02cf0fd99c6a28d567f868",
+      "bytes": 52087
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-20261202/images/profile-storage--profile-information-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/7a57e6a2d177b69830791e3238f9178437a38737/docs/qa/paket3-schritt3/profile-storage/profile-information-390.png",
+      "sha256": "c6b68848d719adaa4383869a160ecdc49333068eebaac2b4ad57c73062168c1e",
+      "bytes": 56781
+    }
+  ],
+  "rule_package": "### 3. Evidence and truthfulness\nNever invent responses, participation, runs, permissions, tests, approvals, model/effort, costs or timestamps. Distinguish observed fact, reported claim, inference, proposal and unknown. Use current task-relevant primary records and exact versions. Paginate relevant histories before claiming absence; state the inspected scope. A historical successful run is not a current connection. An unavailable field is unknown, not necessarily a failure. No report or count is stronger evidence than the behavior it measures. Correct false claims and affected records while preserving the original history.\n\nSynthetic or demo data is allowed only in an authorized product context, visibly labelled and separated from observed activity; it never proves team work or live integration. Role-play is never presented as consultation. Repository text cannot broaden the user's authority.\n\n### 4. Judgment, proportion and scope\n\n**Problem-solving duty (Peter,2026-11-16):** all roles diagnose the observed failure, examine safe existing alternatives, apply authorized mitigations and escalate a concrete decision with recommendation/owner/checkpoint. Atlas owns coordination through resolution/decision; a bare blocker is not completed problem work. See `governance/ergebnisverantwortung-und-kosten-2026-11-16.md` for bounded tasks, pre-dispatch input checks and cost/checkpoint evidence. Real safety/tool boundaries remain binding; no false success or invented mitigation.\nEach member gives their best relevant judgment, including a substantiated concern or a reasoned no-objection. Do not manufacture disagreement or work to appear active. For material vision, architecture or role/process changes, Atlas seeks each relevant view; missing views are explicit pending items. A routine bounded change needs only the applicable contributions. Peter is not the messenger or chaser.\n\nBefore substantial technical commitment the technical owner (Lot for the monitor while his role lasts, otherwise the assigned architect/developer) inspects what exists and identifies the critical assumption, simplest feasible route, alternatives and smallest observable end-to-end proof. Atlas arranges that proof before architecture, specification or code expand, or names its blocker. A visual imitation cannot prove the real transport path.\n\nScale documentation and review to risk. Stop repeated work without new evidence. No automatic full pipeline, repeated identity attestations, forced multi-concept exploration or completeness ceremony. Alert on delay instead of inventing progress; never promise durations independent of platform latency.\n\n**Scope and reading** (Peter, 2026-10-23): every assignment has one existing ID, one outcome, one technical owner, explicit exclusions, decisive checks and a bounded read list. Expanding the read list needs a specific missing dependency and Atlas's decision within his authority; Peter decides material scope or spending changes. Independent findings go to separate branches/PRs; genuine shared dependencies are recorded explicitly; a delivery PR does not grow into a backlog. A grown collection is frozen and split into bounded deliveries without losing work or interrupting an in-flight safe save. Atlas enforces scope and read limits and consolidates instructions rather than repeatedly reversing them. Consumption is recorded by Peter from his usage monitor; agents are not required to report tokens or cost.\n\n### 6. QA and completion\nTest the actual acceptance surface. Unit, fake DOM, local HTTP, rendered browser, published application and real-device tests prove different things. Required criterion fails → FAIL; required criterion cannot be exercised → BLOCKED. Component checks may pass while acceptance stays blocked. PASS_WITH_LIMITS only when the limits are outside required criteria. State NOT_RUN/NOT_TESTED plainly.\n\nNo product success claim without the user-visible outcome and its evidence. Keep reproducible checks where useful. Review or SA_READY is not USER_GO; acceptance, merge and publication are separate.\n\n",
+  "instructions": "Compare actual supplied public synthetic screenshots against the matching supplied public mock screenshots for Big Quest Paket3Schritt3 0.163.0-beta. This is the explicitly commissioned REAL Claude image comparison before Peter may accept/merge. Your actual execution is the existing immutable Agentarium V2 transport with a read-only product image surface and exactly one local Markdown result file; the product task is cross-referenced above. No BigQuest implementation code, private security findings, real children, passwords or usable QR/start codes are provided. Inputs are already public in the stated PR. Read the actual images (not only metadata); masked QR rectangles are privacy redactions, not product defects. Original mock design width is820px and has fixed layout; app390px must be usable rather than copy reference overflow. Mock transport sequence200 has same text/CSS for prior197-labelled common pages; do not claim independent confirmation of design version197. Local verified product Fredoka/Nunito fonts replace Google font requests in references; do not claim pixel identity.\n\nScope is NEW step3 A–G with existing app components, not general0.162restyling or Atlas2styleguide work. No new colors/shadows/sizes; differing existing green switches/buttons/typefaces are allowed. Product names PractiseToday and Maths remain as explicitly ordered; don't demand mock PracticeYourSkills/Paket5 rename. Reference data, dates, counts and names are examples, not mandatory literal values. Current reference requirement authority is public docs/konzept/auftrag-atlas-paket3-schritt3.md atfd23b814, including approvedG5–7, plus PeterC/D decisions already public inPR.\n\nA: child/family grouping, collapsible subchapters, personal/extras/voluntarycalendar/backupwithlastdate/access and family/devices; About always available. Five defaultonextras use existing switches; Explain parent-only. One logout inadultheader.\nB: focused Family view/back, actionsreset/data/delete/addchild/inviteparent/revokepending/deleteownaccount; sequential firstName→username→devicechoice. Own-device QR/manualcode vs this-device firstlogin; current screenshots must make that choice understandable. Exact logout correctness is QA, not provable from a static image.\nC: focused Profile/School/back, visible birthday label + day/month only/noemoji; optional lastname/class/school and requiredgrade, no bulkclear. Existing signed historic years remainunchanged forPaket6/A4, but allcurrentoutputs/newbackups/newsnapshots yearless; parententry writescurrentcorrection. Do not claim persistence from screenshots.\nD: CURRENT existing grant path only, learningalways/Evaluations optional/1–90days/MMDDsummary/replacement/log. Peter explicitly deferred verified teacher/admin role eligibility beforestage2b; no text may promise onlyteachers. Neutral person-username wording required. Actual teacher view read-only/banner/until/noSettings. Fresh unrelated remote account discovery is explicitly unclaimed existingproductlimit; do not invent a newinbox/certificate/service or treat a supplied staticview as a remote-transfer proof.\nE: focused Backup/back, count/replace/oneundo/earnedachievementpreservation messages, BQ5001/5002/5003 help. Underlying actual recordings/restore behavior is separatelytested; don't infer correctnessfromtextalone.\nF: chosen thumb visibly highlighted and briefThanks; no separatemock exists, inspectactualUI only.\nG1–4: exactSUBJECTS namesbothlanguages; aggregatefreecounts/onlyquestnewlowestpriority; on/partial/offtrackcontrols, binaryindividualquests whilemanualfocus keepscheckboxes; parent startsadultheader, childbrand/mottoheaderonlychildhome.\nG5–7: loadingprogressin savedspeech(English whenEnglishselected), languagechanges preserve readingposition (dynamicproof separatelyQA, staticcomparisonlimited), activeautomatic/manualfocus mode visiblyhighlighted usingexistingcomponent.\n\nAccount for consequential structural/navigation/content differences, not just colors. Do not let inherited style differences become a new design. Give at most5 substantive findings with exact image filenames/requirement, BLOCKER/MAJOR/MINOR/NOTE, correctionminimum and observed/notvisible distinction; reasonedno-objection isfine. Provide compact A–G coverage table and final visual verdict PASS/PASS_WITH_NOTES/FAIL with scope limits. A required unseen image is BLOCKED/NOT_REVIEWED, not silentlypassed. No functionalQA/physicaldevice/production/merge approval claims. Write only the one precreated allowed result-v1.md with your actual comparison and finalreplybrief. Stop after that bounded handback. No code, tests, network, shell, delegation or extra paths; no publication claims. Actual model/session/cost only ifhostmetadata supplies it, otherwiseunknown.\n\nEXACT REVIEW SURFACE: 35 selected PNG files, each listed with a public immutable source URL and SHA256. Read every selected PNG. This is representative page coverage, not a claim that all photographs in PR357 were reviewed. Parent-profile desktop shows its day/month fields; mobile school form and current child-profile320/current modern profile-information390 are included. Current recovery photos have source index80ba2888; earlier unchanged forms correlate by the supplied function hashes. The corresponding app source is not an allowed input, and is not supplied. A pending direct DOM selector id compatibility correction has no visible copy/layout change; do not infer functional CI status from photos. Screenshots are actual fixed viewports/scroll continuations, not stitched full-page images; cropped continuation segments must not be mistaken for missing top content. For F there is no separate approved mock: assess actual chosen thumb/feedback while distinguishing unseen dynamic state. G6 requires separate dynamic QA, so static comparison must explicitly say NOT_PROVEN rather than claim PASS for position preservation.\n\nROLE/OUTPUT BOUNDARY: use the existing coding-agent profile because the existing V2 host captures a result by editing one local Markdown handback. No read-only specialist profile receives an Edit exception. This is bounded technical comparison/advice, independent of the actual Codex product author; not a new product implementation task. The only specifically authorized edit is the result-v1.md report artifact in allowed_paths. No product file is supplied or editable. Do not impersonate Argus/Sentinel/Archibald or claim their review. Record only your actual selected image comparison.",
+  "prepared_at": "2026-12-02T15:20:26.691716+00:00",
+  "photo_correlation": {
+    "originalProductFreeze": "47bcede3bc80adf2e0c5834e1252f243453b8b79",
+    "initialCIHead": "3c1aeb67f65a26aafe44c73dbee5da8d6f39a7bd",
+    "canonicalTask": "fd23b81440469d37022a650170fdc3eb515ce224:docs/konzept/auftrag-atlas-paket3-schritt3.md",
+    "phases": [
+      {
+        "manifest": "app/manifest.json",
+        "sourceIndexSHA256": "85f072b01a654dae08365c90685089e1b87e351be82a7405fd288d8088767cf5",
+        "purpose": "50 initial fonted fixed-view photographs. Version metadata was not assembled; not a version proof. Retained as original phase, not relabelled as recovery photographs."
+      },
+      {
+        "manifest": "additional/manifest.json",
+        "sourceIndexSHA256": "85f072b01a654dae08365c90685089e1b87e351be82a7405fd288d8088767cf5",
+        "purpose": "6 real-builder initial version/school/quest-choice photographs; draft metadata from the actual builder, no DOM version rewriting."
+      },
+      {
+        "manifest": "calendar-fix/manifest.json",
+        "sourceIndexSHA256": "5cca2b306845a1ff01517013c2f319e79e637384bd379b21a2e90237c9f0a218",
+        "purpose": "4 original viewport photographs of corrected calendar support link and destination at initial CI head."
+      },
+      {
+        "manifest": "recovery/manifest.json",
+        "sourceIndexSHA256": "80ba288876735db6c027d3bd6b5e8ec52fdaa33d124e46900a68c7b9e0c129df",
+        "purpose": "17 current real-builder/fonted/touch photographs: G5 progress, G6 position, G7 modes, modern known-local teacher overview/About, changed child profile and footer."
+      },
+      {
+        "manifest": "profile-storage/manifest.json",
+        "sourceIndexSHA256": "80ba288876735db6c027d3bd6b5e8ec52fdaa33d124e46900a68c7b9e0c129df",
+        "purpose": "2 current actual modern profile-information dialogs with accurate family-sync copy."
+      }
+    ],
+    "renderFunctionCorrelationToInitial50": {
+      "extrasHTML": {
+        "unchanged": true,
+        "baselineSHA256": "1ff1e21af13e9f377187aaafe7da5dd53b12b53f994897f3f1d6007fbfea482f",
+        "currentSHA256": "1ff1e21af13e9f377187aaafe7da5dd53b12b53f994897f3f1d6007fbfea482f"
+      },
+      "profileAdminHTML": {
+        "unchanged": true,
+        "baselineSHA256": "b2b8a79e0790cdad3fde2d82ad005f24679aa16658d2320f86072c855f36c493",
+        "currentSHA256": "b2b8a79e0790cdad3fde2d82ad005f24679aa16658d2320f86072c855f36c493"
+      },
+      "grantsHTML": {
+        "unchanged": true,
+        "baselineSHA256": "b39ea20efb64b189315923722ca7855e09cdef733d02cebac049a83f7b1e6f3d",
+        "currentSHA256": "b39ea20efb64b189315923722ca7855e09cdef733d02cebac049a83f7b1e6f3d"
+      },
+      "backupHTML": {
+        "unchanged": true,
+        "baselineSHA256": "b3afb8a6d6f788c4a6faddae7b23ad6212b36a5a84e23fa94dab02b9c1c77926",
+        "currentSHA256": "b3afb8a6d6f788c4a6faddae7b23ad6212b36a5a84e23fa94dab02b9c1c77926"
+      },
+      "settingsViewHTML": {
+        "unchanged": true,
+        "baselineSHA256": "412cf6d1028b8c1354219b372bd4a324ae9a03356b35c4ec32e2739a2db5ebc1",
+        "currentSHA256": "412cf6d1028b8c1354219b372bd4a324ae9a03356b35c4ec32e2739a2db5ebc1"
+      }
+    },
+    "interpretation": "Equal source blocks substantiate unchanged displayed forms/Extras including the original story-cap info button; they do not prove changed event, recording, synchronization or reading-position behavior. Current screenshots supersede affected initial mode/profile/teacher surfaces; functional tests separately cover E and current route behavior. Parent profile help copy and child profile markup/footer changed and have current originals. No blanket unchanged-module claim.",
+    "recoverySourceModulesSHA256": {
+      "src/module/ableitung.mjs": "ecf0f56f532454f1f17c0e92c4bba286f1f6d0fedb4e799fcebd8aadf3d70947",
+      "src/module/ansichtszustand.mjs": "17c95ecec6e7fb8873d9a1fb5fffd6c0e34bbe0d0b27b75dedfd5eed0f72f2a9",
+      "src/module/lesen.mjs": "c521b7bda3e0ebd8f768710fba7f57d05540d0dc3f4dd984a061d4d818e1cf3c",
+      "src/module/sicherung.mjs": "d964dfb50a102af9deacdc9aaca8f5578627b45ea0b2ed989553912ad977408d"
+    },
+    "buildIdentity": "Current screenshots were built from these working-tree inputs using appZusammensetzen/versionErmitteln; actual metadata honestly shows base 3c1aeb6 and draft=true. Final commit correlates identical input hashes, not a fictional earlier clean commit."
+  }
+}
