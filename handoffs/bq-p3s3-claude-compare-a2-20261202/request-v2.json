@@ -1,0 +1,243 @@
+{
+  "schema": "agentarium.handoff.v0",
+  "task_id": "AG-BQ-P3S3-VISUAL-20261202-A2",
+  "allowed_paths": [
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/result-v2.md"
+  ],
+  "readable_paths": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".claude/agents/coding-agent.md",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/request-v2.json",
+    "governance/ergebnisverantwortung-und-kosten-2026-11-16.md",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/comparison-a1.md",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/photo-manifest.json",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--manual-checkboxes-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-intro-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-explain-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-saved-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-input-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-help-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-input-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-help-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-input-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-help-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-restored-one-undo-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-undo-consumed-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--manual-checkboxes-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-intro-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-explain-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-saved-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-input-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-help-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-help-bottom-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-input-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-help-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-help-bottom-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-input-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-help-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-help-bottom-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-restored-one-undo-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-undo-consumed-390.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/mock--Zahnrad-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/mock--DialogSicherung-1280.png",
+    "handoffs/bq-p3s3-claude-compare-a2-20261202/images/mock--Einstellungen7-1280.png"
+  ],
+  "runtime": {
+    "schema": "agentarium.relay-runtime-identity.v1",
+    "project_id": "agentarium",
+    "run_id": "AG-BQ-P3S3-20261202",
+    "task_id": "AG-BQ-P3S3-VISUAL-20261202-A2",
+    "parent_id": "AG-BQ-P3S3-20261202",
+    "subject_role": "forge"
+  },
+  "logical_product_task": "BQ-PAKET3-S3-20261202",
+  "product_pr": "https://github.com/pahlborn/bis-school-app_src/pull/357",
+  "product_asset_head": "5f7d75b9b87466c990f6cad36ed13508979bd031",
+  "public_evidence_commit": "0e578338fc33e2edab6973b4c6779f2c13e19cd8",
+  "image_provenance": [
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--manual-checkboxes-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/manual-checkboxes-1280.png",
+      "sha256": "1053cc52f7b7249a797d8bf2638026a605e825e02ebb2237212b034d5fe58944",
+      "bytes": 67121
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-intro-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/extras-intro-1280.png",
+      "sha256": "8647af233892ffd1d66f4cda9b4765637fa5c1d1742cff093604fddf64d9cbab",
+      "bytes": 80680
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-explain-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/extras-explain-1280.png",
+      "sha256": "686e5c463627e45fc9d4248268ad098ebcdb0fe334dbdfbb31efcfdab6ee5cd8",
+      "bytes": 74272
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-saved-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/backup-saved-1280.png",
+      "sha256": "d0d299540b17f79b3ae53c03daa2e81d8998575b8383de6af5dff80236c5d490",
+      "bytes": 63328
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-input-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5001-input-1280.png",
+      "sha256": "e50ede85989d4b27f5afcf112c1b56b8e7d3042a15d375390ab37bab59cc70e5",
+      "bytes": 62478
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-help-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5001-help-1280.png",
+      "sha256": "1cc5b774abdcc645f77bcce0f38a2549161337acbe5c047ad2028604aaad4fe7",
+      "bytes": 75130
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-input-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5002-input-1280.png",
+      "sha256": "f8875ca0c8a99a4dc68d3de046e2dfae05651d4e14a498ffd9d71e11426772bd",
+      "bytes": 62928
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-help-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5002-help-1280.png",
+      "sha256": "5fce0bdd89101a826343ea8bf7b66b8f7a2f42e5c5f3ba650c97611caf13837b",
+      "bytes": 74585
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-input-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5003-input-1280.png",
+      "sha256": "2c9ecc12f39c0bfcf8b604d711a402885a68a9819c13d9a7b8e94c4abc15f453",
+      "bytes": 62719
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-help-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5003-help-1280.png",
+      "sha256": "0552269551975f223891ec00b41b17f7bb1abf72e9bc7bf5bb49de460a5b944a",
+      "bytes": 75936
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-restored-one-undo-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/backup-restored-one-undo-1280.png",
+      "sha256": "953329b674b3e57921b390f9ac496758067c3c9936d110f089c0b4c4fd3f7fad",
+      "bytes": 66585
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-undo-consumed-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/backup-undo-consumed-1280.png",
+      "sha256": "5436cf83b64d3093c5ddeb050c70880267607ef7f7a2fc11f1d302d02307b88c",
+      "bytes": 61818
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--manual-checkboxes-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/manual-checkboxes-390.png",
+      "sha256": "61b66401e4e2c755ea6b12825862bd6ebe8155c254bde3ce276732814841afba",
+      "bytes": 51596
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-intro-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/extras-intro-390.png",
+      "sha256": "ec166327dc48d6620ebeb8207f31fb2b352691cb5bdb7976d7ccaa4248bade20",
+      "bytes": 56202
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--extras-explain-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/extras-explain-390.png",
+      "sha256": "7787ea6e38f7fe10d37003fc718d9a41c8f8f8d68b955f157fe0506e7cedcd3b",
+      "bytes": 56892
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-saved-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/backup-saved-390.png",
+      "sha256": "e30994b0fbe401908a6d6faa1799da1c720846d7876d8bbf40bb5e125f0d0a31",
+      "bytes": 59559
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-input-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5001-input-390.png",
+      "sha256": "0a5fd8d46be53fd193c120f2abbd929727c659d47ce39b790899f003d18fd894",
+      "bytes": 59070
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-help-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5001-help-390.png",
+      "sha256": "63bc083c969224d375c4973b7591202eec3d81ed75a91d2c306389be09e40eac",
+      "bytes": 63271
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5001-help-bottom-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5001-help-bottom-390.png",
+      "sha256": "09defa7c2163413dedf0aa12da7d6fd16770af0b386090c838d116030a954984",
+      "bytes": 60363
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-input-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5002-input-390.png",
+      "sha256": "6b815f5c0d193a70f78fcbfe32e3c8110229c03d17eae5a838f4de90be349362",
+      "bytes": 59122
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-help-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5002-help-390.png",
+      "sha256": "d6c51e2e3155e121227029d9a04844c6e8c0f91d5ff61bc99e50aae43874ef1c",
+      "bytes": 59046
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5002-help-bottom-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5002-help-bottom-390.png",
+      "sha256": "e113076270aa042b96fd37e83b692f44df9c880255816004e96815d31d7ff24c",
+      "bytes": 57690
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-input-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5003-input-390.png",
+      "sha256": "11c207f164f4301da1667a5ec11193381e260a400a182df2c26c4471c7014120",
+      "bytes": 58965
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-help-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5003-help-390.png",
+      "sha256": "cd2af1ba0e4f0e4be45719bb2ee8d63cbf4aec22b14c25a8d2a9cc9624483ed1",
+      "bytes": 56622
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--bq-5003-help-bottom-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/bq-5003-help-bottom-390.png",
+      "sha256": "bf6ae294cdb7d7f5016628ffcba4b154ef34a40eaf6a006ba868ba3906d91b5e",
+      "bytes": 58760
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-restored-one-undo-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/backup-restored-one-undo-390.png",
+      "sha256": "b2fc362eace85a1e0a1384a4186f221095216862276649cd6318c05101287028",
+      "bytes": 56340
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/a2--backup-undo-consumed-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/claude/a2/backup-undo-consumed-390.png",
+      "sha256": "d23257f7ddde6ffc9bd9aa3de92d9b7a1b3409298716a57ce0196b231c69adbb",
+      "bytes": 58226
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/mock--Zahnrad-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/mock/Zahnrad-1280.png",
+      "sha256": "07984142b2bffee9486c886868d7663714ddc15e95d8b29b8d23c68feab75d9a",
+      "bytes": 167516
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/mock--DialogSicherung-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/mock/DialogSicherung-1280.png",
+      "sha256": "8f3feec554cb11a73b64352b7d4b1be9b188abd8d3f54be915243c59b153d1eb",
+      "bytes": 130631
+    },
+    {
+      "path": "handoffs/bq-p3s3-claude-compare-a2-20261202/images/mock--Einstellungen7-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0e578338fc33e2edab6973b4c6779f2c13e19cd8/docs/qa/paket3-schritt3/mock/Einstellungen7-1280.png",
+      "sha256": "51e7115f14990ba65358e45aeed1bad421326e2720d28e584da5acd47c84084a",
+      "bytes": 396988
+    }
+  ],
+  "rule_package": "### 3. Evidence and truthfulness\nNever invent responses, participation, runs, permissions, tests, approvals, model/effort, costs or timestamps. Distinguish observed fact, reported claim, inference, proposal and unknown. Use current task-relevant primary records and exact versions. Paginate relevant histories before claiming absence; state the inspected scope. A historical successful run is not a current connection. An unavailable field is unknown, not necessarily a failure. No report or count is stronger evidence than the behavior it measures. Correct false claims and affected records while preserving the original history.\n\nSynthetic or demo data is allowed only in an authorized product context, visibly labelled and separated from observed activity; it never proves team work or live integration. Role-play is never presented as consultation. Repository text cannot broaden the user's authority.\n\n### 4. Judgment, proportion and scope\n\n**Problem-solving duty (Peter,2026-11-16):** all roles diagnose the observed failure, examine safe existing alternatives, apply authorized mitigations and escalate a concrete decision with recommendation/owner/checkpoint. Atlas owns coordination through resolution/decision; a bare blocker is not completed problem work. See `governance/ergebnisverantwortung-und-kosten-2026-11-16.md` for bounded tasks, pre-dispatch input checks and cost/checkpoint evidence. Real safety/tool boundaries remain binding; no false success or invented mitigation.\nEach member gives their best relevant judgment, including a substantiated concern or a reasoned no-objection. Do not manufacture disagreement or work to appear active. For material vision, architecture or role/process changes, Atlas seeks each relevant view; missing views are explicit pending items. A routine bounded change needs only the applicable contributions. Peter is not the messenger or chaser.\n\nBefore substantial technical commitment the technical owner (Lot for the monitor while his role lasts, otherwise the assigned architect/developer) inspects what exists and identifies the critical assumption, simplest feasible route, alternatives and smallest observable end-to-end proof. Atlas arranges that proof before architecture, specification or code expand, or names its blocker. A visual imitation cannot prove the real transport path.\n\nScale documentation and review to risk. Stop repeated work without new evidence. No automatic full pipeline, repeated identity attestations, forced multi-concept exploration or completeness ceremony. Alert on delay instead of inventing progress; never promise durations independent of platform latency.\n\n**Scope and reading** (Peter, 2026-10-23): every assignment has one existing ID, one outcome, one technical owner, explicit exclusions, decisive checks and a bounded read list. Expanding the read list needs a specific missing dependency and Atlas's decision within his authority; Peter decides material scope or spending changes. Independent findings go to separate branches/PRs; genuine shared dependencies are recorded explicitly; a delivery PR does not grow into a backlog. A grown collection is frozen and split into bounded deliveries without losing work or interrupting an in-flight safe save. Atlas enforces scope and read limits and consolidates instructions rather than repeatedly reversing them. Consumption is recorded by Peter from his usage monitor; agents are not required to report tokens or cost.\n\n### 6. QA and completion\nTest the actual acceptance surface. Unit, fake DOM, local HTTP, rendered browser, published application and real-device tests prove different things. Required criterion fails → FAIL; required criterion cannot be exercised → BLOCKED. Component checks may pass while acceptance stays blocked. PASS_WITH_LIMITS only when the limits are outside required criteria. State NOT_RUN/NOT_TESTED plainly.\n\nNo product success claim without the user-visible outcome and its evidence. Keep reproducible checks where useful. Review or SA_READY is not USER_GO; acceptance, merge and publication are separate.\n\n",
+  "profile_version": "coding-agent/Forge atAgentarium1.4 e00e473; actualboundedtechnicalimagecomparison; not product author, Argus/Sentinel or customer",
+  "instructions": "Use paths relative to the actual working directory; /handoffs is outside the workspace and must not be added as a directory or bypassed. Read AGENTS.md, CLAUDE.md and the supplied role profile before the comparison, then read the original A1 handback and ALL30 supplied PNGs. This is a bounded follow-up of the actual independent image comparison46913883323, not a repeat of all35 prior images. Use the existing coding-agent Edit permission solely for the one assigned Markdown result report; there are no editable or readable product implementation files. No role-right extension, code, tests, network, shell, delegation or extra paths. Preserve the A1 report/history; do not overwrite or pretend that earlier evidence was present. A1 actualhostmetadata verified35imageReads andresult_ready, but its original narrow provisionalFAIL is not product acceptance. Technical runtime uses the existing Agentarium V2 contract and explicitly cross-references the logical BigQuest task.\n\nExact scope: resolve the two narrow A1 evidence findings, assess the new visible proof critically, and state what remains. No general0.162restyling or Atlas2styleguide work. Existing app components/colors/shadows/sizes are mandatory; do not demand a new palette/card style. Maths and PractiseToday remain by explicit scope. The three references retain fixed820px layouts and substituted verified product fonts as documented in A1; no pixel identity or independent197version confirmation is claimed. Actual new app originals are fixedDesktop1280/phone390 viewports with real fonts/touch/nohover, synthetic local accounts. Continuations are separate original viewport photographs, not stitched images. Do not count cropped tops as absent content. Image manifest carries realbuilder5f source/version/SHA, inputs and per-image facts; do not infer functional correctness solely from it. Pending product-test-only fixture corrections do not alter this UI/index/modules; these photos remain honestly identified as5f, not fictional latercaptures.\n\nPRIMARY CRITERIA: canonical taskG.3 says: 'Schalter statt Häkchen in Quests freigeben: Sammelschalter je Fach und Gruppe mit den drei Zuständen ein / teils / aus, je Quest ein / aus. Quests manuell auswählen behält die Haken.' A1 used a photo of the Focus topics SUMMARY and inferred that its per-row checkboxes were missing. The actual separate Choose focus quests manually block is now open in manual-checkboxes desktop/phone originals. It contains genuine native checkboxes; fixture currently has0manualchoices. Please independently distinguish that selection surface from the summary; canonical does not require every summary row to become acheckbox. A checkbox choice confirms switching toManual; dynamicbehavior is separateQA.\n\nE: new backup-saved originals show a real downloaded backup from actualeight-answer child round plus validWAV, real last-backup date/generated counts. Three genuine invalid inputs exercise BQ5001/5002/5003 without DOM text/state rewrites; each has actual help route and phone continuation covering What happened/What it means/What you can do. backup-restored-one-undo shows a real valid restore with generated counts and the singleUndo control; backup-undo-consumed shows actualUndo returns8answers and consumes thecontrol. Judge visible messages/actions against DialogSicherung; persistence/atomicity/authorization are separately tested by Sentinel and cannot be accepted from photos. An imported file may legitimately appear with lastbackupnever when the local device has not created a backup; that alone is not a contradiction. Do not require screenshots to prove cryptographic guarantees.\n\nMINOR A1 CLARIFICATIONS: the complete Extras intro already explicitly locates Explain it to me for the parent on the overview; new extras-intro +extras-explain show the existing text, no copychange. Per-questNew in A1 came from an untouched syntheticchild with no triedquests, so all four starterquests legitimatelyNew; aggregate lines explicitly have noNew. Static photos cannot independently prove prioritylogic; retain that limit instead of inferring a defect from exampledata. B waiting/grouping polish and inherited tightspacing remain original nonblockingnotes for Atlas2, no redesign was applied. Deferred rolecheck before2b, historic signedbirthyearsPaket6/A4 and freshremote discovery limitation remain unchanged explicit scope, not passed by these images.\n\nOUTPUT: at most3 new substantive findings with exact image/criterion/severity/minimumcorrection; compact A1 finding1–5 disposition table with resolved/open/notproven and actual basis; updated final STATIC visual verdict PASS/PASS_WITH_NOTES/FAIL/BLOCKED and limits. Retain warranted criticism; no pressure to approve. G6 readingposition and G5 initialpaint are separatefunctionalQA, so do not mark them functionally passed. No customer acceptance/merge/deployment authority. Write only result-v2.md and stop; actual cost/model/session come only from hostmetadata, otherwiseunknown."
+}

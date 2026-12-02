@@ -1,0 +1,916 @@
+{
+  "createdAt": "2026-12-02T15:33:01.946Z",
+  "artifact": "5f7d75b9b87466c990f6cad36ed13508979bd031",
+  "sourceIndexSHA256": "0166cf19d79c0341e4ab5cc09f6a726b86f92b3ccb6c7940b2ce9d1646eee443",
+  "assembledSHA256": "064545b4586b43519aada27481cdd4b317fa12541fdad4d626d81438922ed039",
+  "buildVersion": {
+    "n": 321,
+    "major": 0,
+    "minor": 163,
+    "patch": 0,
+    "kanal": "beta",
+    "hash": "5f7d75b",
+    "date": "02.12.2026 16:32",
+    "draft": false
+  },
+  "build": "Actual appLesen(test)+appZusammensetzen; synthetic transport/hooks only afterwards; no testbauLeser",
+  "transport": "local encrypted loopback only",
+  "fixture": "Real eight-answer child round plus valid3244byte PCM WAV fixture in existing selected-child IndexedDB. Backup file downloaded by actual Back up now; genuine invalid inputs for error screenshots. No DOM text/counter/style edits.",
+  "realDevices": "NOT_RUN",
+  "screens": [
+    {
+      "file": "manual-checkboxes-1280.png",
+      "name": "manual-checkboxes",
+      "width": 1280,
+      "height": 900,
+      "reason": "Canonical G3 separate Choose focus quests manually block; actual open native checkboxes, not the read-only focus-topic summary.",
+      "scrollY": 1039,
+      "document": 2639,
+      "body": 2639,
+      "appBottom": 2638.96875,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/steuerung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": null,
+      "lastBackup": null,
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [
+        {
+          "quest": "numbers",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "round",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "combos",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "wordprob",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "detective",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "forces",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "units",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "graphs",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "opinion",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "sentences",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "examples",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "words",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "anleitung",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "library",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "poetry",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "finish",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "team",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "school",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "music",
+          "checked": false,
+          "disabled": false
+        }
+      ],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "1053cc52f7b7249a797d8bf2638026a605e825e02ebb2237212b034d5fe58944"
+    },
+    {
+      "file": "extras-intro-1280.png",
+      "name": "extras-intro",
+      "width": 1280,
+      "height": 900,
+      "reason": "Existing complete intro explicitly explains that Explain it to me is for the parent on the overview.",
+      "scrollY": 297,
+      "document": 1736,
+      "body": 1736,
+      "appBottom": 1735.703125,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": null,
+      "lastBackup": null,
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": "What your child can choose alongside tasks, usually after a round with a star. Explain it to me appears for you on the overview.",
+      "hoverNoneAfterCapture": true,
+      "sha256": "8647af233892ffd1d66f4cda9b4765637fa5c1d1742cff093604fddf64d9cbab"
+    },
+    {
+      "file": "extras-explain-1280.png",
+      "name": "extras-explain",
+      "width": 1280,
+      "height": 900,
+      "reason": "Actual Explain it to me parent control; continuation of the separately captured intro.",
+      "scrollY": 759,
+      "document": 1736,
+      "body": 1736,
+      "appBottom": 1735.703125,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": null,
+      "lastBackup": null,
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": "What your child can choose alongside tasks, usually after a round with a star. Explain it to me appears for you on the overview.",
+      "hoverNoneAfterCapture": true,
+      "sha256": "686e5c463627e45fc9d4248268ad098ebcdb0fe334dbdfbb31efcfdab6ee5cd8"
+    },
+    {
+      "file": "backup-saved-1280.png",
+      "name": "backup-saved",
+      "width": 1280,
+      "height": 900,
+      "reason": "Actual download from Back up now; actual populated last-backup day and generated counts8 answers/0 sheets/1 recording.",
+      "scrollY": 0,
+      "document": 900,
+      "body": 900,
+      "appBottom": 900,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "Saved: 8 answers · 9 stars · 0 badges · 0 practice sheets · 1 recordings",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "d0d299540b17f79b3ae53c03daa2e81d8998575b8383de6af5dff80236c5d490"
+    },
+    {
+      "file": "bq-5001-input-1280.png",
+      "name": "bq-5001-input",
+      "width": 1280,
+      "height": 900,
+      "reason": "Genuine selected invalid input produces the product error; no result text is injected. Learning answers stay8.",
+      "scrollY": 0,
+      "document": 900,
+      "body": 900,
+      "appBottom": 900,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "BQ-5001 · This is not a Big Quest backup.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "e50ede85989d4b27f5afcf112c1b56b8e7d3042a15d375390ab37bab59cc70e5"
+    },
+    {
+      "file": "bq-5001-help-1280.png",
+      "name": "bq-5001-help",
+      "width": 1280,
+      "height": 900,
+      "reason": "Existing real Messages and solutions route for the same actual error code.",
+      "scrollY": 439,
+      "document": 1339,
+      "body": 1339,
+      "appBottom": 1339.40625,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5001",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "1cc5b774abdcc645f77bcce0f38a2549161337acbe5c047ad2028604aaad4fe7"
+    },
+    {
+      "file": "bq-5002-input-1280.png",
+      "name": "bq-5002-input",
+      "width": 1280,
+      "height": 900,
+      "reason": "Genuine selected invalid input produces the product error; no result text is injected. Learning answers stay8.",
+      "scrollY": 0,
+      "document": 900,
+      "body": 900,
+      "appBottom": 900,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "BQ-5002 · This backup belongs to a different child.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "f8875ca0c8a99a4dc68d3de046e2dfae05651d4e14a498ffd9d71e11426772bd"
+    },
+    {
+      "file": "bq-5002-help-1280.png",
+      "name": "bq-5002-help",
+      "width": 1280,
+      "height": 900,
+      "reason": "Existing real Messages and solutions route for the same actual error code.",
+      "scrollY": 439,
+      "document": 1339,
+      "body": 1339,
+      "appBottom": 1339.40625,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5002",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "5fce0bdd89101a826343ea8bf7b66b8f7a2f42e5c5f3ba650c97611caf13837b"
+    },
+    {
+      "file": "bq-5003-input-1280.png",
+      "name": "bq-5003-input",
+      "width": 1280,
+      "height": 900,
+      "reason": "Genuine selected invalid input produces the product error; no result text is injected. Learning answers stay8.",
+      "scrollY": 0,
+      "document": 900,
+      "body": 900,
+      "appBottom": 900,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "BQ-5003 · The file is damaged or was changed.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "2c9ecc12f39c0bfcf8b604d711a402885a68a9819c13d9a7b8e94c4abc15f453"
+    },
+    {
+      "file": "bq-5003-help-1280.png",
+      "name": "bq-5003-help",
+      "width": 1280,
+      "height": 900,
+      "reason": "Existing real Messages and solutions route for the same actual error code.",
+      "scrollY": 439,
+      "document": 1339,
+      "body": 1339,
+      "appBottom": 1339.40625,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5003",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "0552269551975f223891ec00b41b17f7bb1abf72e9bc7bf5bb49de460a5b944a"
+    },
+    {
+      "file": "backup-restored-one-undo-1280.png",
+      "name": "backup-restored-one-undo",
+      "width": 1280,
+      "height": 900,
+      "reason": "Actual valid restore replaces8 answers with0 and the recording set; generated result counts and one Undo button with actual last-backup date.",
+      "scrollY": 0,
+      "document": 900,
+      "body": 900,
+      "appBottom": 900,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "✓ Restored: 0 answers · 0 practice sheets · 1 recordings. Titles, stars and badges stay as they were.",
+      "lastBackup": "2026-12-02",
+      "answers": 0,
+      "undoButton": true,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "953329b674b3e57921b390f9ac496758067c3c9936d110f089c0b4c4fd3f7fad"
+    },
+    {
+      "file": "backup-undo-consumed-1280.png",
+      "name": "backup-undo-consumed",
+      "width": 1280,
+      "height": 900,
+      "reason": "Actual one-time Undo returns8 answers; Undo control is consumed, actual completion text.",
+      "scrollY": 0,
+      "document": 900,
+      "body": 900,
+      "appBottom": 900,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "✓ The progress from before the restore is back.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "5436cf83b64d3093c5ddeb050c70880267607ef7f7a2fc11f1d302d02307b88c"
+    },
+    {
+      "file": "manual-checkboxes-390.png",
+      "name": "manual-checkboxes",
+      "width": 390,
+      "height": 844,
+      "reason": "Canonical G3 separate Choose focus quests manually block; actual open native checkboxes, not the read-only focus-topic summary.",
+      "scrollY": 1291,
+      "document": 3195,
+      "body": 3195,
+      "appBottom": 3194.609375,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/steuerung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [
+        {
+          "quest": "numbers",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "round",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "combos",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "wordprob",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "detective",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "forces",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "units",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "graphs",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "opinion",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "sentences",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "examples",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "words",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "anleitung",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "library",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "poetry",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "finish",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "team",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "school",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "quest": "music",
+          "checked": false,
+          "disabled": false
+        }
+      ],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "61b66401e4e2c755ea6b12825862bd6ebe8155c254bde3ce276732814841afba"
+    },
+    {
+      "file": "extras-intro-390.png",
+      "name": "extras-intro",
+      "width": 390,
+      "height": 844,
+      "reason": "Existing complete intro explicitly explains that Explain it to me is for the parent on the overview.",
+      "scrollY": 297,
+      "document": 2250,
+      "body": 2250,
+      "appBottom": 2250.484375,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": "What your child can choose alongside tasks, usually after a round with a star. Explain it to me appears for you on the overview.",
+      "hoverNoneAfterCapture": true,
+      "sha256": "ec166327dc48d6620ebeb8207f31fb2b352691cb5bdb7976d7ccaa4248bade20"
+    },
+    {
+      "file": "extras-explain-390.png",
+      "name": "extras-explain",
+      "width": 390,
+      "height": 844,
+      "reason": "Actual Explain it to me parent control; continuation of the separately captured intro.",
+      "scrollY": 876,
+      "document": 2250,
+      "body": 2250,
+      "appBottom": 2250.484375,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": "What your child can choose alongside tasks, usually after a round with a star. Explain it to me appears for you on the overview.",
+      "hoverNoneAfterCapture": true,
+      "sha256": "7787ea6e38f7fe10d37003fc718d9a41c8f8f8d68b955f157fe0506e7cedcd3b"
+    },
+    {
+      "file": "backup-saved-390.png",
+      "name": "backup-saved",
+      "width": 390,
+      "height": 844,
+      "reason": "Actual download from Back up now; actual populated last-backup day and generated counts8 answers/0 sheets/1 recording.",
+      "scrollY": 68,
+      "document": 912,
+      "body": 912,
+      "appBottom": 912.234375,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "Saved: 8 answers · 9 stars · 0 badges · 0 practice sheets · 1 recordings",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "e30994b0fbe401908a6d6faa1799da1c720846d7876d8bbf40bb5e125f0d0a31"
+    },
+    {
+      "file": "bq-5001-input-390.png",
+      "name": "bq-5001-input",
+      "width": 390,
+      "height": 844,
+      "reason": "Genuine selected invalid input produces the product error; no result text is injected. Learning answers stay8.",
+      "scrollY": 47,
+      "document": 891,
+      "body": 891,
+      "appBottom": 891.171875,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "BQ-5001 · This is not a Big Quest backup.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "0a5fd8d46be53fd193c120f2abbd929727c659d47ce39b790899f003d18fd894"
+    },
+    {
+      "file": "bq-5001-help-390.png",
+      "name": "bq-5001-help",
+      "width": 390,
+      "height": 844,
+      "reason": "Existing real Messages and solutions route for the same actual error code.",
+      "scrollY": 522,
+      "document": 1604,
+      "body": 1604,
+      "appBottom": 1604.46875,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5001",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "63bc083c969224d375c4973b7591202eec3d81ed75a91d2c306389be09e40eac"
+    },
+    {
+      "file": "bq-5001-help-bottom-390.png",
+      "name": "bq-5001-help-bottom",
+      "width": 390,
+      "height": 844,
+      "reason": "Original phone continuation: complete existing effect and action for the error.",
+      "scrollY": 278,
+      "document": 1604,
+      "body": 1604,
+      "appBottom": 1604.46875,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5001",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "09defa7c2163413dedf0aa12da7d6fd16770af0b386090c838d116030a954984"
+    },
+    {
+      "file": "bq-5002-input-390.png",
+      "name": "bq-5002-input",
+      "width": 390,
+      "height": 844,
+      "reason": "Genuine selected invalid input produces the product error; no result text is injected. Learning answers stay8.",
+      "scrollY": 68,
+      "document": 912,
+      "body": 912,
+      "appBottom": 912.234375,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "BQ-5002 · This backup belongs to a different child.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "6b815f5c0d193a70f78fcbfe32e3c8110229c03d17eae5a838f4de90be349362"
+    },
+    {
+      "file": "bq-5002-help-390.png",
+      "name": "bq-5002-help",
+      "width": 390,
+      "height": 844,
+      "reason": "Existing real Messages and solutions route for the same actual error code.",
+      "scrollY": 587,
+      "document": 1629,
+      "body": 1629,
+      "appBottom": 1628.78125,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5002",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "d6c51e2e3155e121227029d9a04844c6e8c0f91d5ff61bc99e50aae43874ef1c"
+    },
+    {
+      "file": "bq-5002-help-bottom-390.png",
+      "name": "bq-5002-help-bottom",
+      "width": 390,
+      "height": 844,
+      "reason": "Original phone continuation: complete existing effect and action for the error.",
+      "scrollY": 376,
+      "document": 1629,
+      "body": 1629,
+      "appBottom": 1628.78125,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5002",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "e113076270aa042b96fd37e83b692f44df9c880255816004e96815d31d7ff24c"
+    },
+    {
+      "file": "bq-5003-input-390.png",
+      "name": "bq-5003-input",
+      "width": 390,
+      "height": 844,
+      "reason": "Genuine selected invalid input produces the product error; no result text is injected. Learning answers stay8.",
+      "scrollY": 68,
+      "document": 912,
+      "body": 912,
+      "appBottom": 912.234375,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "BQ-5003 · The file is damaged or was changed.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "11c207f164f4301da1667a5ec11193381e260a400a182df2c26c4471c7014120"
+    },
+    {
+      "file": "bq-5003-help-390.png",
+      "name": "bq-5003-help",
+      "width": 390,
+      "height": 844,
+      "reason": "Existing real Messages and solutions route for the same actual error code.",
+      "scrollY": 661,
+      "document": 1629,
+      "body": 1629,
+      "appBottom": 1628.78125,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5003",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "cd2af1ba0e4f0e4be45719bb2ee8d63cbf4aec22b14c25a8d2a9cc9624483ed1"
+    },
+    {
+      "file": "bq-5003-help-bottom-390.png",
+      "name": "bq-5003-help-bottom",
+      "width": 390,
+      "height": 844,
+      "reason": "Original phone continuation: complete existing effect and action for the error.",
+      "scrollY": 450,
+      "document": 1629,
+      "body": 1629,
+      "appBottom": 1628.78125,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/hilfe/BQ-5003",
+      "backupMessage": null,
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "bf6ae294cdb7d7f5016628ffcba4b154ef34a40eaf6a006ba868ba3906d91b5e"
+    },
+    {
+      "file": "backup-restored-one-undo-390.png",
+      "name": "backup-restored-one-undo",
+      "width": 390,
+      "height": 844,
+      "reason": "Actual valid restore replaces8 answers with0 and the recording set; generated result counts and one Undo button with actual last-backup date.",
+      "scrollY": 133,
+      "document": 977,
+      "body": 977,
+      "appBottom": 977.296875,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "✓ Restored: 0 answers · 0 practice sheets · 1 recordings. Titles, stars and badges stay as they were.",
+      "lastBackup": "2026-12-02",
+      "answers": 0,
+      "undoButton": true,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "b2fc362eace85a1e0a1384a4186f221095216862276649cd6318c05101287028"
+    },
+    {
+      "file": "backup-undo-consumed-390.png",
+      "name": "backup-undo-consumed",
+      "width": 390,
+      "height": 844,
+      "reason": "Actual one-time Undo returns8 answers; Undo control is consumed, actual completion text.",
+      "scrollY": 68,
+      "document": 912,
+      "body": 912,
+      "appBottom": 912.234375,
+      "hoverNoneBeforeCapture": true,
+      "fonts": [
+        "Fredoka",
+        "Nunito"
+      ],
+      "overflow": false,
+      "path": "#eltern/einstellungen/sicherung?kind=p_61ET5MHT0523055QR3H3TP8YBX",
+      "backupMessage": "✓ The progress from before the restore is back.",
+      "lastBackup": "2026-12-02",
+      "answers": 8,
+      "undoButton": false,
+      "manualCheckboxes": [],
+      "extraIntro": null,
+      "hoverNoneAfterCapture": true,
+      "sha256": "d23257f7ddde6ffc9bd9aa3de92d9b7a1b3409298716a57ce0196b231c69adbb"
+    }
+  ]
+}
