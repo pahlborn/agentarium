@@ -385,6 +385,37 @@ def get_json(path):
     return json.loads(data)
 
 
+# Im Repository liegt die Liste unter journal/quellen.json. Die Veroeffentlichungs-
+# Jobs laufen ohne Checkout aus `relay-prepared/`; dorthin legt `prepare` eine
+# Kopie neben dieses Skript, mit im Manifest.
+_NEBEN = Path(__file__).resolve().parent / 'journal-quellen.json'
+JOURNAL_QUELLEN = _NEBEN if _NEBEN.exists() else Path(__file__).resolve().parent.parent / 'journal' / 'quellen.json'
+
+
+def journal_issues():
+    """Die Journale in Lesereihenfolge; das letzte ist das aktive.
+
+    Issue #2 nimmt seit dem 2.12.2026 nichts mehr an (2.500 Kommentare, #146).
+    Welche Journale es gibt, steht an genau einer Stelle: journal/quellen.json.
+    Gelesen werden fuer den Wiederholungsschutz ALLE, geschrieben wird nur in
+    das letzte. Ist die Datei ungueltig, bricht der Lauf ab (fail closed) --
+    ein Wiederholungsschutz ueber ein unvollstaendiges Journal waere keiner.
+    """
+    value = json.loads(JOURNAL_QUELLEN.read_text(encoding='utf-8'))
+    rows = value.get('quellen') if isinstance(value, dict) else None
+    if value.get('schema') != 'agentarium.journalquellen.v1' or not isinstance(rows, list) or not rows:
+        raise ValueError('journal sources invalid')
+    issues = []
+    for index, row in enumerate(rows):
+        issue = row.get('issue') if isinstance(row, dict) else None
+        active = isinstance(row, dict) and row.get('status') == 'aktiv'
+        if (not isinstance(issue, int) or isinstance(issue, bool) or not 0 < issue < 10**6 or
+                (issues and issue <= issues[-1]) or active != (index == len(rows) - 1)):
+            raise ValueError('journal sources invalid')
+        issues.append(issue)
+    return issues
+
+
 def pages(path, field):
     result = []
     for page in range(1, 101):
@@ -503,7 +534,10 @@ def record(value, row, job, delivery):
 
 def journal(context):
     found = set()
-    for row in pages('/issues/2/comments', None):
+    rows = []
+    for issue in journal_issues():
+        rows.extend(pages(f'/issues/{issue}/comments', None))
+    for row in rows:
         if str((row.get('user') or {}).get('id')) != '41898282':
             continue
         body = row.get('body')

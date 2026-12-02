@@ -1,0 +1,8 @@
+{
+  "schema": "agentarium.journalquellen.v1",
+  "hinweis": "Die Journale in Lesereihenfolge. Das letzte ist das aktive und nimmt neue Meldungen auf; alle davor sind abgeschlossen und bleiben unveraendert lesbar. Eine Aenderung hier gilt fuer Monitor und Melder gemeinsam (AG-MON-JOURNAL-002, #146).",
+  "quellen": [
+    { "issue": 2, "status": "voll", "bis_kommentar": 7343433609, "seit": "2026-10-13", "voll_seit": "2026-12-02" },
+    { "issue": 147, "status": "aktiv", "seit": "2026-12-02" }
+  ]
+}

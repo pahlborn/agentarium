@@ -169,7 +169,7 @@ def api(path: str, payload: dict | None = None):
 
 
 def post_issue(body: str):
-    return api("/issues/2/comments", {"body": body})
+    return api(f"/issues/{runtime.journal_issues()[-1]}/comments", {"body": body})
 
 
 def marker(task_id: str, source_commit: str, phase: str,
@@ -297,18 +297,20 @@ def trusted_terminal_row(row: object, task_id: str, source_commit: str) -> bool:
 
 
 def history_contains_terminal(task_id: str, source_commit: str) -> bool:
-    page = 1
-    while True:
-        rows = api(f"/issues/2/comments?per_page=100&page={page}")
-        if not isinstance(rows, list):
-            raise RuntimeError("invalid comment history")
-        if any(trusted_terminal_row(row, task_id, source_commit) for row in rows):
-            return True
-        if len(rows) < 100:
-            return False
-        page += 1
-        if page > 10000:
-            raise RuntimeError("history end not proven")
+    for issue in runtime.journal_issues():
+        page = 1
+        while True:
+            rows = api(f"/issues/{issue}/comments?per_page=100&page={page}")
+            if not isinstance(rows, list):
+                raise RuntimeError("invalid comment history")
+            if any(trusted_terminal_row(row, task_id, source_commit) for row in rows):
+                return True
+            if len(rows) < 100:
+                break
+            page += 1
+            if page > 10000:
+                raise RuntimeError("history end not proven")
+    return False
 
 
 def manifest(root: Path) -> dict[str, str]:
@@ -375,6 +377,9 @@ def prepare() -> None:
     }}, indent=2))
     shutil.copy2(Path(__file__).resolve(), PREPARED / "relay_driver.py")
     shutil.copy2(Path(runtime.__file__).resolve(), PREPARED / "claude_runtime_events.py")
+    # Die Journalliste reist mit: Die Veroeffentlichungs-Jobs haben keinen
+    # Checkout und muessen dasselbe aktive Journal treffen (#146).
+    shutil.copy2(runtime.JOURNAL_QUELLEN, PREPARED / "journal-quellen.json")
     (PREPARED / "manifest.json").write_text(json.dumps(manifest(PREPARED), indent=2))
 
 
