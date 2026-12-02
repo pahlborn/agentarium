@@ -18,7 +18,11 @@
         und Laeufe (Bezeichnung aus dem Anstoss).
 
    Abnahme B: bei 3.500 der ruhige Hinweis, bei 4.500 der deutliche, bei
-   3.499 keiner. Abnahme D: Antippen eines Tages springt dorthin; der Stand
+   3.499 keiner.
+   2.12.2026 (AG-MON-JOURNAL-002): #2 wurde bei 2.500 Kommentaren gesperrt --
+   GitHubs Grenze je Issue, nicht die des Monitors. Seitdem zaehlt das
+   aktive Journal gegen 2.500, dieselben Stufen: 1.750 ruhig, 2.250
+   deutlich, 1.749 nichts; der Rat heisst "Folgejournal" statt "aufraeumen". Abnahme D: Antippen eines Tages springt dorthin; der Stand
    entspricht dem beim Verbinden zu diesem Zeitpunkt.
 
    WIE GEWARTET WIRD. Auf den Zustand, nicht auf feste Zeiten (Lehre aus
@@ -158,9 +162,14 @@ async function oeffnen(b, tisch, opt) {
     const m = /[?&]page=(\d+)/.exec(r.request().url());
     const seite = m ? +m[1] : 1;
     if (daten.verzoegerung) await new Promise(x => setTimeout(x, daten.verzoegerung));
+    /* Seit AG-MON-JOURNAL-002 liest der Monitor #2 (voll) und das aktive
+       Folgejournal. Die Probe legt ihre Kommentare ins aktive Journal; #2
+       bleibt hier leer. Der Hinweis zaehlt das aktive Journal. */
+    const iss = /issues\/(\d+)\/comments/.exec(r.request().url());
+    const liste = (iss && iss[1] === '2') ? [] : daten.liste;
     r.fulfill({ status: 200, contentType: 'application/json',
                 headers: { ETag: 'W/"ag-archiv2-' + abrufe + '"' },
-                body: JSON.stringify(daten.liste.slice((seite - 1) * 100, seite * 100)) });
+                body: JSON.stringify(liste.slice((seite - 1) * 100, seite * 100)) });
   });
   await s.goto(tisch.adr + '?live=github', { waitUntil: 'load' });
   try {
@@ -209,32 +218,35 @@ async function oeffnen(b, tisch, opt) {
       document.querySelector('#agWas .wPlatz')].filter(Boolean).map(e => {
         const c = getComputedStyle(e); return c.animationName + '/' + c.transitionDuration; }).join(' '));
 
-    console.log('B1 — 3.499 Kommentare: kein Hinweis');
-    let o = await oeffnen(b, tisch, { kommentare: prosa(3499) });
+    /* 2.12.2026 (AG-MON-JOURNAL-002): Die Grenze ist GitHubs 2.500 je
+       Journal, nicht mehr das Gedaechtnis (5.000). Peters Stufen bleiben:
+       70 % = 1.750, 90 % = 2.250. */
+    console.log('B1 — 1.749 Kommentare im aktiven Journal: kein Hinweis');
+    let o = await oeffnen(b, tisch, { kommentare: prosa(1749) });
     let g = await gh(o.s), p = await platz(o.s);
-    zeile('gelesen', g.zahl.kommentareGesamt, 3499);
+    zeile('gelesen', g.zahl.kommentareGesamt, 1749);
     console.log('        Verbindungsdauer gemessen: ' + g.zahl.verbindenMs + ' ms');
     zeile('Tafel: kein Hinweis zur Zahl', teil(p.tafel, 'zahl'), '');
     zeile('Blatt: kein Hinweis zur Zahl', teil(p.blatt, 'zahl'), '');
     zeile('Dauerhinweis genau dann, wenn ≥ 5 s', !!teil(p.tafel, 'dauer'), g.zahl.verbindenMs >= 5000);
     zeile('sonst nichts in der Tafel', p.tafel.replace(teil(p.tafel, 'dauer'), ''), '');
 
-    console.log('\nB2 — derselbe Stand, ein neuer Kommentar kommt live dazu: 3.500');
-    o.daten.liste = prosa(3500);
-    await o.s.waitForFunction(() => window.__agGithub.stand().zahl.kommentareGesamt === 3500,
+    console.log('\nB2 — derselbe Stand, ein neuer Kommentar kommt live dazu: 1.750');
+    o.daten.liste = prosa(1750);
+    await o.s.waitForFunction(() => window.__agGithub.stand().zahl.kommentareGesamt === 1750,
                               null, { timeout: 20000 });
     p = await platz(o.s);
-    zeile('Tafel: ruhiger Hinweis', teil(p.tafel, 'zahl'), 'Meldungen: 3.500 von 5.000 — Aufräumen empfohlen');
+    zeile('Tafel: ruhiger Hinweis', teil(p.tafel, 'zahl'), 'Meldungen: 1.750 von 2.500 in Journal #147 — Folgejournal vorbereiten');
     zeile('Tafel: Stufe', p.tafelStufe, 'ruhig');
-    zeile('Blatt: derselbe Hinweis', teil(p.blatt, 'zahl'), 'Meldungen: 3.500 von 5.000 — Aufräumen empfohlen');
+    zeile('Blatt: derselbe Hinweis', teil(p.blatt, 'zahl'), 'Meldungen: 1.750 von 2.500 in Journal #147 — Folgejournal vorbereiten');
     zeile('Blatt: Stufe', p.blattStufe, 'ruhig');
     alleFehler.push(...o.seitenFehler); await o.q.close();
 
     for (const [vp, name] of [[QUER, 'quer'], [HOCH, 'hoch']]) {
-      console.log('\nB3 — 4.500 Kommentare: deutlicher Hinweis (iPad ' + name + ')');
-      o = await oeffnen(b, tisch, { kommentare: prosa(4500), viewport: vp, touch: true });
+      console.log('\nB3 — 2.250 Kommentare: deutlicher Hinweis (iPad ' + name + ')');
+      o = await oeffnen(b, tisch, { kommentare: prosa(2250), viewport: vp, touch: true });
       p = await platz(o.s);
-      zeile('Tafel: deutlicher Hinweis', teil(p.tafel, 'zahl'), 'Meldungen: 4.500 von 5.000 — fast voll, bitte aufräumen');
+      zeile('Tafel: deutlicher Hinweis', teil(p.tafel, 'zahl'), 'Meldungen: 2.250 von 2.500 in Journal #147 — fast voll, Folgejournal anlegen');
       zeile('Blatt: derselbe Hinweis', p.blatt, p.tafel);
       zeile('Tafel: Stufe', p.tafelStufe, 'deutlich');
       zeile('Blatt: Stufe', p.blattStufe, 'deutlich');

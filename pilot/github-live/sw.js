@@ -1,4 +1,4 @@
-/* Der Arbeiter. Fassung 108.
+/* Der Arbeiter. Fassung 109.
 
    Zwei Dinge sind hier mit Absicht so und nicht anders:
 
@@ -22,7 +22,7 @@
    zu Ende laufen duerfen.
 */
 const EIGEN = 'agentarium-pilot-v';
-const VORRAT = EIGEN + '108';
+const VORRAT = EIGEN + '109';
 const STUECKE = ['./', 'index.html', 'manifest.webmanifest', 'github-live.js', 'work-status.js',
                  'icon-120.png', 'icon-152.png', 'icon-180.png',
                  'icon-192.png', 'icon-512.png'];
@@ -68,6 +68,9 @@ self.addEventListener('fetch', e => {
      Vorrat bedient, erschiene ein neues Projekt erst beim uebernaechsten
      Oeffnen -- und ein entferntes stuende weiter da. */
   if (u.pathname.endsWith('/projekte/verzeichnis.json')) return;
+  /* AG-MON-JOURNAL-002: ebenso die Journalliste. Aus dem Vorrat gelesen,
+     fragte ein Monitor nach einem Journalwechsel weiter das volle Journal. */
+  if (u.pathname.endsWith('/journal/quellen.json')) return;
   e.respondWith((async () => {
     const v = await caches.open(VORRAT);
     const da = await v.match(e.request, { ignoreSearch: true });
