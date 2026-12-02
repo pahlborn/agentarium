@@ -1,0 +1,12 @@
+{
+  "schema": "agentarium.relay-activation.v2",
+  "task_id": "AG-BQ-P3S3-VISUAL-20261202-A2",
+  "authorized": true,
+  "source_commit": "28f39f1404a1e107d334f7326b07551e4186359f",
+  "role": "coding-agent",
+  "request": "handoffs/bq-p3s3-claude-compare-a2-20261202/request-v2.json",
+  "handback": "handoffs/bq-p3s3-claude-compare-a2-20261202/result-v2.md",
+  "model": "sonnet",
+  "max_turns": 56,
+  "max_budget_usd": 3
+}
