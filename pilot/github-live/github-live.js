@@ -229,6 +229,9 @@
                   Verbindung gelesen hat (Basis und live, mit und ohne
                   Marker), und wie lange das Verbinden gedauert hat. */
                kommentareGesamt: 0, verbindenMs: 0,
+               /* AG-MON-JOURNAL-002: Kommentare im AKTIVEN Journal -- daran
+                  haengt GitHubs Grenze von 2.500 je Issue. */
+               kommentareAktiv: 0,
                /* AG-LAUFZEIT-001: Laufzeitbelege des Relais */
                laufzeit: 0, laufzeitAbgewiesen: 0, laufzeitUebersprungen: 0, laufzeitKosten: 0 };
 
@@ -584,20 +587,28 @@
      Platz im Gedaechtnis (`Z.kommentare`).
      Stufen nach Peter: ab 70 % ruhig, ab 90 % deutlich, darunter nichts.
      Dazu die Verbindungsdauer: ab 5 s ebenfalls ein ruhiger Hinweis.
-     Kein Blinken, keine Bewegung: eine Zeile in der Tafel und eine im Blatt. */
-  var PLATZ_GRENZE = MAX_IDS, PLATZ_RUHIG = 3500, PLATZ_DEUTLICH = 4500,
+     Kein Blinken, keine Bewegung: eine Zeile in der Tafel und eine im Blatt.
+
+     AG-MON-JOURNAL-002 (2.12.2026): DIE FALSCHE GRENZE. Gemessen wurde das
+     Gedaechtnis des Monitors (5.000), gesperrt hat aber GitHub: kein
+     Kommentar mehr ab 2.500 je Issue (#146). Bei 2.500 Kommentaren auf #2
+     stand der Hinweis noch bei 50 % und schwieg. Jetzt zaehlt das AKTIVE
+     Journal gegen GitHubs Grenze; dieselben Stufen, 70 und 90 %. Der Rat
+     heisst nicht mehr "aufraeumen" -- ein Journal wird nicht geleert,
+     sondern bekommt ein Folgejournal (`journal/quellen.json`). */
+  var PLATZ_GRENZE = 2500, PLATZ_RUHIG = 1750, PLATZ_DEUTLICH = 2250,
       LANGSAM_MS = 5000;
   function tausender(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
   function sekunden(ms) { return (Math.round(ms / 100) / 10).toFixed(1).replace('.', ','); }
   function platzStand() {
-    var n = zahl.kommentareGesamt, an = Z.phase === 'verbunden';
+    var n = zahl.kommentareAktiv, an = Z.phase === 'verbunden';
     var stufe = !an ? '' : (n >= PLATZ_DEUTLICH ? 'deutlich' : (n >= PLATZ_RUHIG ? 'ruhig' : ''));
     var langsam = an && zahl.verbindenMs >= LANGSAM_MS;
     var teile = [];
     if (stufe)
       teile.push('Meldungen: ' + (basisGrenzen.seitenDeckel ? 'mindestens ' : '') +
-                 tausender(n) + ' von ' + tausender(PLATZ_GRENZE) + ' — ' +
-                 (stufe === 'deutlich' ? 'fast voll, bitte aufräumen' : 'Aufräumen empfohlen'));
+                 tausender(n) + ' von ' + tausender(PLATZ_GRENZE) + ' in Journal #' + journalAktiv + ' — ' +
+                 (stufe === 'deutlich' ? 'fast voll, Folgejournal anlegen' : 'Folgejournal vorbereiten'));
     if (langsam)
       teile.push('Verbinden dauerte ' + sekunden(zahl.verbindenMs) + ' s — Aufräumen empfohlen');
     return { stufe: stufe || (langsam ? 'ruhig' : ''), text: teile.join(' · '),
@@ -1156,7 +1167,7 @@
      `basisIds` und erst nach VOLLSTAENDIGEM Aufbau in `bekannte` -- sonst
      gingen bei einem abgebrochenen und wiederholten Aufbau die Ereignisse
      "waehrend Aufbau" als vermeintlich doppelt verloren. */
-  function verarbeiten(liste, modus, spaeter, basisIds) {
+  function verarbeiten(liste, modus, spaeter, basisIds, issue) {
     for (var i = 0; i < liste.length; i++) {
       var c = liste[i];
       var cid = (c && (typeof c.id === 'number' || typeof c.id === 'string')) ? String(c.id) : '';
@@ -1164,6 +1175,7 @@
       if (Z.kommentare.hat(cid)) continue;            /* schon gesehen (Seiten, Neulesen) */
       Z.kommentare.add(cid);
       zahl.kommentareGesamt++;
+      if (issue === journalAktiv) zahl.kommentareAktiv++;
       if (modus === 'basis') zahl.basisKommentare++;
       if (laufzeitKommentar(c, modus)) continue;
       var p = pruefen(c);
@@ -1350,7 +1362,7 @@
       if (n === MAX_SEITEN - 1 && modus === 'basis') basisGrenzen.seitenDeckel = true;
       var a = await holen(seite, g, issue);
       if (a.status === 304 || !a.items.length) return;
-      verarbeiten(a.items, modus, spaeter, basisIds);
+      verarbeiten(a.items, modus, spaeter, basisIds, issue);
       if (issue === journalAktiv) { Z.seite = seite; Z.anzahl = a.items.length; }
       var nx = naechste(a.link, seite, issue);
       if (nx) { seite = nx; continue; }
@@ -1701,7 +1713,7 @@
   async function aufbau(g) {
     Z.kommentare.leeren(); Z.etags = {}; Z.seite = 1; Z.anzahl = 0;
     zahl.basisKommentare = 0; zahl.basisMarkiert = 0;
-    zahl.kommentareGesamt = 0; zahl.verbindenMs = 0;
+    zahl.kommentareGesamt = 0; zahl.kommentareAktiv = 0; zahl.verbindenMs = 0;
     zahl.laufzeit = 0; zahl.laufzeitAbgewiesen = 0; zahl.laufzeitUebersprungen = 0; zahl.laufzeitKosten = 0;
     basisLaufzeit.length = 0; laufzeitIds.leeren(); laufzeitEnden.leeren();
     basisLeben.length = 0; basisBall.length = 0;
@@ -1833,7 +1845,7 @@
       return;
     }
     if (!a.items.length && Z.seite > 1) { Z.seite--; Z.anzahl = 100; return; }  /* geloescht */
-    verarbeiten(a.items, 'live');
+    verarbeiten(a.items, 'live', undefined, undefined, journalAktiv);
     Z.anzahl = a.items.length;
     var nx = naechste(a.link, Z.seite, journalAktiv);
     if (nx) await vorwaerts(nx, g, 'live');

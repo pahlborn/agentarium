@@ -15,7 +15,7 @@
         nicht, weil das Feld hier ihre Wirkung nicht hat
      B  jede Vorfuehrung spielt die Geisterhand (Zeigerereignisse mit ihrer
         Kennung auf dem Feld), GENAU DIE vorgefuehrte Wirkung feuert im Feld
-        (ihr Lebenszeichen in `PULS`, wie das Pult es anzeigt; bis 3 s nach
+        (ihr Lebenszeichen in `PULS`, wie das Pult es anzeigt; bis 8 s nach
         dem Ende -- Funken springen, wenn ein Lichtpunkt vergeht), das Feld
         leuchtet sichtbar (mindestens 300 Punkte ueber dem Grund; Wurf und
         Umlauf sind vor allem Bewegung -- im Prueflauf kam der Wurf bei
@@ -191,11 +191,13 @@ const NACHGEBAUT = ['stroemung', 'schleife', 'sog', 'stoss', 'stimmen', 'strang'
       }
       const zeiger = await o.s.evaluate(() => window.__geistZeiger);
       await o.s.evaluate(() => window.__agRuhe.still());
-      await o.s.waitForTimeout(3000);
-      const wirkung = art.slice(5);
-      const feuert = await o.s.evaluate((k) => !!(window.PULS && window.PULS[k] > window.__t0), wirkung);
+      /* Funken springen erst, wenn ein Lichtpunkt vergeht -- unter Last bis
+         ueber 3 s nach dem Ende (lokaler Volllauf 2.12.). Bis zu 8 s warten. */
+      const wirkung = art.slice(5), t1 = Date.now();
+      const feuert = await o.s.waitForFunction((k) => !!(window.PULS && window.PULS[k] > window.__t0),
+        wirkung, { timeout: 8000 }).then(() => true, () => false);
       await o.s.evaluate(() => window.__agRuhe.still());
-      await o.s.waitForTimeout(17000);               /* zusammen 20 s nach dem Ende */
+      await o.s.waitForTimeout(Math.max(0, 20000 - (Date.now() - t1)));   /* zusammen 20 s nach dem Ende */
       const rest = await leuchtend(o.s, rechner);
       const auf = hoch - grund;
       console.log('        ' + art.padEnd(16) + ' Hand ' + zeiger + ' Züge · Grund ' + grund + ' · höchstens ' + hoch +
