@@ -193,9 +193,27 @@ const NACHGEBAUT = ['stroemung', 'schleife', 'sog', 'stoss', 'stimmen', 'strang'
       await o.s.evaluate(() => window.__agRuhe.still());
       /* Funken springen erst, wenn ein Lichtpunkt vergeht -- unter Last bis
          ueber 3 s nach dem Ende (lokaler Volllauf 2.12.). Bis zu 8 s warten. */
-      const wirkung = art.slice(5), t1 = Date.now();
-      const feuert = await o.s.waitForFunction((k) => !!(window.PULS && window.PULS[k] > window.__t0),
+      const wirkung = art.slice(5); let t1 = Date.now();
+      const pulsDa = () => o.s.waitForFunction((k) => !!(window.PULS && window.PULS[k] > window.__t0),
         wirkung, { timeout: 8000 }).then(() => true, () => false);
+      let feuert = await pulsDa(), versuche = 1;
+      /* 2.12.2026, Rerun auf main rot: "funken" ist ZUFALL MIT ABSICHT. Nur
+         etwa jedes zwoelfte Korn ist gross, und ein grosses zerspringt beim
+         Verloeschen mit 34 % -- der Startwert wechselt bei jedem Laden. Ein
+         einzelner Durchlauf ohne Funken ist also erlaubt; drei hintereinander
+         ohne sind es nicht (geschaetzt unter 1 zu 1.000). Gleiches Mass fuer
+         jede Wirkung, damit keine eine Sonderregel bekommt. */
+      while (!feuert && versuche < 3) {
+        versuche++;
+        await o.s.evaluate((a) => window.__agRuhe.zeigen(a), art);
+        const t2 = Date.now();
+        while (await o.s.evaluate(() => !!window.__agStand().leerlauf) && Date.now() - t2 < 25000)
+          await o.s.waitForTimeout(250);
+        await o.s.evaluate(() => window.__agRuhe.still());
+        t1 = Date.now();   /* die 20 s zaehlen ab dem Ende des letzten Durchlaufs */
+        feuert = await pulsDa();
+      }
+      if (versuche > 1) console.log('        ' + art + ': Wirkung erst im ' + versuche + '. Durchlauf' + (feuert ? '' : ' — auch dann nicht'));
       await o.s.evaluate(() => window.__agRuhe.still());
       await o.s.waitForTimeout(Math.max(0, 20000 - (Date.now() - t1)));   /* zusammen 20 s nach dem Ende */
       const rest = await leuchtend(o.s, rechner);
