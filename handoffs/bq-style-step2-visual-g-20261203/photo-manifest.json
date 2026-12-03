@@ -1,0 +1,1451 @@
+{
+  "productHead": "ed11719a0d4f1811eba01f9526268df843de8a33",
+  "productIndexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+  "images": [
+    {
+      "id": "G01",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/01-synthetic-help-lower-light-390.png",
+      "sha256": "7db0d020b0efdc0eee27968447af1114fbf9acd41d63df8eaa58f519c2239d00",
+      "bytes": 59254,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-light-390.png"
+    },
+    {
+      "id": "G02",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/02-reference-p03-help-lower-light-390.png",
+      "sha256": "e6c2e579a64342fed07ff1c2bc61c516a1a7c341a4710d10b64e14f5f57c3040",
+      "bytes": 56393,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-light-390.png"
+    },
+    {
+      "id": "G03",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/03-synthetic-help-lower-dark-390.png",
+      "sha256": "0ba73588609eae0b3d4fc0173cb5d0315a58b1f990783a7ce0d6a504845ccc73",
+      "bytes": 60669,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-dark-390.png"
+    },
+    {
+      "id": "G04",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/04-reference-p03-help-lower-dark-390.png",
+      "sha256": "c4ec5f567825ffc572d15764047745a98f4559844391e5eda9b113425a415359",
+      "bytes": 57961,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-dark-390.png"
+    },
+    {
+      "id": "G05",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/05-synthetic-help-lower-light-1280.png",
+      "sha256": "aef1a771e29d7d124c3142233b013aec4bab6479dfc7cd5179130d588f5773fa",
+      "bytes": 123633,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-light-1280.png"
+    },
+    {
+      "id": "G06",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/06-reference-p03-help-lower-light-1280.png",
+      "sha256": "c773313ab1283425620a32843b4537e9cd2fc5ce9af578c3f9a94576dcd7ca49",
+      "bytes": 75734,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-light-1280.png"
+    },
+    {
+      "id": "G07",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/07-synthetic-help-lower-dark-1280.png",
+      "sha256": "11f8b028a6e1a435efcec57231eb7fda08ea9d262e7df014fb55c43716f7b65f",
+      "bytes": 125679,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-dark-1280.png"
+    },
+    {
+      "id": "G08",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/08-reference-p03-help-lower-dark-1280.png",
+      "sha256": "5092da6b9ee44f7dd19c4b9afad770c2e30087028ca69087f9ea204bf96c4f90",
+      "bytes": 77737,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-dark-1280.png"
+    },
+    {
+      "id": "G09",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/09-synthetic-evaluations-populated-light-390.png",
+      "sha256": "2d267066b92240b5aa0ce7d6d6ebb9597f9e6f88a836276f9522ddfa167b1b6d",
+      "bytes": 59284,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-light-390.png"
+    },
+    {
+      "id": "G10",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/10-reference-fixed-p05-light-390.png",
+      "sha256": "5b4b6b004b91cf6c79e0c15d66024f54ee893a62de447959bb85f98fc4e212ac",
+      "bytes": 60007,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-light-390.png"
+    },
+    {
+      "id": "G11",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/11-synthetic-evaluations-populated-dark-390.png",
+      "sha256": "153bd49f9d97b2998e1706999fa03a06329fad51c5f031ac4b86258e9c9d1f6e",
+      "bytes": 60641,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-dark-390.png"
+    },
+    {
+      "id": "G12",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/12-reference-fixed-p05-dark-390.png",
+      "sha256": "589fd2cda8510dff821912055e6a06f3c65e828c399e13413ec3c1a9c3f98228",
+      "bytes": 61725,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-dark-390.png"
+    },
+    {
+      "id": "G13",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/13-synthetic-evaluations-populated-light-1280.png",
+      "sha256": "d2905284676c94ceb96c4ded51319f21c331de6c173743b0f282fbc88b630df4",
+      "bytes": 76747,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-light-1280.png"
+    },
+    {
+      "id": "G14",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/14-reference-fixed-p05-light-1280.png",
+      "sha256": "2e3e68bfc8940b45f5eb06902838996ed8ed08671c67e0aa8bb975e9bcac4044",
+      "bytes": 95236,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-light-1280.png"
+    },
+    {
+      "id": "G15",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/15-synthetic-evaluations-populated-dark-1280.png",
+      "sha256": "c823ba8f0fde7901758a48fee0613caad1b01841ba727a4eda5b4f7a1bef68b8",
+      "bytes": 78151,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-dark-1280.png"
+    },
+    {
+      "id": "G16",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/16-reference-fixed-p05-dark-1280.png",
+      "sha256": "5bb73753d7159424f314d16b3e678902ec3897ce4d2e912c442cdb3b02e70ebd",
+      "bytes": 98109,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-dark-1280.png"
+    }
+  ],
+  "pairs": [
+    {
+      "case": "help-lower",
+      "width": 390,
+      "mode": "light",
+      "app": "G01",
+      "reference": "G02",
+      "referenceLimit": "Fixed900px reference may include start of next page below the lower Help. Do not treat next-page content as Help."
+    },
+    {
+      "case": "help-lower",
+      "width": 390,
+      "mode": "dark",
+      "app": "G03",
+      "reference": "G04",
+      "referenceLimit": "Fixed900px reference may include start of next page below the lower Help. Do not treat next-page content as Help."
+    },
+    {
+      "case": "help-lower",
+      "width": 1280,
+      "mode": "light",
+      "app": "G05",
+      "reference": "G06",
+      "referenceLimit": "Fixed900px reference may include start of next page below the lower Help. Do not treat next-page content as Help."
+    },
+    {
+      "case": "help-lower",
+      "width": 1280,
+      "mode": "dark",
+      "app": "G07",
+      "reference": "G08",
+      "referenceLimit": "Fixed900px reference may include start of next page below the lower Help. Do not treat next-page content as Help."
+    },
+    {
+      "case": "B-E1 evidence reassessment",
+      "width": 390,
+      "mode": "light",
+      "app": "G09",
+      "reference": "G10"
+    },
+    {
+      "case": "B-E1 evidence reassessment",
+      "width": 390,
+      "mode": "dark",
+      "app": "G11",
+      "reference": "G12"
+    },
+    {
+      "case": "B-E1 evidence reassessment",
+      "width": 1280,
+      "mode": "light",
+      "app": "G13",
+      "reference": "G14"
+    },
+    {
+      "case": "B-E1 evidence reassessment",
+      "width": 1280,
+      "mode": "dark",
+      "app": "G15",
+      "reference": "G16"
+    }
+  ],
+  "appHelpManifest": {
+    "sourceCommit": "ed11719a0d4f1811eba01f9526268df843de8a33",
+    "indexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+    "canonicalCSSSHA256": "2962530e9bdde3d899611b760f00e45ade7acfae73d09696a85df0898de60b4d",
+    "harnessSHA256": "dc17f89d447b2a396c55e605e697bc24b8d009aed88f27c7f1bb89bc5caaa8f4",
+    "startedAt": "2026-12-03T16:13:58.440Z",
+    "synthetic": true,
+    "physicalDevice": false,
+    "scope": "Four additional actual lower Help fixed-viewport originals only; default disclosure states untouched.",
+    "captures": [
+      {
+        "appCase": "help-lower-defaults",
+        "canonicalPage": 3,
+        "width": 390,
+        "mode": "light",
+        "file": "synthetic-help-lower-light-390.png",
+        "sha256": "7db0d020b0efdc0eee27968447af1114fbf9acd41d63df8eaa58f519c2239d00",
+        "sourceIndexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+        "before": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "theme": "light",
+          "hoverNone": true,
+          "pointerCoarse": true,
+          "scrollY": 1272,
+          "documentHeight": 2172,
+          "route": "#eltern/hilfe?kind=p_23E1CG59CSEZHCMZZ7VAXDYVB8",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -1007.625,
+              "bottom": 659.9375
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 677.9375,
+              "bottom": 723.9375
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 741.9375,
+              "bottom": 787.9375
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 805.9375,
+              "bottom": 851.9375
+            }
+          ],
+          "principlesCard": false
+        },
+        "after": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "theme": "light",
+          "hoverNone": true,
+          "pointerCoarse": true,
+          "scrollY": 1272,
+          "documentHeight": 2172,
+          "route": "#eltern/hilfe?kind=p_23E1CG59CSEZHCMZZ7VAXDYVB8",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -1007.625,
+              "bottom": 659.9375
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 677.9375,
+              "bottom": 723.9375
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 741.9375,
+              "bottom": 787.9375
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 805.9375,
+              "bottom": 851.9375
+            }
+          ],
+          "principlesCard": false
+        }
+      },
+      {
+        "appCase": "help-lower-defaults",
+        "canonicalPage": 3,
+        "width": 390,
+        "mode": "dark",
+        "file": "synthetic-help-lower-dark-390.png",
+        "sha256": "0ba73588609eae0b3d4fc0173cb5d0315a58b1f990783a7ce0d6a504845ccc73",
+        "sourceIndexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+        "before": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "theme": "dark",
+          "hoverNone": true,
+          "pointerCoarse": true,
+          "scrollY": 1272,
+          "documentHeight": 2172,
+          "route": "#eltern/hilfe?kind=p_23E1CG59CSEZHCMZZ7VAXDYVB8",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -1007.625,
+              "bottom": 659.9375
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 677.9375,
+              "bottom": 723.9375
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 741.9375,
+              "bottom": 787.9375
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 805.9375,
+              "bottom": 851.9375
+            }
+          ],
+          "principlesCard": false
+        },
+        "after": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "theme": "dark",
+          "hoverNone": true,
+          "pointerCoarse": true,
+          "scrollY": 1272,
+          "documentHeight": 2172,
+          "route": "#eltern/hilfe?kind=p_23E1CG59CSEZHCMZZ7VAXDYVB8",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -1007.625,
+              "bottom": 659.9375
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 677.9375,
+              "bottom": 723.9375
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 741.9375,
+              "bottom": 787.9375
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 805.9375,
+              "bottom": 851.9375
+            }
+          ],
+          "principlesCard": false
+        }
+      },
+      {
+        "appCase": "help-lower-defaults",
+        "canonicalPage": 3,
+        "width": 1280,
+        "mode": "light",
+        "file": "synthetic-help-lower-light-1280.png",
+        "sha256": "aef1a771e29d7d124c3142233b013aec4bab6479dfc7cd5179130d588f5773fa",
+        "sourceIndexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+        "before": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "theme": "light",
+          "hoverNone": false,
+          "pointerCoarse": false,
+          "scrollY": 392,
+          "documentHeight": 1292,
+          "route": "#eltern/hilfe?kind=p_6XE3ZH3T2RBEJD9QG9C11GVRZQ",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -124.40625,
+              "bottom": 660.28125
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 678.28125,
+              "bottom": 724.28125
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 742.28125,
+              "bottom": 788.28125
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 806.28125,
+              "bottom": 852.28125
+            }
+          ],
+          "principlesCard": false
+        },
+        "after": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "theme": "light",
+          "hoverNone": false,
+          "pointerCoarse": false,
+          "scrollY": 392,
+          "documentHeight": 1292,
+          "route": "#eltern/hilfe?kind=p_6XE3ZH3T2RBEJD9QG9C11GVRZQ",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -124.40625,
+              "bottom": 660.28125
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 678.28125,
+              "bottom": 724.28125
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 742.28125,
+              "bottom": 788.28125
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 806.28125,
+              "bottom": 852.28125
+            }
+          ],
+          "principlesCard": false
+        }
+      },
+      {
+        "appCase": "help-lower-defaults",
+        "canonicalPage": 3,
+        "width": 1280,
+        "mode": "dark",
+        "file": "synthetic-help-lower-dark-1280.png",
+        "sha256": "11f8b028a6e1a435efcec57231eb7fda08ea9d262e7df014fb55c43716f7b65f",
+        "sourceIndexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+        "before": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "theme": "dark",
+          "hoverNone": false,
+          "pointerCoarse": false,
+          "scrollY": 392,
+          "documentHeight": 1292,
+          "route": "#eltern/hilfe?kind=p_6XE3ZH3T2RBEJD9QG9C11GVRZQ",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -124.40625,
+              "bottom": 660.28125
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 678.28125,
+              "bottom": 724.28125
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 742.28125,
+              "bottom": 788.28125
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 806.28125,
+              "bottom": 852.28125
+            }
+          ],
+          "principlesCard": false
+        },
+        "after": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "theme": "dark",
+          "hoverNone": false,
+          "pointerCoarse": false,
+          "scrollY": 392,
+          "documentHeight": 1292,
+          "route": "#eltern/hilfe?kind=p_6XE3ZH3T2RBEJD9QG9C11GVRZQ",
+          "sections": [
+            {
+              "id": "pFirstSteps",
+              "open": true,
+              "title": "👋 Erste Schritte",
+              "y": -124.40625,
+              "bottom": 660.28125
+            },
+            {
+              "id": "pQuickAnswers",
+              "open": false,
+              "title": "Kurz beantwortet",
+              "y": 678.28125,
+              "bottom": 724.28125
+            },
+            {
+              "id": "pMessages",
+              "open": false,
+              "title": "🛠️ Meldungen und Lösungen",
+              "y": 742.28125,
+              "bottom": 788.28125
+            },
+            {
+              "id": "pLearnMore",
+              "open": false,
+              "title": "Mehr erfahren",
+              "y": 806.28125,
+              "bottom": 852.28125
+            }
+          ],
+          "principlesCard": false
+        }
+      }
+    ],
+    "errors": [],
+    "finishedAt": "2026-12-03T16:14:15.681Z",
+    "trackedStatusAfter": ""
+  },
+  "referenceHelpManifest": {
+    "referenceCommit": "4e4996d",
+    "preset": "peter",
+    "cssSHA256": "2962530e9bdde3d899611b760f00e45ade7acfae73d09696a85df0898de60b4d",
+    "scriptSHA256": "236f5bdb81648f59c790050e45c38f378d66eae8e29fc400a78107311d411a37",
+    "browser": "141.0.7390.37",
+    "capture": "Original fixed900px viewport, existing canonical Help lower section, no edits/stitch/resize",
+    "captures": [
+      {
+        "file": "reference-p03-help-lower-light-390.png",
+        "width": 390,
+        "mode": "light",
+        "before": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "scrollY": 14901,
+          "theme": "light",
+          "preset": "peter",
+          "hoverNone": true,
+          "pointerCoarse": true
+        },
+        "after": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "scrollY": 14901,
+          "theme": "light",
+          "preset": "peter",
+          "hoverNone": true,
+          "pointerCoarse": true
+        },
+        "sha256": "e6c2e579a64342fed07ff1c2bc61c516a1a7c341a4710d10b64e14f5f57c3040",
+        "dimensions": {
+          "width": 374,
+          "height": 900
+        },
+        "visibleScope": "Kurz beantwortet and lower existing canonical help; no interaction or markup mutation"
+      },
+      {
+        "file": "reference-p03-help-lower-dark-390.png",
+        "width": 390,
+        "mode": "dark",
+        "before": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "scrollY": 14901,
+          "theme": "dark",
+          "preset": "peter",
+          "hoverNone": true,
+          "pointerCoarse": true
+        },
+        "after": {
+          "viewport": {
+            "width": 390,
+            "height": 900
+          },
+          "scrollY": 14901,
+          "theme": "dark",
+          "preset": "peter",
+          "hoverNone": true,
+          "pointerCoarse": true
+        },
+        "sha256": "c4ec5f567825ffc572d15764047745a98f4559844391e5eda9b113425a415359",
+        "dimensions": {
+          "width": 374,
+          "height": 900
+        },
+        "visibleScope": "Kurz beantwortet and lower existing canonical help; no interaction or markup mutation"
+      },
+      {
+        "file": "reference-p03-help-lower-light-1280.png",
+        "width": 1280,
+        "mode": "light",
+        "before": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "scrollY": 8706,
+          "theme": "light",
+          "preset": "peter",
+          "hoverNone": false,
+          "pointerCoarse": false
+        },
+        "after": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "scrollY": 8706,
+          "theme": "light",
+          "preset": "peter",
+          "hoverNone": false,
+          "pointerCoarse": false
+        },
+        "sha256": "c773313ab1283425620a32843b4537e9cd2fc5ce9af578c3f9a94576dcd7ca49",
+        "dimensions": {
+          "width": 1248,
+          "height": 900
+        },
+        "visibleScope": "Kurz beantwortet and lower existing canonical help; no interaction or markup mutation"
+      },
+      {
+        "file": "reference-p03-help-lower-dark-1280.png",
+        "width": 1280,
+        "mode": "dark",
+        "before": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "scrollY": 8706,
+          "theme": "dark",
+          "preset": "peter",
+          "hoverNone": false,
+          "pointerCoarse": false
+        },
+        "after": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "scrollY": 8706,
+          "theme": "dark",
+          "preset": "peter",
+          "hoverNone": false,
+          "pointerCoarse": false
+        },
+        "sha256": "5092da6b9ee44f7dd19c4b9afad770c2e30087028ca69087f9ea204bf96c4f90",
+        "dimensions": {
+          "width": 1248,
+          "height": 900
+        },
+        "visibleScope": "Kurz beantwortet and lower existing canonical help; no interaction or markup mutation"
+      }
+    ]
+  },
+  "specificBE1SourceEvidence": {
+    "finding": "Claude B E1",
+    "observation": "Step3 has title without paragraph and three original prose lines start with separator dots.",
+    "disposition": "Exact complete renderer already identical in merged approved0.164 baseline; no content deleted in STEP2. STEP2 expressly preserves content; reference demo fuller sentences are not authorized replacement texts. No app fix claimed or requested. Reviewer may reclassify based on this evidence, retaining optional wording concern for Paket5.",
+    "sourceComparison": [
+      {
+        "source": "a4e59f21b408839805c91a66ad90c0059ce2180e",
+        "region": "schoolEvaluationStepsHTML complete unchanged function",
+        "sha256": "e716686549d624008962c3f44b4bf8545fed4438d227228039aa0c648563fc4a",
+        "step3HasOnlyOriginalTitle": true,
+        "originalLeadingSeparators": 3
+      },
+      {
+        "source": "ed11719a0d4f1811eba01f9526268df843de8a33",
+        "region": "schoolEvaluationStepsHTML complete unchanged function",
+        "sha256": "e716686549d624008962c3f44b4bf8545fed4438d227228039aa0c648563fc4a",
+        "step3HasOnlyOriginalTitle": true,
+        "originalLeadingSeparators": 3
+      }
+    ]
+  },
+  "exactFinalCI": {
+    "run": 47146633217,
+    "head": "ed11719a0d4f1811eba01f9526268df843de8a33",
+    "allSixRawLogsRead": true,
+    "buildJobSuccessObserved": true,
+    "jobs": [
+      {
+        "label": "build",
+        "job": 144396321676,
+        "sha256": "62adbd95e9fe5edd6139a3b7f40c096d75f51a944e6eff6adcf1f648d336bdec",
+        "counts": {},
+        "failures": []
+      },
+      {
+        "label": "verify1",
+        "job": 144396322548,
+        "sha256": "d87b24fe48898b388ded3c01786ce1657e1c193f7e815dd88e3c0d91157c0218",
+        "counts": {
+          "tests": 270,
+          "pass": 270,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "failures": []
+      },
+      {
+        "label": "verify2",
+        "job": 144396322453,
+        "sha256": "55d699f16e12bac903e32589034efd3b2d14f3152245debd2005cab34b3a86f4",
+        "counts": {
+          "tests": 218,
+          "pass": 218,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "failures": []
+      },
+      {
+        "label": "verify3",
+        "job": 144396322562,
+        "sha256": "92631a5388ae382e6f2507719986b8eb7ff106913147bb3dd494f4f3fb826f9d",
+        "counts": {
+          "tests": 231,
+          "pass": 231,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "failures": []
+      },
+      {
+        "label": "verify4",
+        "job": 144396322637,
+        "sha256": "e663909c8ee4397d6a152780db0ecd3b966747af54547c5bf47d2448236ebbc7",
+        "counts": {
+          "tests": 204,
+          "pass": 204,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "failures": []
+      },
+      {
+        "label": "verify5",
+        "job": 144396323011,
+        "sha256": "ce10fb35edefcd4ce0763351a19754d91745cf9dad60509fffb8f00677e7234c",
+        "counts": {
+          "tests": 197,
+          "pass": 197,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "failures": []
+      },
+      {
+        "label": "verify6",
+        "job": 144396322814,
+        "sha256": "6b8cdf66d258a13b4a12e3fa2cf01301b2f4f79f55e0586e12ef18a2d15f2570",
+        "counts": {
+          "tests": 275,
+          "pass": 275,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "failures": []
+      }
+    ],
+    "totals": {
+      "tests": 1395,
+      "pass": 1395,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  },
+  "previousActualHostVerifications": {
+    "A": {
+      "run": 47146942143,
+      "task": "AG-BQ-STYLE-STEP2-VISUAL-20261203-A",
+      "sourcePrepare": "d032520113398e68b4e05f497cfed3ff2d6be9ad",
+      "productHead": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "session": "1d97683b-5c1b-4efd-9ab9-0aed6590c752",
+      "actualModels": [
+        "claude-sonnet-5-5"
+      ],
+      "phase": "result_ready",
+      "expectedImages": 32,
+      "successfulImageReadResults": 32,
+      "missing": [],
+      "reportSHA256": "6b4a2d43247da1574ffde3f0e66b82b2e4952aac33703ff3f2f8e8099995a6ab",
+      "costUSD": 0.3416773,
+      "changedPaths": [
+        "handoffs/bq-style-step2-visual-a-20261203/result.md"
+      ],
+      "mandatoryReadResults": {
+        "AGENTS.md": false,
+        "CLAUDE.md": false,
+        ".claude/agents/coding-agent.md": false,
+        "handoffs/bq-style-step2-visual-a-20261203/request.json": true,
+        "governance/ergebnisverantwortung-und-kosten-2026-11-16.md": false,
+        "handoffs/bq-style-step2-visual-a-20261203/approved-spec.md": true,
+        "handoffs/bq-style-step2-visual-a-20261203/context.md": true,
+        "handoffs/bq-style-step2-visual-a-20261203/photo-manifest.json": true
+      }
+    },
+    "B": {
+      "run": 47146952923,
+      "task": "AG-BQ-STYLE-STEP2-VISUAL-20261203-B",
+      "sourcePrepare": "d032520113398e68b4e05f497cfed3ff2d6be9ad",
+      "productHead": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "session": "dcc91c81-dd67-4dfd-ac23-f904a7190b34",
+      "actualModels": [
+        "claude-sonnet-5-5"
+      ],
+      "phase": "result_ready",
+      "expectedImages": 32,
+      "successfulImageReadResults": 32,
+      "missing": [],
+      "reportSHA256": "124e213100734c2919cba975940706fc71ff63820586622d0c1a0368eb6a362a",
+      "costUSD": 0.2756575,
+      "changedPaths": [
+        "handoffs/bq-style-step2-visual-b-20261203/result.md"
+      ],
+      "mandatoryReadResults": {
+        "AGENTS.md": false,
+        "CLAUDE.md": false,
+        ".claude/agents/coding-agent.md": false,
+        "handoffs/bq-style-step2-visual-b-20261203/request.json": false,
+        "governance/ergebnisverantwortung-und-kosten-2026-11-16.md": false,
+        "handoffs/bq-style-step2-visual-b-20261203/approved-spec.md": true,
+        "handoffs/bq-style-step2-visual-b-20261203/context.md": true,
+        "handoffs/bq-style-step2-visual-b-20261203/photo-manifest.json": false
+      }
+    },
+    "C": {
+      "run": 47146956079,
+      "task": "AG-BQ-STYLE-STEP2-VISUAL-20261203-C",
+      "sourcePrepare": "d032520113398e68b4e05f497cfed3ff2d6be9ad",
+      "productHead": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "session": "bf5802f8-ad19-4810-bcf1-82b722942678",
+      "actualModels": [
+        "claude-sonnet-5-5"
+      ],
+      "phase": "result_ready",
+      "expectedImages": 32,
+      "successfulImageReadResults": 32,
+      "missing": [],
+      "reportSHA256": "ce11bef5527b76e50b6de447086c89c931a728adc51221268b9c3bba78ce4cc7",
+      "costUSD": 0.366452,
+      "changedPaths": [
+        "handoffs/bq-style-step2-visual-c-20261203/result.md"
+      ],
+      "mandatoryReadResults": {
+        "AGENTS.md": false,
+        "CLAUDE.md": false,
+        ".claude/agents/coding-agent.md": false,
+        "handoffs/bq-style-step2-visual-c-20261203/request.json": true,
+        "governance/ergebnisverantwortung-und-kosten-2026-11-16.md": false,
+        "handoffs/bq-style-step2-visual-c-20261203/approved-spec.md": true,
+        "handoffs/bq-style-step2-visual-c-20261203/context.md": true,
+        "handoffs/bq-style-step2-visual-c-20261203/photo-manifest.json": true
+      }
+    },
+    "D": {
+      "run": 47146963089,
+      "task": "AG-BQ-STYLE-STEP2-VISUAL-20261203-D",
+      "sourcePrepare": "d032520113398e68b4e05f497cfed3ff2d6be9ad",
+      "productHead": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "session": "c3913295-cceb-49cc-8eed-576087091e4d",
+      "actualModels": [
+        "claude-sonnet-5-5"
+      ],
+      "phase": "result_ready",
+      "expectedImages": 32,
+      "successfulImageReadResults": 32,
+      "missing": [],
+      "reportSHA256": "51c9fb3d28c944c2d8c7786c6e954122c855f5512d83ac5a493c4b7849c31ac8",
+      "costUSD": 0.44443380000000005,
+      "changedPaths": [
+        "handoffs/bq-style-step2-visual-d-20261203/result.md"
+      ],
+      "mandatoryReadResults": {
+        "AGENTS.md": false,
+        "CLAUDE.md": false,
+        ".claude/agents/coding-agent.md": false,
+        "handoffs/bq-style-step2-visual-d-20261203/request.json": true,
+        "governance/ergebnisverantwortung-und-kosten-2026-11-16.md": false,
+        "handoffs/bq-style-step2-visual-d-20261203/approved-spec.md": true,
+        "handoffs/bq-style-step2-visual-d-20261203/context.md": true,
+        "handoffs/bq-style-step2-visual-d-20261203/photo-manifest.json": true
+      }
+    },
+    "E": {
+      "run": 47146969533,
+      "task": "AG-BQ-STYLE-STEP2-VISUAL-20261203-E",
+      "sourcePrepare": "d032520113398e68b4e05f497cfed3ff2d6be9ad",
+      "productHead": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "session": "8cd78cbb-ee02-47a2-a4d7-e62887e30d2f",
+      "actualModels": [
+        "claude-sonnet-5-5"
+      ],
+      "phase": "result_ready",
+      "expectedImages": 28,
+      "successfulImageReadResults": 28,
+      "missing": [],
+      "reportSHA256": "a01dffa1ba208fcddcdb5c4e8288b3129a18463dd286544a0348364dcbe42282",
+      "costUSD": 0.38554439999999995,
+      "changedPaths": [
+        "handoffs/bq-style-step2-visual-e-20261203/result.md"
+      ],
+      "mandatoryReadResults": {
+        "AGENTS.md": true,
+        "CLAUDE.md": true,
+        ".claude/agents/coding-agent.md": true,
+        "handoffs/bq-style-step2-visual-e-20261203/request.json": true,
+        "governance/ergebnisverantwortung-und-kosten-2026-11-16.md": true,
+        "handoffs/bq-style-step2-visual-e-20261203/approved-spec.md": true,
+        "handoffs/bq-style-step2-visual-e-20261203/context.md": true,
+        "handoffs/bq-style-step2-visual-e-20261203/photo-manifest.json": true
+      }
+    },
+    "F": {
+      "run": 47146974592,
+      "task": "AG-BQ-STYLE-STEP2-VISUAL-20261203-F",
+      "sourcePrepare": "d032520113398e68b4e05f497cfed3ff2d6be9ad",
+      "productHead": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "session": "fe7086e7-0765-4297-8097-4b29f084b692",
+      "actualModels": [
+        "claude-sonnet-5-5"
+      ],
+      "phase": "result_ready",
+      "expectedImages": 32,
+      "successfulImageReadResults": 32,
+      "missing": [],
+      "reportSHA256": "8c17072e8a2a8139bdbe9768276784ef67484e9341409296fd825674945aaa5f",
+      "costUSD": 0.437861,
+      "changedPaths": [
+        "handoffs/bq-style-step2-visual-f-20261203/result.md"
+      ],
+      "mandatoryReadResults": {
+        "AGENTS.md": false,
+        "CLAUDE.md": false,
+        ".claude/agents/coding-agent.md": false,
+        "handoffs/bq-style-step2-visual-f-20261203/request.json": true,
+        "governance/ergebnisverantwortung-und-kosten-2026-11-16.md": false,
+        "handoffs/bq-style-step2-visual-f-20261203/approved-spec.md": true,
+        "handoffs/bq-style-step2-visual-f-20261203/context.md": true,
+        "handoffs/bq-style-step2-visual-f-20261203/photo-manifest.json": true
+      }
+    }
+  },
+  "sourceCarryforward": {
+    "sourceCommit": "ed11719a0d4f1811eba01f9526268df843de8a33",
+    "base": "cf0ec00688739fc41512c2abd9861421db91b5e1",
+    "indexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+    "canonicalCSSSHA256": "2962530e9bdde3d899611b760f00e45ade7acfae73d09696a85df0898de60b4d",
+    "buildSHA256": "53598c39ba05769f1de877e2549d4c02cb657c0f1977ff5d28a6f8e31854a874",
+    "version": {
+      "major": 0,
+      "minor": 165,
+      "patch": 0,
+      "kanal": "beta",
+      "n": 353,
+      "hash": "ed11719",
+      "date": "03.12.2026 16:59",
+      "draft": false
+    },
+    "buildPass": 18,
+    "delta": {
+      "base": "cf0ec00688739fc41512c2abd9861421db91b5e1",
+      "indexSHA256": "d9f02fa74148fe7f05b0275c77321b79b6abec5db3251063951b93d0a6c6771e",
+      "onlyRuntimeDifference": "One existing child heading/scope pair in Settings root is conditional on the original standalone-or-viewed-child convention.",
+      "reverseExactConditionalRestoresCompleteBaseIndex": true,
+      "allOtherIndexBytesIdentical": true,
+      "headIdenticalSHA256": "e2cd420cd41d9a9b9aa7cf63d5d97aa89cfa974cbe5650980c8d5e14196e6e00",
+      "allFourStyleBlocksIdenticalSHA256": "c24d589d335a2077a45207a007134b7888db5d95e4a76c076d1ab41c15a3cfda",
+      "canonicalAndProtectedModulesIOSUnchanged": true,
+      "noNewCopyDesignGroupingOrPermissions": true,
+      "testAdapter": "Exact parent selected-name expectation becomes Kathie Becker, all other teacher/birthday/isolation criteria retained."
+    },
+    "newOriginals": 14,
+    "currentRootOriginals": 4,
+    "currentAboutMetadataOriginals": 10,
+    "historicalOriginals": 138,
+    "sourceBands": {
+      "70a8cfdc0d554178097cffc87d856c5c6051f320": 112,
+      "cf0ec00688739fc41512c2abd9861421db91b5e1": 26,
+      "ed11719a0d4f1811eba01f9526268df843de8a33": 14
+    },
+    "allOriginalHashesDimensionsAndMediaValidated": true,
+    "tests": [
+      {
+        "file": "a3-cf0-before.tap",
+        "sha256": "09987d98f01505595a2306171709af85362771c15fe91d56cd2a675c9ea4340c",
+        "counts": {
+          "tests": 1,
+          "pass": 0,
+          "fail": 1,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a3-scope-and-teacher.tap",
+        "sha256": "417ac68709e35d2dac062378452d23bee5f025daa459e55aea1878eefe09d5b1",
+        "counts": {
+          "tests": 2,
+          "pass": 1,
+          "fail": 1,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a3-scope-and-fullname.tap",
+        "sha256": "e3beb00fd20a83659b74a6e1d7e41ba51a48f4775451980e79f3f627bf16332f",
+        "counts": {
+          "tests": 2,
+          "pass": 2,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      }
+    ],
+    "scopeConfigurations": 16,
+    "noLocalFullSuite": true,
+    "priorCIcf0": {
+      "tests": 1394,
+      "pass": 1393,
+      "fail": 1,
+      "skip": 0,
+      "acceptance": false
+    },
+    "actor": "actual native Codex substitute / springer",
+    "task": "BQ-STYLE-STEP2-DEV-FIX-A3-20261203",
+    "independentAcceptance": "pending Atlas/Sentinel/actual Claude/Peter gates"
+  },
+  "sourceChainCf0": {
+    "sourceCommit": "cf0ec00688739fc41512c2abd9861421db91b5e1",
+    "baseA1": "2301f105ae90a65d66f7d934b6c043bf861d4b6b",
+    "baseOriginal": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+    "indexSHA256": "67026681794dd8fadc8b46536427fecef764d7fa0d326808eb7e6c82499f7688",
+    "canonicalCSSSHA256": "2962530e9bdde3d899611b760f00e45ade7acfae73d09696a85df0898de60b4d",
+    "buildSHA256": "f1b585094686175ace668731705b9b629bd0a12e36d29ae71d0d1cfa305f01aa",
+    "version": {
+      "major": 0,
+      "minor": 165,
+      "patch": 0,
+      "kanal": "beta",
+      "n": 352,
+      "hash": "cf0ec00",
+      "date": "03.12.2026 16:24",
+      "draft": false
+    },
+    "buildPass": 18,
+    "newOriginals": 36,
+    "carriedHistoricalOriginals": 112,
+    "allImageHashesAndMediaValidated": true,
+    "sourceDeltaSHA256": "ee49c847a9dca2b38c4b9e2da8c14f9d44278e47e8d204e95a12dab5458cf978",
+    "runtimeChangedAreas": [
+      "versionAdminHTML: existing Info entry restored",
+      "parentHeaderHTML: existing fullName formatter retained for current parent child; teacher formatter first unchanged",
+      "backupDataHTML: original exact disclosure extracted",
+      "backupHTML/backupSettingsSummary/settingsSecs/About data link: original parent information remains reachable with zero children; canBackup unchanged",
+      "settingsViewHTML: no empty Settings for subtitle on zero-child backup information",
+      "one legacy Info selector excludes only the canonical About version Info slot"
+    ],
+    "unchangedCriticalSourceRegions": [
+      {
+        "region": "function canBackup(){",
+        "sha256": "958c99eb2e397ab5029b2f61cd91bc3bfce4ade77ab9d3f47bacd7282bf6022f",
+        "byteIdenticalTo70a": true
+      },
+      {
+        "region": "async function kontoCodeTeilen(",
+        "sha256": "7425de7ef8ab1f5fde94c9e6767086a657d281d93b8081e050c3489b79885e5e",
+        "byteIdenticalTo70a": true
+      },
+      {
+        "region": "function renderKontoCode(",
+        "sha256": "75fee9eb8439d4d68ea3dba6b762359db0de28b0ea1902b18d75a6bf64fc141f",
+        "byteIdenticalTo70a": true
+      },
+      {
+        "region": "function kontoLoeschenInfoHTML(de){",
+        "sha256": "8fcc910ac88fe239dfcead1479db559362ad772f535297ab4f53b07e326074c3",
+        "byteIdenticalTo70a": true
+      },
+      {
+        "region": "function grantKidInfo(",
+        "sha256": "b50557268e5c84f9557a5dee2c969f4d65cea2f3bf2d98a0ceca687ca30db276",
+        "byteIdenticalTo70a": true
+      },
+      {
+        "region": "const HELP={",
+        "sha256": "ecf6db0d3186e79068fd19fcc4e35a247379acca866b16b6ceb750fe3e86fbe9",
+        "byteIdenticalTo70a": true
+      }
+    ],
+    "originalMovedDisclosureBytesIdentical": true,
+    "protectedDirectoriesAllModulesAndIOSUnchangedFrom70a": true,
+    "exactStylePins": {
+      "base": "2301f105ae90a65d66f7d934b6c043bf861d4b6b",
+      "oldHead": "75e92a05b7bd4e9b4c100f025958ad522d88a07cb92bce485a8a4727171f1b86",
+      "newHead": "e2cd420cd41d9a9b9aa7cf63d5d97aa89cfa974cbe5650980c8d5e14196e6e00",
+      "oldFourStyles": "0846ee47444a5fb2c4579c01e992fc41e7516de356874a5ee8fe18aa6cd3eb0a",
+      "newFourStyles": "c24d589d335a2077a45207a007134b7888db5d95e4a76c076d1ab41c15a3cfda",
+      "scope": "One existing negative-margin selector excludes only the new canonical About version Info slot. Full exact head/all4styles remain pinned; no wildcard or excluded byte region. Canonical link/CSS, original Advent CSS/bank/art/title checks and negative mutations retained."
+    },
+    "newCanonicalContexts": 32,
+    "newCanonicalSlotMeasurements": 608,
+    "ownTests": [
+      {
+        "file": "a2-seven-cases-first.tap",
+        "sha256": "ac8bf80def3281583368438d961310bd733eaf2593294e48768c5b06177f6cca",
+        "counts": {
+          "tests": 7,
+          "pass": 6,
+          "fail": 1,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-family-semantic.tap",
+        "sha256": "b8663dd44a17d53904384db5d30c47874a9c16a217d39d24c6ee708a2a5e8097",
+        "counts": {
+          "tests": 1,
+          "pass": 0,
+          "fail": 1,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-family-version.tap",
+        "sha256": "6b11178fa42f15b6409a167b2a8c8a7cb9d74e1928eb042bc531733e45e27b6d",
+        "counts": {
+          "tests": 1,
+          "pass": 0,
+          "fail": 1,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-family-share-flow.tap",
+        "sha256": "35fd9a04d7c9066422cb730bb22761d8f3466835841725f66e09f6dffa34245a",
+        "counts": {
+          "tests": 1,
+          "pass": 0,
+          "fail": 1,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-family-zero-data.tap",
+        "sha256": "18757a437c666a92c5b464fb0e36868fa6a9a332e4342ceede1cba95e042f252",
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-restored-leaves-first.tap",
+        "sha256": "01f0151803757948f539e702061093547a1648f882a91d4495a4b2774fd9a89e",
+        "counts": {
+          "tests": 1,
+          "pass": 0,
+          "fail": 1,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-restored-and-contracts.tap",
+        "sha256": "87ea90c99472153cb004d89547e7e0bc3d42cd62390a40b77b1ae2c4c83eadba",
+        "counts": {
+          "tests": 3,
+          "pass": 3,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-zero-data-final.tap",
+        "sha256": "8b36c620915d1b1c0b290c966733748180f91c633a13264e20526dcd80b1b12c",
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-teacher-recovery-guard.tap",
+        "sha256": "5c4d61453ed6c5c81dd61992144c3134cc60eff3b5e3b33bf7f07c4477d5d060",
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-retained-content.tap",
+        "sha256": "e823aa17412173f8d2749b54ef445f9ce916dfa475bfd0b06f0409c26f371171",
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      },
+      {
+        "file": "a2-exact-provenance.tap",
+        "sha256": "c14d0eebfd1bc7bebbb617e347f0b664012809a50949fd68b47e2aa8518efc28",
+        "counts": {
+          "tests": 2,
+          "pass": 2,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        }
+      }
+    ],
+    "localFullSuite": false,
+    "originalCI70a": {
+      "tests": 1392,
+      "pass": 1385,
+      "fail": 7,
+      "skip": 0,
+      "acceptance": false
+    },
+    "ownActor": "actual native Codex substitute / springer",
+    "task": "BQ-STYLE-STEP2-DEV-FIX-A2-20261203",
+    "independentAcceptance": "not asserted; Atlas/Sentinel/actual Claude own the remaining gates",
+    "canonicalMeasurementScope": "608 rows from the pre-freeze working-tree Info/name/CSS-correction run, before final zero-child route/subtitle additions. Those measured child-present branches and primitive CSS are unchanged; no run is relabelled as executed at cf0ec00. The36 final source-bound captures independently reran complete slots/geometry for all their actual contexts."
+  },
+  "independentE1Readback": {
+    "checkedAt": "2026-12-03T16:20:49.275834+00:00",
+    "finding": "Actual Claude B E1",
+    "baseline": "a4e59f21b408839805c91a66ad90c0059ce2180e",
+    "candidate": "ed11719a0d4f1811eba01f9526268df843de8a33",
+    "completeSingleLineRendererByteIdentical": true,
+    "region": "complete schoolEvaluationStepsHTML(de) function, including final closing brace",
+    "sha256": "e716686549d624008962c3f44b4bf8545fed4438d227228039aa0c648563fc4a",
+    "includesTrailingNewline": false,
+    "originalLeadingSeparatorParagraphs": 3,
+    "originalStep3TitleOnly": true,
+    "disposition": "Confirms no STEP2 content removal in this complete renderer. Do not invent replacement paragraphs under unchanged-content requirement. This source comparison does not overrule actual Claude B FAIL or independently settle every visual property; Atlas/G owns final visual classification."
+  },
+  "EOptionalRowLabelAndOrder": {
+    "finding": "E optional row-label/order questions",
+    "facts": "Popup labels retain the existing kidChipLabel formatter (grant name/disambiguation when available, otherwise user name). kidChoices preserves its prior real-before-test ordering and input order within equal test status; no viewport branch. Each configuration uses a fresh synthetic fixture; the image set does not establish identical input insertion order across widths. No responsive ordering defect is demonstrated and no ordering change is made.",
+    "sourceComparison": [
+      {
+        "region": "function kidChoices(){",
+        "completeSingleLineFunctionHashes": [
+          {
+            "source": "a4e59f21b408839805c91a66ad90c0059ce2180e",
+            "sha256": "a564577235c937b8f069e407667e66d8a035454210b429f135f8464ca1e94e82"
+          },
+          {
+            "source": "ed11719a0d4f1811eba01f9526268df843de8a33",
+            "sha256": "a564577235c937b8f069e407667e66d8a035454210b429f135f8464ca1e94e82"
+          }
+        ],
+        "byteIdenticalToApprovedBaseline": true
+      },
+      {
+        "region": "const kidChipLabel",
+        "completeSingleLineFunctionHashes": [
+          {
+            "source": "a4e59f21b408839805c91a66ad90c0059ce2180e",
+            "sha256": "9e64fc9cf11611a15e9a828adaf6891d40c1128b0fb13dda22a9050ecbc842ab"
+          },
+          {
+            "source": "ed11719a0d4f1811eba01f9526268df843de8a33",
+            "sha256": "9e64fc9cf11611a15e9a828adaf6891d40c1128b0fb13dda22a9050ecbc842ab"
+          }
+        ],
+        "byteIdenticalToApprovedBaseline": true
+      }
+    ]
+  },
+  "actualReferenceAllJSAndCSS": {
+    "reference": "4e4996d",
+    "actualAllStyleguideJSAndCSS": [
+      {
+        "path": "styleguide/bausteine.css",
+        "sha256": "2962530e9bdde3d899611b760f00e45ade7acfae73d09696a85df0898de60b4d",
+        "byteIdenticalToExact4e": true
+      },
+      {
+        "path": "styleguide/lieferung2-1213.js",
+        "sha256": "b35738f7ab0748ad442c295d01b3d4ca4ba0f2478f7cac48572b29892431ac02",
+        "byteIdenticalToExact4e": true
+      },
+      {
+        "path": "styleguide/lieferung2-15.js",
+        "sha256": "466ad9a391cd7e721533b4be4b66726dbab34fb0aa8a3a3230da2f033ffa69f2",
+        "byteIdenticalToExact4e": true
+      },
+      {
+        "path": "styleguide/lieferung2-23.js",
+        "sha256": "cb596d1d2774f569d3c98a04fec3558b0a6048c0d3617b92804a5f7d1a416b85",
+        "byteIdenticalToExact4e": true
+      },
+      {
+        "path": "styleguide/lieferung2-5614.js",
+        "sha256": "d4940feebcaadfdc30a5a7c49eb4c5cb67abcedbd0959159493bf567fe54b356",
+        "byteIdenticalToExact4e": true
+      },
+      {
+        "path": "styleguide/lieferung2-711.js",
+        "sha256": "fb076a29a38d78e77fbf81097b331503c6b9e87b4ada491417d907d5627ac3fb",
+        "byteIdenticalToExact4e": true
+      },
+      {
+        "path": "styleguide/styleguide.js",
+        "sha256": "236f5bdb81648f59c790050e45c38f378d66eae8e29fc400a78107311d411a37",
+        "byteIdenticalToExact4e": true
+      }
+    ]
+  }
+}

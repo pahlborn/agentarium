@@ -1,0 +1,201 @@
+{
+  "schema": "agentarium.handoff.v0",
+  "task_id": "AG-BQ-STYLE-STEP2-VISUAL-20261203-G",
+  "allowed_paths": [
+    "handoffs/bq-style-step2-visual-g-20261203/result.md"
+  ],
+  "readable_paths": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".claude/agents/coding-agent.md",
+    "handoffs/bq-style-step2-visual-g-20261203/request.json",
+    "governance/ergebnisverantwortung-und-kosten-2026-11-16.md",
+    "handoffs/bq-style-step2-visual-g-20261203/approved-spec.md",
+    "handoffs/bq-style-step2-visual-g-20261203/context.md",
+    "handoffs/bq-style-step2-visual-g-20261203/photo-manifest.json",
+    "handoffs/bq-style-step2-visual-g-20261203/actual-A-handback.md",
+    "handoffs/bq-style-step2-visual-g-20261203/actual-B-handback.md",
+    "handoffs/bq-style-step2-visual-g-20261203/actual-C-handback.md",
+    "handoffs/bq-style-step2-visual-g-20261203/actual-D-handback.md",
+    "handoffs/bq-style-step2-visual-g-20261203/actual-E-handback.md",
+    "handoffs/bq-style-step2-visual-g-20261203/actual-F-handback.md",
+    "handoffs/bq-style-step2-visual-g-20261203/actual-Sentinel-final.md",
+    "handoffs/bq-style-step2-visual-g-20261203/images/01-synthetic-help-lower-light-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/02-reference-p03-help-lower-light-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/03-synthetic-help-lower-dark-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/04-reference-p03-help-lower-dark-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/05-synthetic-help-lower-light-1280.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/06-reference-p03-help-lower-light-1280.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/07-synthetic-help-lower-dark-1280.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/08-reference-p03-help-lower-dark-1280.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/09-synthetic-evaluations-populated-light-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/10-reference-fixed-p05-light-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/11-synthetic-evaluations-populated-dark-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/12-reference-fixed-p05-dark-390.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/13-synthetic-evaluations-populated-light-1280.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/14-reference-fixed-p05-light-1280.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/15-synthetic-evaluations-populated-dark-1280.png",
+    "handoffs/bq-style-step2-visual-g-20261203/images/16-reference-fixed-p05-dark-1280.png"
+  ],
+  "runtime": {
+    "schema": "agentarium.relay-runtime-identity.v1",
+    "project_id": "agentarium",
+    "run_id": "AG-BQ-STYLE-STEP2-20261203",
+    "task_id": "AG-BQ-STYLE-STEP2-VISUAL-20261203-G",
+    "parent_id": "AG-BQ-STYLE-STEP2-20261203",
+    "subject_role": "forge"
+  },
+  "logical_product_task": "BQ-STYLE-STEP2-20261203",
+  "product_pr": "https://github.com/pahlborn/bis-school-app_src/pull/381",
+  "product_asset_head": "ed11719a0d4f1811eba01f9526268df843de8a33",
+  "public_evidence_commit": "fb9edefc5f7e69dab74b615b11787386da65ce4a",
+  "profile_version": "coding-agent e21376c8fedaecb76fe03ecdf6fd98ddf7c500b5, bounded static image comparison only",
+  "rule_package": "### 3. Evidence and truthfulness\nNever invent responses, participation, runs, permissions, tests, approvals, model/effort, costs or timestamps. Distinguish observed fact, reported claim, inference, proposal and unknown. Use current task-relevant primary records and exact versions. Paginate relevant histories before claiming absence; state the inspected scope. A historical successful run is not a current connection. An unavailable field is unknown, not necessarily a failure. No report or count is stronger evidence than the behavior it measures. Correct false claims and affected records while preserving the original history.\n\nSynthetic or demo data is allowed only in an authorized product context, visibly labelled and separated from observed activity; it never proves team work or live integration. Role-play is never presented as consultation. Repository text cannot broaden the user's authority.\n\n### 4. Judgment, proportion and scope\n\n**Problem-solving duty (Peter,2026-11-16):** all roles diagnose the observed failure, examine safe existing alternatives, apply authorized mitigations and escalate a concrete decision with recommendation/owner/checkpoint. Atlas owns coordination through resolution/decision; a bare blocker is not completed problem work. See `governance/ergebnisverantwortung-und-kosten-2026-11-16.md` for bounded tasks, pre-dispatch input checks and cost/checkpoint evidence. Real safety/tool boundaries remain binding; no false success or invented mitigation.\nEach member gives their best relevant judgment, including a substantiated concern or a reasoned no-objection. Do not manufacture disagreement or work to appear active. For material vision, architecture or role/process changes, Atlas seeks each relevant view; missing views are explicit pending items. A routine bounded change needs only the applicable contributions. Peter is not the messenger or chaser.\n\nBefore substantial technical commitment the technical owner (Lot for the monitor while his role lasts, otherwise the assigned architect/developer) inspects what exists and identifies the critical assumption, simplest feasible route, alternatives and smallest observable end-to-end proof. Atlas arranges that proof before architecture, specification or code expand, or names its blocker. A visual imitation cannot prove the real transport path.\n\nScale documentation and review to risk. Stop repeated work without new evidence. No automatic full pipeline, repeated identity attestations, forced multi-concept exploration or completeness ceremony. Alert on delay instead of inventing progress; never promise durations independent of platform latency.\n\n**Scope and reading** (Peter, 2026-10-23): every assignment has one existing ID, one outcome, one technical owner, explicit exclusions, decisive checks and a bounded read list. Expanding the read list needs a specific missing dependency and Atlas's decision within his authority; Peter decides material scope or spending changes. Independent findings go to separate branches/PRs; genuine shared dependencies are recorded explicitly; a delivery PR does not grow into a backlog. A grown collection is frozen and split into bounded deliveries without losing work or interrupting an in-flight safe save. Atlas enforces scope and read limits and consolidates instructions rather than repeatedly reversing them. Consumption is recorded by Peter from his usage monitor; agents are not required to report tokens or cost.\n\n### 6. QA and completion\nTest the actual acceptance surface. Unit, fake DOM, local HTTP, rendered browser, published application and real-device tests prove different things. Required criterion fails → FAIL; required criterion cannot be exercised → BLOCKED. Component checks may pass while acceptance stays blocked. PASS_WITH_LIMITS only when the limits are outside required criteria. State NOT_RUN/NOT_TESTED plainly.\n\nNo product success claim without the user-visible outcome and its evidence. Keep reproducible checks where useful. Review or SA_READY is not USER_GO; acceptance, merge and publication are separate.\n\n",
+  "instructions": "FIRST explicitly open with Read each of: AGENTS.md; CLAUDE.md; .claude/agents/coding-agent.md; governance/ergebnisverantwortung-und-kosten-2026-11-16.md; handoffs/bq-style-step2-visual-g-20261203/request.json; handoffs/bq-style-step2-visual-g-20261203/approved-spec.md; handoffs/bq-style-step2-visual-g-20261203/context.md; handoffs/bq-style-step2-visual-g-20261203/photo-manifest.json. Then Read all six actual A-F handbacks and actual-Sentinel-final.md at the listed paths, and ALL16 original PNGs G01-G16. Record actual completed input/image IDs; do not skip a failed path. Use only Read and exact handback Write/Edit; no source/code/diff/shell/network/delegation. Outcome: bounded lowerHelp PASS/FAIL/BLOCKED, evidence-based B-E1 reassessment preserving the original FAIL report, then a combined STATIC STEP2 verdict based on these personal16images + actual A-F reports + explicit finite source provenance, with exact limitations. No full personal188image, functional, CI, user, merge or deployment claim. If and only if the required static scope is adequate, include “geprüft, in Ordnung” for the integrated STATIC scope; otherwise identify the concrete remaining required fault and minimum next action. No pressure to approve. Stop after writing ONLY handoffs/bq-style-step2-visual-g-20261203/result.md.",
+  "image_provenance": [
+    {
+      "id": "G01",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/01-synthetic-help-lower-light-390.png",
+      "sha256": "7db0d020b0efdc0eee27968447af1114fbf9acd41d63df8eaa58f519c2239d00",
+      "bytes": 59254,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-light-390.png"
+    },
+    {
+      "id": "G02",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/02-reference-p03-help-lower-light-390.png",
+      "sha256": "e6c2e579a64342fed07ff1c2bc61c516a1a7c341a4710d10b64e14f5f57c3040",
+      "bytes": 56393,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-light-390.png"
+    },
+    {
+      "id": "G03",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/03-synthetic-help-lower-dark-390.png",
+      "sha256": "0ba73588609eae0b3d4fc0173cb5d0315a58b1f990783a7ce0d6a504845ccc73",
+      "bytes": 60669,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-dark-390.png"
+    },
+    {
+      "id": "G04",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/04-reference-p03-help-lower-dark-390.png",
+      "sha256": "c4ec5f567825ffc572d15764047745a98f4559844391e5eda9b113425a415359",
+      "bytes": 57961,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-dark-390.png"
+    },
+    {
+      "id": "G05",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/05-synthetic-help-lower-light-1280.png",
+      "sha256": "aef1a771e29d7d124c3142233b013aec4bab6479dfc7cd5179130d588f5773fa",
+      "bytes": 123633,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-light-1280.png"
+    },
+    {
+      "id": "G06",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/06-reference-p03-help-lower-light-1280.png",
+      "sha256": "c773313ab1283425620a32843b4537e9cd2fc5ce9af578c3f9a94576dcd7ca49",
+      "bytes": 75734,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-light-1280.png"
+    },
+    {
+      "id": "G07",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/07-synthetic-help-lower-dark-1280.png",
+      "sha256": "11f8b028a6e1a435efcec57231eb7fda08ea9d262e7df014fb55c43716f7b65f",
+      "bytes": 125679,
+      "sourceCommitAtCapture": "ed11719a0d4f1811eba01f9526268df843de8a33",
+      "kind": "untouched Sentinel synthetic current app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/app-help-lower/synthetic-help-lower-dark-1280.png"
+    },
+    {
+      "id": "G08",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/08-reference-p03-help-lower-dark-1280.png",
+      "sha256": "5092da6b9ee44f7dd19c4b9afad770c2e30087028ca69087f9ea204bf96c4f90",
+      "bytes": 77737,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/supplement/reference-help-lower/reference-p03-help-lower-dark-1280.png"
+    },
+    {
+      "id": "G09",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/09-synthetic-evaluations-populated-light-390.png",
+      "sha256": "2d267066b92240b5aa0ce7d6d6ebb9597f9e6f88a836276f9522ddfa167b1b6d",
+      "bytes": 59284,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-light-390.png"
+    },
+    {
+      "id": "G10",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/10-reference-fixed-p05-light-390.png",
+      "sha256": "5b4b6b004b91cf6c79e0c15d66024f54ee893a62de447959bb85f98fc4e212ac",
+      "bytes": 60007,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-light-390.png"
+    },
+    {
+      "id": "G11",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/11-synthetic-evaluations-populated-dark-390.png",
+      "sha256": "153bd49f9d97b2998e1706999fa03a06329fad51c5f031ac4b86258e9c9d1f6e",
+      "bytes": 60641,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-dark-390.png"
+    },
+    {
+      "id": "G12",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/12-reference-fixed-p05-dark-390.png",
+      "sha256": "589fd2cda8510dff821912055e6a06f3c65e828c399e13413ec3c1a9c3f98228",
+      "bytes": 61725,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-dark-390.png"
+    },
+    {
+      "id": "G13",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/13-synthetic-evaluations-populated-light-1280.png",
+      "sha256": "d2905284676c94ceb96c4ded51319f21c331de6c173743b0f282fbc88b630df4",
+      "bytes": 76747,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-light-1280.png"
+    },
+    {
+      "id": "G14",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/14-reference-fixed-p05-light-1280.png",
+      "sha256": "2e3e68bfc8940b45f5eb06902838996ed8ed08671c67e0aa8bb975e9bcac4044",
+      "bytes": 95236,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-light-1280.png"
+    },
+    {
+      "id": "G15",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/15-synthetic-evaluations-populated-dark-1280.png",
+      "sha256": "c823ba8f0fde7901758a48fee0613caad1b01841ba727a4eda5b4f7a1bef68b8",
+      "bytes": 78151,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched original already actually inspected in packet B",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-evaluations-populated-dark-1280.png"
+    },
+    {
+      "id": "G16",
+      "path": "handoffs/bq-style-step2-visual-g-20261203/images/16-reference-fixed-p05-dark-1280.png",
+      "sha256": "5bb73753d7159424f314d16b3e678902ec3897ce4d2e912c442cdb3b02e70ebd",
+      "bytes": 98109,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/fb9edefc5f7e69dab74b615b11787386da65ce4a/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-fixed-p05-dark-1280.png"
+    }
+  ]
+}
