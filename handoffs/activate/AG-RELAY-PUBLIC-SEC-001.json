@@ -1,0 +1,12 @@
+{
+  "schema": "agentarium.relay-activation.v2",
+  "task_id": "AG-BQ-STYLE-STEP2-VISUAL-20261203-B",
+  "authorized": true,
+  "source_commit": "d032520113398e68b4e05f497cfed3ff2d6be9ad",
+  "role": "coding-agent",
+  "request": "handoffs/bq-style-step2-visual-b-20261203/request.json",
+  "handback": "handoffs/bq-style-step2-visual-b-20261203/result.md",
+  "model": "sonnet",
+  "max_turns": 56,
+  "max_budget_usd": 4
+}
