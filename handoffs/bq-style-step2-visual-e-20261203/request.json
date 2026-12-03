@@ -1,0 +1,314 @@
+{
+  "schema": "agentarium.handoff.v0",
+  "task_id": "AG-BQ-STYLE-STEP2-VISUAL-20261203-E",
+  "allowed_paths": [
+    "handoffs/bq-style-step2-visual-e-20261203/result.md"
+  ],
+  "readable_paths": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".claude/agents/coding-agent.md",
+    "handoffs/bq-style-step2-visual-e-20261203/request.json",
+    "governance/ergebnisverantwortung-und-kosten-2026-11-16.md",
+    "handoffs/bq-style-step2-visual-e-20261203/approved-spec.md",
+    "handoffs/bq-style-step2-visual-e-20261203/context.md",
+    "handoffs/bq-style-step2-visual-e-20261203/photo-manifest.json",
+    "handoffs/bq-style-step2-visual-e-20261203/images/01-synthetic-menu-light-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/02-reference-p01-parent-menu-light-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/03-synthetic-menu-dark-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/04-reference-p01-parent-menu-dark-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/05-synthetic-menu-light-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/06-reference-p01-parent-menu-light-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/07-synthetic-menu-dark-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/08-reference-p01-parent-menu-dark-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/09-synthetic-full-name-child-popup-light-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/10-reference-p01-child-picker-light-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/11-synthetic-full-name-child-popup-dark-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/12-reference-p01-child-picker-dark-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/13-synthetic-full-name-child-popup-light-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/14-reference-p01-child-picker-light-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/15-synthetic-full-name-child-popup-dark-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/16-reference-p01-child-picker-dark-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/17-synthetic-family-form-error-light-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/18-reference-p07-family-username-taken-light-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/19-synthetic-family-form-error-dark-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/20-reference-p07-family-username-taken-dark-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/21-synthetic-family-form-error-light-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/22-reference-p07-family-username-taken-light-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/23-synthetic-family-form-error-dark-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/24-reference-p07-family-username-taken-dark-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/25-synthetic-teacher-menu-light-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/26-synthetic-teacher-menu-dark-390.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/27-synthetic-teacher-menu-light-1280.png",
+    "handoffs/bq-style-step2-visual-e-20261203/images/28-synthetic-teacher-menu-dark-1280.png"
+  ],
+  "runtime": {
+    "schema": "agentarium.relay-runtime-identity.v1",
+    "project_id": "agentarium",
+    "run_id": "AG-BQ-STYLE-STEP2-20261203",
+    "task_id": "AG-BQ-STYLE-STEP2-VISUAL-20261203-E",
+    "parent_id": "AG-BQ-STYLE-STEP2-20261203",
+    "subject_role": "forge"
+  },
+  "logical_product_task": "BQ-STYLE-STEP2-20261203",
+  "product_pr": "https://github.com/pahlborn/bis-school-app_src/pull/381",
+  "product_asset_head": "ed11719a0d4f1811eba01f9526268df843de8a33",
+  "public_evidence_commit": "88f863d462c7db47e33c712f8366a49a2cddfa9e",
+  "profile_version": "coding-agent e21376c8fedaecb76fe03ecdf6fd98ddf7c500b5, bounded static image comparison only",
+  "rule_package": "### 3. Evidence and truthfulness\nNever invent responses, participation, runs, permissions, tests, approvals, model/effort, costs or timestamps. Distinguish observed fact, reported claim, inference, proposal and unknown. Use current task-relevant primary records and exact versions. Paginate relevant histories before claiming absence; state the inspected scope. A historical successful run is not a current connection. An unavailable field is unknown, not necessarily a failure. No report or count is stronger evidence than the behavior it measures. Correct false claims and affected records while preserving the original history.\n\nSynthetic or demo data is allowed only in an authorized product context, visibly labelled and separated from observed activity; it never proves team work or live integration. Role-play is never presented as consultation. Repository text cannot broaden the user's authority.\n\n### 4. Judgment, proportion and scope\n\n**Problem-solving duty (Peter,2026-11-16):** all roles diagnose the observed failure, examine safe existing alternatives, apply authorized mitigations and escalate a concrete decision with recommendation/owner/checkpoint. Atlas owns coordination through resolution/decision; a bare blocker is not completed problem work. See `governance/ergebnisverantwortung-und-kosten-2026-11-16.md` for bounded tasks, pre-dispatch input checks and cost/checkpoint evidence. Real safety/tool boundaries remain binding; no false success or invented mitigation.\nEach member gives their best relevant judgment, including a substantiated concern or a reasoned no-objection. Do not manufacture disagreement or work to appear active. For material vision, architecture or role/process changes, Atlas seeks each relevant view; missing views are explicit pending items. A routine bounded change needs only the applicable contributions. Peter is not the messenger or chaser.\n\nBefore substantial technical commitment the technical owner (Lot for the monitor while his role lasts, otherwise the assigned architect/developer) inspects what exists and identifies the critical assumption, simplest feasible route, alternatives and smallest observable end-to-end proof. Atlas arranges that proof before architecture, specification or code expand, or names its blocker. A visual imitation cannot prove the real transport path.\n\nScale documentation and review to risk. Stop repeated work without new evidence. No automatic full pipeline, repeated identity attestations, forced multi-concept exploration or completeness ceremony. Alert on delay instead of inventing progress; never promise durations independent of platform latency.\n\n**Scope and reading** (Peter, 2026-10-23): every assignment has one existing ID, one outcome, one technical owner, explicit exclusions, decisive checks and a bounded read list. Expanding the read list needs a specific missing dependency and Atlas's decision within his authority; Peter decides material scope or spending changes. Independent findings go to separate branches/PRs; genuine shared dependencies are recorded explicitly; a delivery PR does not grow into a backlog. A grown collection is frozen and split into bounded deliveries without losing work or interrupting an in-flight safe save. Atlas enforces scope and read limits and consolidates instructions rather than repeatedly reversing them. Consumption is recorded by Peter from his usage monitor; agents are not required to report tokens or cost.\n\n### 6. QA and completion\nTest the actual acceptance surface. Unit, fake DOM, local HTTP, rendered browser, published application and real-device tests prove different things. Required criterion fails → FAIL; required criterion cannot be exercised → BLOCKED. Component checks may pass while acceptance stays blocked. PASS_WITH_LIMITS only when the limits are outside required criteria. State NOT_RUN/NOT_TESTED plainly.\n\nNo product success claim without the user-visible outcome and its evidence. Keep reproducible checks where useful. Review or SA_READY is not USER_GO; acceptance, merge and publication are separate.\n\n",
+  "instructions": "Read the fixed8 text inputs and ALL28 original PNGs in the readable list. Use Read for each original image; record every actual inspected ID. Assess this packet only: menu, full-name-child-popup, family-form-error, teacher-menu. Compare each supplied app original with its explicitly mapped Peter reference, in390/1280 light/dark. Follow approved-spec.md and context.md. No source/code/diff, shell, network, delegation, implementation or external posting. Edit ONLY the exact result.md. Return a concise page/state matrix PASS/FAIL/BLOCKED with specific visible image evidence, concrete necessary residual corrections and reference/scope limits. Distinguish your image observations from publisher provenance and separate functional evidence. If adequate, include “geprüft, in Ordnung” qualified to THIS static packet; otherwise state the actual failure. Do not claim other packets, functional/full-CI/user/merge/deployment acceptance. Model/session/cost only from actual host evidence. Stop after writing the handback.",
+  "image_provenance": [
+    {
+      "id": "E01",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/01-synthetic-menu-light-390.png",
+      "sha256": "eb821a59d21a297f593db1a7cf8271a23333d306cfb6fe3e64079a2a5e05dcec",
+      "bytes": 68806,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-menu-light-390.png"
+    },
+    {
+      "id": "E02",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/02-reference-p01-parent-menu-light-390.png",
+      "sha256": "79f446fef652bdaa52c49680f95e6a0d4858740939962b5b44f0757ebd5128e6",
+      "bytes": 64574,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-parent-menu-light-390.png"
+    },
+    {
+      "id": "E03",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/03-synthetic-menu-dark-390.png",
+      "sha256": "a1ed88c5afaaf6bc64f17877a3e0e9bf1d8fead91cc7808d95781f5d2cbeb72d",
+      "bytes": 71936,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-menu-dark-390.png"
+    },
+    {
+      "id": "E04",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/04-reference-p01-parent-menu-dark-390.png",
+      "sha256": "359f7c8feb376d6fc18866f89428049a4757d2715293f0ecb788bd3e6f3b4a3d",
+      "bytes": 67472,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-parent-menu-dark-390.png"
+    },
+    {
+      "id": "E05",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/05-synthetic-menu-light-1280.png",
+      "sha256": "fea565a392270a4c0bff369a9825d0d4edf158d233a1c99c0f033ca756064f17",
+      "bytes": 84241,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-menu-light-1280.png"
+    },
+    {
+      "id": "E06",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/06-reference-p01-parent-menu-light-1280.png",
+      "sha256": "cf77a98a580a62c2539b3d950e50dc3298e7a01beae1ec75618346f55c125562",
+      "bytes": 99925,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-parent-menu-light-1280.png"
+    },
+    {
+      "id": "E07",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/07-synthetic-menu-dark-1280.png",
+      "sha256": "dff8213e5c3eb0b5b06183ef754689a287f9bdecab476ec9365c69934f740751",
+      "bytes": 86898,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-menu-dark-1280.png"
+    },
+    {
+      "id": "E08",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/08-reference-p01-parent-menu-dark-1280.png",
+      "sha256": "f574cb2b3e3905528ebdb0e56d91013918a798b786d3767de9a6b8f60e55a8dc",
+      "bytes": 102732,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-parent-menu-dark-1280.png"
+    },
+    {
+      "id": "E09",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/09-synthetic-full-name-child-popup-light-390.png",
+      "sha256": "284fffc137a38b8bb07499ff0ac3c3a7e4c8e156720ccaa9e206941e8e77c7e7",
+      "bytes": 68295,
+      "sourceCommitAtCapture": "cf0ec00688739fc41512c2abd9861421db91b5e1",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-cf0ec00/synthetic-full-name-child-popup-light-390.png"
+    },
+    {
+      "id": "E10",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/10-reference-p01-child-picker-light-390.png",
+      "sha256": "459da2f2e4f63098bf0a7fd5bd73c76e04e90a9e11aea22b36cf8c947e8682e2",
+      "bytes": 68351,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-child-picker-light-390.png"
+    },
+    {
+      "id": "E11",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/11-synthetic-full-name-child-popup-dark-390.png",
+      "sha256": "81530e67e33f455f509e440ddf5d0955cc912878482454377d70235ec7fc2087",
+      "bytes": 70336,
+      "sourceCommitAtCapture": "cf0ec00688739fc41512c2abd9861421db91b5e1",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-cf0ec00/synthetic-full-name-child-popup-dark-390.png"
+    },
+    {
+      "id": "E12",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/12-reference-p01-child-picker-dark-390.png",
+      "sha256": "e8f7c1fbdee5de4ad3068ee9b58973070edd81bef60c7187483ba038b3249059",
+      "bytes": 70299,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-child-picker-dark-390.png"
+    },
+    {
+      "id": "E13",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/13-synthetic-full-name-child-popup-light-1280.png",
+      "sha256": "333c76c823cab380c6d9c09e26b7257c62178e64927aeb53660aaf692e523240",
+      "bytes": 83905,
+      "sourceCommitAtCapture": "cf0ec00688739fc41512c2abd9861421db91b5e1",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-cf0ec00/synthetic-full-name-child-popup-light-1280.png"
+    },
+    {
+      "id": "E14",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/14-reference-p01-child-picker-light-1280.png",
+      "sha256": "7cbbada209c4e3e1a4b6e173b04fa9f0d64da5e7731dc51aef4b6ef9597aee79",
+      "bytes": 98235,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-child-picker-light-1280.png"
+    },
+    {
+      "id": "E15",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/15-synthetic-full-name-child-popup-dark-1280.png",
+      "sha256": "50a25e9a552399ad562be67072ca19e7d1d60d07f0455367b20d6fd80470896b",
+      "bytes": 86059,
+      "sourceCommitAtCapture": "cf0ec00688739fc41512c2abd9861421db91b5e1",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-cf0ec00/synthetic-full-name-child-popup-dark-1280.png"
+    },
+    {
+      "id": "E16",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/16-reference-p01-child-picker-dark-1280.png",
+      "sha256": "f9df51ec1fe67886ea9099fc764a13d440ddd170a9f507f58fb7e61962972fa0",
+      "bytes": 100537,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p01-child-picker-dark-1280.png"
+    },
+    {
+      "id": "E17",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/17-synthetic-family-form-error-light-390.png",
+      "sha256": "5e149fa98b679289a068480e2612e9ff24036b7b56d2dc4a269c394bdeae392d",
+      "bytes": 40506,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-family-form-error-light-390.png"
+    },
+    {
+      "id": "E18",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/18-reference-p07-family-username-taken-light-390.png",
+      "sha256": "d62b0b55423abfd22dcca0b5bc2192c8c34a32c910d0959ba726c4c1e3c97c64",
+      "bytes": 47957,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p07-family-username-taken-light-390.png"
+    },
+    {
+      "id": "E19",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/19-synthetic-family-form-error-dark-390.png",
+      "sha256": "e070440ca5286c95436719e0aa24c03fcfd01dd974152e93459962066250e33f",
+      "bytes": 42244,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-family-form-error-dark-390.png"
+    },
+    {
+      "id": "E20",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/20-reference-p07-family-username-taken-dark-390.png",
+      "sha256": "22e021178df0fc32ba18316d123282abb6f8ca5c7dcfcf9974413872edcc8603",
+      "bytes": 49248,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p07-family-username-taken-dark-390.png"
+    },
+    {
+      "id": "E21",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/21-synthetic-family-form-error-light-1280.png",
+      "sha256": "3fe50adc686c1b7734faee7e34ccc21335e19fece6b8db3551a2b5e774dae616",
+      "bytes": 44324,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-family-form-error-light-1280.png"
+    },
+    {
+      "id": "E22",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/22-reference-p07-family-username-taken-light-1280.png",
+      "sha256": "7e16f7194595cb4e0cb6e7b3c6d30654b2a8abc1d3fc9fd7b5b47910ac6e8455",
+      "bytes": 81963,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p07-family-username-taken-light-1280.png"
+    },
+    {
+      "id": "E23",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/23-synthetic-family-form-error-dark-1280.png",
+      "sha256": "de63342606ff0fb14d470d7e299f31e93cccd6c9dc00460e93704d71afe761da",
+      "bytes": 45582,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-family-form-error-dark-1280.png"
+    },
+    {
+      "id": "E24",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/24-reference-p07-family-username-taken-dark-1280.png",
+      "sha256": "22ac6e6f551e35bee93a8a5db50f699b488a9e4de21925a2204f7757f1c854e1",
+      "bytes": 83944,
+      "sourceCommitAtCapture": "4e4996d",
+      "kind": "untouched Peter-default reference original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/references/reference-p07-family-username-taken-dark-1280.png"
+    },
+    {
+      "id": "E25",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/25-synthetic-teacher-menu-light-390.png",
+      "sha256": "6865b975be18856ee6a7fb7864e4ad5f5b106577ed20aa5c3958070219e51615",
+      "bytes": 67320,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-teacher-menu-light-390.png"
+    },
+    {
+      "id": "E26",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/26-synthetic-teacher-menu-dark-390.png",
+      "sha256": "39a1266834ff254792d4ed765e0ff64a154a78c8b99e8db8f0aa209aa83d15c4",
+      "bytes": 69956,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-teacher-menu-dark-390.png"
+    },
+    {
+      "id": "E27",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/27-synthetic-teacher-menu-light-1280.png",
+      "sha256": "2932210606cde4985cd199a6e71222fea675ceed2b24188c7d579c9e96119445",
+      "bytes": 80078,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-teacher-menu-light-1280.png"
+    },
+    {
+      "id": "E28",
+      "path": "handoffs/bq-style-step2-visual-e-20261203/images/28-synthetic-teacher-menu-dark-1280.png",
+      "sha256": "a477cee2bc95d9bf92857c089988a7417da84ec327b8e4fed018d811c805e378",
+      "bytes": 82565,
+      "sourceCommitAtCapture": "70a8cfdc0d554178097cffc87d856c5c6051f320",
+      "kind": "untouched synthetic app original",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/88f863d462c7db47e33c712f8366a49a2cddfa9e/docs/qa/paket-s-teil3-schritt2/final/ed11719/carried-70a8cfd/synthetic-teacher-menu-dark-1280.png"
+    }
+  ]
+}
