@@ -1,0 +1,798 @@
+{
+  "productTask": "BQ-STYLE-STEP1-20261203",
+  "historicalSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+  "publicEvidenceCommit": "baa4a4867239bb5ff5c70a76b5df9fc3e38220ad",
+  "plateWarning": "Derived side-by-side plates, not app originals. Originals unchanged. Model/GitHub previews may scale. Inspect original continuations for lower content; whole-height refs may be illegible at preview.",
+  "pairs": [
+    {
+      "page": 1,
+      "state": "overview",
+      "mode": "dark",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p01-overview-dark-390-top.png",
+      "appOriginalSHA256": "13d1d0a297e4a062af304e3172375a23d9900ff7e4c7150571f9f4b3da967c74",
+      "referenceOriginal": "references-fixed/reference-fixed-p01-dark-390.png",
+      "referenceOriginalSHA256": "2383110df703ce7c91f770732b91676d0b95f321a69eb9e142c881231243f1f5",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 900
+      },
+      "plate": "pair-p01-dark-390.png",
+      "plateSHA256": "8d6b74254032ad502a1d9a7b7ef37fd51755903386eb0d1014e1a126349cb0a0",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:40.764Z"
+    },
+    {
+      "page": 1,
+      "state": "overview",
+      "mode": "light",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p01-overview-light-390-top.png",
+      "appOriginalSHA256": "914f9bfeb19d559d9f642c3183e773f2459cd8bbaacf50d8237f0318384aadd7",
+      "referenceOriginal": "references-fixed/reference-fixed-p01-light-390.png",
+      "referenceOriginalSHA256": "09046f30563f84223e3586c247ae9d54abddf2aa893b1ddc183b556e48ae74d3",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 900
+      },
+      "plate": "pair-p01-light-390.png",
+      "plateSHA256": "ef68cb5184fa1ce734dd62b5fb100b2a60907d04d4fc3df0e4b672e1f1ba5751",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:40.898Z"
+    },
+    {
+      "page": 1,
+      "state": "overview",
+      "mode": "dark",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p01-overview-dark-1280-top.png",
+      "appOriginalSHA256": "bc880456b4f89fc288f785728840eb0cce420e7f2a55b452d3862982b7a30c36",
+      "referenceOriginal": "references-fixed/reference-fixed-p01-dark-1280.png",
+      "referenceOriginalSHA256": "b08f85cf6f0e1f894ec44e18c0df34a712a80d40c103935c04a664b52de9d55c",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 900
+      },
+      "plate": "pair-p01-dark-1280.png",
+      "plateSHA256": "23ee2ee53d3a7d10f8bb39a4b0b2e2fe94ac53e9257d742866f7e6be88d645b8",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:41.136Z"
+    },
+    {
+      "page": 1,
+      "state": "overview",
+      "mode": "light",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p01-overview-light-1280-top.png",
+      "appOriginalSHA256": "5e554624c92af38217738c5bf21b14745ce8162280bf32abc25ff465ca81fca8",
+      "referenceOriginal": "references-fixed/reference-fixed-p01-light-1280.png",
+      "referenceOriginalSHA256": "c1f28dcae9c3879290b9bca3c5d5445e59160accdd18a6caeecdfa36fdf2df4f",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 900
+      },
+      "plate": "pair-p01-light-1280.png",
+      "plateSHA256": "a36342c29ca04989675a70c3afcca5ed54e3defc90f7ba0fee3ca8fc682da405",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:41.319Z"
+    },
+    {
+      "page": 2,
+      "state": "subject-expanded",
+      "mode": "dark",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p02-subject-expanded-dark-390-top.png",
+      "appOriginalSHA256": "ba16baadc7a124a006f6cf0c501ce4dabaec5ba8db81974554c3dce1afb8f7e1",
+      "referenceOriginal": "references-fixed/reference-fixed-p02-dark-390.png",
+      "referenceOriginalSHA256": "9c8fa4bf565bd2b76225d462694cb0f64d6c8057226087783c86287e0c1c1190",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 899
+      },
+      "plate": "pair-p02-dark-390.png",
+      "plateSHA256": "af3b0a553e4c0952cc1656986e54dc6c4e30cd59b6a010dca94d184571b7e544",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:41.434Z"
+    },
+    {
+      "page": 2,
+      "state": "subject-expanded",
+      "mode": "light",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p02-subject-expanded-light-390-top.png",
+      "appOriginalSHA256": "7a7d07d96ca914abbcd833892a082db1d8589c04f4a88e5e77a1ce8262c7dc3b",
+      "referenceOriginal": "references-fixed/reference-fixed-p02-light-390.png",
+      "referenceOriginalSHA256": "ea4300e8bd2ff49e0f86770626e26dcbd37363de38cf67de42bef8d1dda4393d",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 899
+      },
+      "plate": "pair-p02-light-390.png",
+      "plateSHA256": "410f99b40c6064416d58e4f840f898675b60354da081770c1edba925f35c7223",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:41.551Z"
+    },
+    {
+      "page": 2,
+      "state": "subject-expanded",
+      "mode": "dark",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p02-subject-expanded-dark-1280-top.png",
+      "appOriginalSHA256": "d187e2a384b342aaee43c45b57a0974a470c3ab6008e251189907d8bdde1e03d",
+      "referenceOriginal": "references-fixed/reference-fixed-p02-dark-1280.png",
+      "referenceOriginalSHA256": "12bfbd84b8b35db85b28768b3b09dd423ad53fe9b11db3c1592304b4d5a52d30",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 900
+      },
+      "plate": "pair-p02-dark-1280.png",
+      "plateSHA256": "42d06d6c12d58018a7c1643f414557580962ab36ba8109fa4dc96e3decb4f695",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:41.743Z"
+    },
+    {
+      "page": 2,
+      "state": "subject-expanded",
+      "mode": "light",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p02-subject-expanded-light-1280-top.png",
+      "appOriginalSHA256": "d9fbab060f32249c00aa67cd799c35992cb1de0f6b946224ada81841f8aaca02",
+      "referenceOriginal": "references-fixed/reference-fixed-p02-light-1280.png",
+      "referenceOriginalSHA256": "616e543cac13f992a72a26388c82f9f037b70ad19410ff7345a67b3300c66ee5",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 900
+      },
+      "plate": "pair-p02-light-1280.png",
+      "plateSHA256": "944b2f20314f6c2641d196896f9e3b7cc403931b325cad12d6135b4d6affb90a",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:42.013Z"
+    },
+    {
+      "page": 3,
+      "state": "help-expanded",
+      "mode": "dark",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p03-help-expanded-dark-390-top.png",
+      "appOriginalSHA256": "7cfc337507b001ef5f423fa6b247603dab25d6a8040e2b519dccb20ae22b1318",
+      "referenceOriginal": "references-fixed/reference-fixed-p03-dark-390.png",
+      "referenceOriginalSHA256": "dea52fbef2fb9d52a86c1d5cbed1e3ff058c0f292a117cd3b641c8569c7cec46",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 899
+      },
+      "plate": "pair-p03-dark-390.png",
+      "plateSHA256": "923f43fea0545f9b45dcb2954c4199d025803b31702d1a935e8c6bcf2da5b962",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:42.133Z"
+    },
+    {
+      "page": 3,
+      "state": "help-expanded",
+      "mode": "light",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p03-help-expanded-light-390-top.png",
+      "appOriginalSHA256": "f179df53fbfb7bee21d6bbeeef36477d5619cb56b1ae80d60adfb2ef0e406a07",
+      "referenceOriginal": "references-fixed/reference-fixed-p03-light-390.png",
+      "referenceOriginalSHA256": "7e27a3f2035ca00d95a12d890a49c3a72a74112479a3f7529cc4242c99ec9c34",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 899
+      },
+      "plate": "pair-p03-light-390.png",
+      "plateSHA256": "eca1a15401410a498533b3b2d23eedab3c25515e75fe16152e6797a0b367cdd9",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:42.232Z"
+    },
+    {
+      "page": 3,
+      "state": "help-expanded",
+      "mode": "dark",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p03-help-expanded-dark-1280-top.png",
+      "appOriginalSHA256": "77bd7d894586597e0bd4a4983c77f55e7a1008994c944ae50f31579515445c4c",
+      "referenceOriginal": "references-fixed/reference-fixed-p03-dark-1280.png",
+      "referenceOriginalSHA256": "8f24c0ec156f30af3d433e9a8d1fbb85a3dc1b02635eef6d3a3c4246ec027fdd",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 900
+      },
+      "plate": "pair-p03-dark-1280.png",
+      "plateSHA256": "b991ddc75bf6443981eca452e18d10d4fe6d7083a3a4b45372749d6ded4eb5f3",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:42.451Z"
+    },
+    {
+      "page": 3,
+      "state": "help-expanded",
+      "mode": "light",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p03-help-expanded-light-1280-top.png",
+      "appOriginalSHA256": "b1fffbc644fa92a71e04d81d75cf0b1ddc70ad091f0665c3cbd3e4a2c5c73609",
+      "referenceOriginal": "references-fixed/reference-fixed-p03-light-1280.png",
+      "referenceOriginalSHA256": "676326d1d0f61c6f38a74c2d969a0877f37b806200f773092b3a459ed5590c23",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 900
+      },
+      "plate": "pair-p03-light-1280.png",
+      "plateSHA256": "6dbb5191d1970279119d74b06ff0c5cecbf0264706fad2a5bd641c1ebb43e8bb",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:42.683Z"
+    },
+    {
+      "page": 4,
+      "state": "practice",
+      "mode": "dark",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p04-practice-dark-390-top.png",
+      "appOriginalSHA256": "5bb67283a351211b647c819f9e3bb18c7b7e1fc1ff2565bf87deffa793194961",
+      "referenceOriginal": "references-fixed/reference-fixed-p04-dark-390.png",
+      "referenceOriginalSHA256": "32430fc66445457153e8996ae3396c2b7cc4a9922b42eb457066e7ae78fdc45d",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 900
+      },
+      "plate": "pair-p04-dark-390.png",
+      "plateSHA256": "e08b1216a8f4f2aea60a43498221223f5860e29ae1525002e6c43879024259fe",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:42.806Z"
+    },
+    {
+      "page": 4,
+      "state": "practice",
+      "mode": "light",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p04-practice-light-390-top.png",
+      "appOriginalSHA256": "90bba6d9e9ea12d0f0200ba68b464d265c33ae7f2fc8cc41befa3e985c879762",
+      "referenceOriginal": "references-fixed/reference-fixed-p04-light-390.png",
+      "referenceOriginalSHA256": "191a871dfcd8b46f114f044e96953e7bd00c329ebf0513c72f8c2fb0baced8a4",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 900
+      },
+      "plate": "pair-p04-light-390.png",
+      "plateSHA256": "f359611909f46712fb8a8b39caa023a8a821acf4c9958b086febbd283d4250fd",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:42.966Z"
+    },
+    {
+      "page": 4,
+      "state": "practice",
+      "mode": "dark",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p04-practice-dark-1280-top.png",
+      "appOriginalSHA256": "98c53f8d931ef88ec09897d096b512d638d28d84a03e5abf00b2e3130c62721f",
+      "referenceOriginal": "references-fixed/reference-fixed-p04-dark-1280.png",
+      "referenceOriginalSHA256": "ccb476ca424f26b6c47d78f64699d3bf7c5ef7f3f1813ef39f3f9ce001392a55",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 899
+      },
+      "plate": "pair-p04-dark-1280.png",
+      "plateSHA256": "25608d3bcc702c7b268c894015c7ad2d5976ad41dad7d41a6d16493c46119986",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:43.163Z"
+    },
+    {
+      "page": 4,
+      "state": "practice",
+      "mode": "light",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p04-practice-light-1280-top.png",
+      "appOriginalSHA256": "07f5438ca1d7a4157cad7564db29c42b0242988cabc320e33c258ab15a69377a",
+      "referenceOriginal": "references-fixed/reference-fixed-p04-light-1280.png",
+      "referenceOriginalSHA256": "ff60c8b48fd8d3cebc7a1bbf355641ca830a0013f0a8be8636f7a22b97a21f87",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 899
+      },
+      "plate": "pair-p04-light-1280.png",
+      "plateSHA256": "d9b9468d48a86134263c5c0be4033c8097449a67eb74a1d1114a6ff690be70e5",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:43.382Z"
+    },
+    {
+      "page": 5,
+      "state": "evaluations-populated",
+      "mode": "dark",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p05-evaluations-populated-dark-390-top.png",
+      "appOriginalSHA256": "478b0c240c06d1ac5360d6447e9a601ffe1e0437690ce3a543055a86c873af05",
+      "referenceOriginal": "references-fixed/reference-fixed-p05-dark-390.png",
+      "referenceOriginalSHA256": "589fd2cda8510dff821912055e6a06f3c65e828c399e13413ec3c1a9c3f98228",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 900
+      },
+      "plate": "pair-p05-dark-390.png",
+      "plateSHA256": "98eabfebd7caefdf52dcbf146f5f6762685f86973db9affadf660b6456f4001a",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:43.521Z"
+    },
+    {
+      "page": 5,
+      "state": "evaluations-populated",
+      "mode": "light",
+      "viewportWidth": 390,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p05-evaluations-populated-light-390-top.png",
+      "appOriginalSHA256": "22999982caeda9919870463fb30da6ebed2dfe52c8905172399967bc8dd19544",
+      "referenceOriginal": "references-fixed/reference-fixed-p05-light-390.png",
+      "referenceOriginalSHA256": "5b4b6b004b91cf6c79e0c15d66024f54ee893a62de447959bb85f98fc4e212ac",
+      "appOriginalDimensions": {
+        "width": 390,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 374,
+        "height": 900
+      },
+      "plate": "pair-p05-light-390.png",
+      "plateSHA256": "1f114256926e1bcd42c2c3a9cbabefb06538e71b84540f615faff76047a8ff54",
+      "plateDimensions": {
+        "width": 804,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:43.649Z"
+    },
+    {
+      "page": 5,
+      "state": "evaluations-populated",
+      "mode": "dark",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p05-evaluations-populated-dark-1280-top.png",
+      "appOriginalSHA256": "9ca1f03825bcb0ff97b79f8290715a96a709aa98d0c4c2b55cbc3a053a58e822",
+      "referenceOriginal": "references-fixed/reference-fixed-p05-dark-1280.png",
+      "referenceOriginalSHA256": "5bb73753d7159424f314d16b3e678902ec3897ce4d2e912c442cdb3b02e70ebd",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 899
+      },
+      "plate": "pair-p05-dark-1280.png",
+      "plateSHA256": "d3cc88ab38c181e3a6d3457119a089f8f1f14a48af03584daa52c3dcc1fad555",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:43.839Z"
+    },
+    {
+      "page": 5,
+      "state": "evaluations-populated",
+      "mode": "light",
+      "viewportWidth": 1280,
+      "sourceCommit": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "Derived side-by-side evidence plate, not an original app capture",
+      "appOriginal": "images/synthetic-p05-evaluations-populated-light-1280-top.png",
+      "appOriginalSHA256": "fd75cdf0804d506b4854cc81df7a63f355b77f5d41619f048605b1fef3aea78d",
+      "referenceOriginal": "references-fixed/reference-fixed-p05-light-1280.png",
+      "referenceOriginalSHA256": "2e3e68bfc8940b45f5eb06902838996ed8ed08671c67e0aa8bb975e9bcac4044",
+      "appOriginalDimensions": {
+        "width": 1280,
+        "height": 900
+      },
+      "referenceOriginalDimensions": {
+        "width": 1248,
+        "height": 899
+      },
+      "plate": "pair-p05-light-1280.png",
+      "plateSHA256": "66741f8910a375990efc3518739b6ba3b78b77650ffaba83021d97fd11a29397",
+      "plateDimensions": {
+        "width": 2568,
+        "height": 1012
+      },
+      "generatedAt": "2026-12-03T10:29:44.008Z"
+    }
+  ],
+  "files": [
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p01-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p01-dark-390.png",
+      "sha256": "8d6b74254032ad502a1d9a7b7ef37fd51755903386eb0d1014e1a126349cb0a0",
+      "bytes": 167015,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p01-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p01-light-390.png",
+      "sha256": "ef68cb5184fa1ce734dd62b5fb100b2a60907d04d4fc3df0e4b672e1f1ba5751",
+      "bytes": 163029,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p01-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p01-dark-1280.png",
+      "sha256": "23ee2ee53d3a7d10f8bb39a4b0b2e2fe94ac53e9257d742866f7e6be88d645b8",
+      "bytes": 208496,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p01-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p01-light-1280.png",
+      "sha256": "a36342c29ca04989675a70c3afcca5ed54e3defc90f7ba0fee3ca8fc682da405",
+      "bytes": 205734,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p02-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p02-dark-390.png",
+      "sha256": "af3b0a553e4c0952cc1656986e54dc6c4e30cd59b6a010dca94d184571b7e544",
+      "bytes": 143943,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p02-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p02-light-390.png",
+      "sha256": "410f99b40c6064416d58e4f840f898675b60354da081770c1edba925f35c7223",
+      "bytes": 141590,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p02-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p02-dark-1280.png",
+      "sha256": "42d06d6c12d58018a7c1643f414557580962ab36ba8109fa4dc96e3decb4f695",
+      "bytes": 215180,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p02-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p02-light-1280.png",
+      "sha256": "944b2f20314f6c2641d196896f9e3b7cc403931b325cad12d6135b4d6affb90a",
+      "bytes": 213084,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p03-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p03-dark-390.png",
+      "sha256": "923f43fea0545f9b45dcb2954c4199d025803b31702d1a935e8c6bcf2da5b962",
+      "bytes": 157243,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p03-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p03-light-390.png",
+      "sha256": "eca1a15401410a498533b3b2d23eedab3c25515e75fe16152e6797a0b367cdd9",
+      "bytes": 154381,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p03-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p03-dark-1280.png",
+      "sha256": "b991ddc75bf6443981eca452e18d10d4fe6d7083a3a4b45372749d6ded4eb5f3",
+      "bytes": 269609,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p03-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p03-light-1280.png",
+      "sha256": "6dbb5191d1970279119d74b06ff0c5cecbf0264706fad2a5bd641c1ebb43e8bb",
+      "bytes": 267051,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p04-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p04-dark-390.png",
+      "sha256": "e08b1216a8f4f2aea60a43498221223f5860e29ae1525002e6c43879024259fe",
+      "bytes": 144318,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p04-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p04-light-390.png",
+      "sha256": "f359611909f46712fb8a8b39caa023a8a821acf4c9958b086febbd283d4250fd",
+      "bytes": 141069,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p04-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p04-dark-1280.png",
+      "sha256": "25608d3bcc702c7b268c894015c7ad2d5976ad41dad7d41a6d16493c46119986",
+      "bytes": 205074,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p04-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p04-light-1280.png",
+      "sha256": "d9b9468d48a86134263c5c0be4033c8097449a67eb74a1d1114a6ff690be70e5",
+      "bytes": 201767,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p05-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p05-dark-390.png",
+      "sha256": "98eabfebd7caefdf52dcbf146f5f6762685f86973db9affadf660b6456f4001a",
+      "bytes": 152592,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p05-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p05-light-390.png",
+      "sha256": "1f114256926e1bcd42c2c3a9cbabefb06538e71b84540f615faff76047a8ff54",
+      "bytes": 149266,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p05-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p05-dark-1280.png",
+      "sha256": "d3cc88ab38c181e3a6d3457119a089f8f1f14a48af03584daa52c3dcc1fad555",
+      "bytes": 199877,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/pair-p05-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/comparisons/pair-p05-light-1280.png",
+      "sha256": "66741f8910a375990efc3518739b6ba3b78b77650ffaba83021d97fd11a29397",
+      "bytes": 197000,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "derived comparison of unchanged originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p02-subject-expanded-light-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p02-subject-expanded-light-390-bottom.png",
+      "sha256": "7b3f7bca09e731dd643487004869687603dce4d0dc7082cb411341d900ed7b97",
+      "bytes": 57691,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p02-subject-expanded-dark-1280-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p02-subject-expanded-dark-1280-bottom.png",
+      "sha256": "a8d76737884a53c1d10887209323c5736bbc0b27a7a8704c31ab7844fa68851a",
+      "bytes": 89951,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p04-worksheet-completed-light-390-status-help.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p04-worksheet-completed-light-390-status-help.png",
+      "sha256": "388af4c541eb144172e91796eb6cb53d9f4fd5d9a452569c8b6b32de62ae6112",
+      "bytes": 50948,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p04-worksheet-completed-dark-390-status-help.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p04-worksheet-completed-dark-390-status-help.png",
+      "sha256": "c5c23adc0fed461eb10e60755cee6a7473eea4cadefdd460da86f371466b00c0",
+      "bytes": 52936,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p04-worksheet-completed-light-1280-viewport.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p04-worksheet-completed-light-1280-viewport.png",
+      "sha256": "accc5432ccfcb58a1ff856d74b6642611b7f47bfe9eae2a13c69c50276a70917",
+      "bytes": 67823,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p04-worksheet-completed-dark-1280-viewport.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p04-worksheet-completed-dark-1280-viewport.png",
+      "sha256": "6c61916b68e4a88e148fa2639b03294f4dc212e0d161ed1caa0826c29fc491b7",
+      "bytes": 69605,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p05-evaluations-populated-light-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p05-evaluations-populated-light-390-bottom.png",
+      "sha256": "9102d07168cdb55f0925c70abb0b98dbb72a6d4f341458dbc19b2b8a5cf15a98",
+      "bytes": 55300,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/synthetic-p05-evaluations-populated-dark-1280-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/images/synthetic-p05-evaluations-populated-dark-1280-bottom.png",
+      "sha256": "c198ad6ec116bc42299cad9365211ab047e43bc2d57ecb30970b7e2c21f1f39a",
+      "bytes": 75819,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/reference-p02-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/references/reference-p02-light-390.png",
+      "sha256": "1eaa0e1289753bde60f33883824a74ee1cd4cf2fe0453c020d6391960e842a04",
+      "bytes": 699203,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/reference-p04-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/references/reference-p04-dark-1280.png",
+      "sha256": "cadc84d9514d94d8c6463bbbc3a93711b0f0863b7b603e48b7093eb70ac2c8c3",
+      "bytes": 413738,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a1-20261203/images/reference-p05-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/baa4a4867239bb5ff5c70a76b5df9fc3e38220ad/docs/qa/paket-s-teil3-schritt1/references/reference-p05-light-390.png",
+      "sha256": "8d8b48f0e37975d0ac074c6833a27a44140db880b92589c615daab9f7d4c70f8",
+      "bytes": 225865,
+      "originSource": "745515f4d389aec8e5aadd2970c0f26508cc7dbf",
+      "kind": "unaltered original capture"
+    }
+  ]
+}
