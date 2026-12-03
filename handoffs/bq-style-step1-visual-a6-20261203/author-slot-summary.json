@@ -1,0 +1,12 @@
+{
+  "baseline": "New measured e7 before-retirement; earlier image values remain estimates",
+  "baselineConfigs": 4,
+  "baselineGapActual": 24,
+  "baselineGapCanonical": 8,
+  "correctedConfigs": 4,
+  "correctedGapActual": 8,
+  "correctedGapCanonical": 8,
+  "correctedWholeSlotDifferences": 0,
+  "authorRuntimeEvidence": "Exact browser records author-baseline-slots.json and author-corrected-slots.json; not independentQA",
+  "source": "ce48aa9ea733780ca25e0302fd93dcb668f0edc0"
+}
