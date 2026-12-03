@@ -1,0 +1,244 @@
+{
+  "currentProductSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+  "evidenceCommit": "0886e46ec3ea29fee71371f824ad8b3ce5c95359",
+  "files": [
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p01-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p01-light-390.png",
+      "sha256": "39aad630000d086391cfb0f52391d3d0b4fe8c1682c2703f422607b65516b00c",
+      "bytes": 163189,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p01-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p01-light-1280.png",
+      "sha256": "c2cce35dfb569bf57f6b0181836a5a412e3f21b6df95475ef09eb795cb43ded5",
+      "bytes": 205928,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p01-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p01-dark-390.png",
+      "sha256": "7576c72f7d9b9fcbf6a8bb6f43ec6fe69731614fb3407d8935cf8167df33e5e7",
+      "bytes": 167176,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p01-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p01-dark-1280.png",
+      "sha256": "d1996de0b08c7ac14ac2d05a4d09545d5163bbad31360d9d2a8e1a13737fca25",
+      "bytes": 208677,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p03-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p03-light-390.png",
+      "sha256": "da61f99f0d65aed65b83708372b607a73468d09207083e40130e5970dcca5bee",
+      "bytes": 154729,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p03-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p03-light-1280.png",
+      "sha256": "5e2e0a25a29db560347f0d81cc1eb73c157289139723c004b8ab323796030820",
+      "bytes": 266738,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p03-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p03-dark-390.png",
+      "sha256": "27e7d717093688d36081e6a4c93e70146882ee5f285e8e3a072a97809abb2e02",
+      "bytes": 157721,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p03-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p03-dark-1280.png",
+      "sha256": "00b406e3eba16a899112e546d1f90c175628640bd074b10cb93c7cf6bbfcaf4c",
+      "bytes": 269920,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p04-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p04-light-390.png",
+      "sha256": "8700396daebe6da228ad0ff21d327c922c7bd6af27a3ffaf0b169673019cafbc",
+      "bytes": 143663,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p04-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p04-light-1280.png",
+      "sha256": "536cf541c55b44bb2e1809834e98426164af27ee074aa46cb6f1502e31c9f1b8",
+      "bytes": 205481,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p04-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p04-dark-390.png",
+      "sha256": "56a85e03cc278244a0058a164c6f99d2f8b13474bc13834b1abd22ae4ee2fc86",
+      "bytes": 147129,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p04-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p04-dark-1280.png",
+      "sha256": "117e1a8003c65b606572aa35210429b689f25666fe9f93c7e7458d25ae636885",
+      "bytes": 208686,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p05-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p05-light-390.png",
+      "sha256": "b1dcf6c78970242eff11653b822962676af200d35d3c09bee295b82f09dff2b3",
+      "bytes": 148768,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p05-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p05-light-1280.png",
+      "sha256": "11bd38d484f272dc15df531c8e30664007153debe11e2bc9096226def3640fa1",
+      "bytes": 195493,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p05-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p05-dark-390.png",
+      "sha256": "3d36c9c13cc3f15af4873a395ea347825e078dbea6f7c140b470956cef5eb63b",
+      "bytes": 151691,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/pair-p05-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/comparisons/pair-p05-dark-1280.png",
+      "sha256": "20a1aed64a410ed690dc7388c45ca6206b42384f2b9deb8d24e095bddd7106a4",
+      "bytes": 198633,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "derived comparison of untouched originals"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/a4-p02-help-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/e7f2ff1/images/a4-p02-help-light-390.png",
+      "sha256": "88cbe968ab02ebdd160eaebe4d8702825479dafc042f8f87ddd308c000e307ae",
+      "bytes": 62486,
+      "originSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/a4-p02-help-light-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/e7f2ff1/images/a4-p02-help-light-1280.png",
+      "sha256": "2294f17b831d40f3d5679824dd600c5cfe80032a8837b9cc444236b1ebcd7cee",
+      "bytes": 102456,
+      "originSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/a4-p02-help-dark-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/e7f2ff1/images/a4-p02-help-dark-390.png",
+      "sha256": "c01161536ed00a817d05d318a4a01d2a9b167e5749dba03a98e53504b5a9458a",
+      "bytes": 63585,
+      "originSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/a4-p02-help-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/e7f2ff1/images/a4-p02-help-dark-1280.png",
+      "sha256": "dd73d369fd827847d9ac96dce1ea6f15ff19eb733fe4c8c6c001980387f26551",
+      "bytes": 103781,
+      "originSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/a4-p02-closed-cards-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/e7f2ff1/images/a4-p02-closed-cards-light-390.png",
+      "sha256": "ad48b67e6689ea11909234fd1126c8e1ad33f11e981a3fa5c473be6d8bf861c9",
+      "bytes": 62473,
+      "originSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/reference-p02-help-light-390.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/references-help/reference-p02-help-light-390.png",
+      "sha256": "747065069b023e15f61e5f2eee980dd2dae91df834e1f401bf1b8bd6fd57583e",
+      "bytes": 57095,
+      "originSource": "4e4996d",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/synthetic-p04-worksheet-completed-light-390-status-help.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/images/synthetic-p04-worksheet-completed-light-390-status-help.png",
+      "sha256": "569f2b2312b17efc1f2122b27673dfb4d2ba9a49c03a30fdc278e125761e2fa3",
+      "bytes": 53741,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/synthetic-p05-evaluations-populated-light-390-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/images/synthetic-p05-evaluations-populated-light-390-bottom.png",
+      "sha256": "acafc0d093425299c1d85c1f581144a5069a13d463ad581e7c71f2f07794f2b4",
+      "bytes": 54977,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/a4-p02-closed-cards-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/e7f2ff1/images/a4-p02-closed-cards-dark-1280.png",
+      "sha256": "b013a61e018a7a15dc576f8b4e29a9ccc3a202e135d86a52d3531d6a21fbf452",
+      "bytes": 96953,
+      "originSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/reference-p02-help-dark-1280.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/references-help/reference-p02-help-dark-1280.png",
+      "sha256": "e14eed310979a69e96df1d753a0c9a92a335d0a42495a59ad3c53c9d1813bc27",
+      "bytes": 107500,
+      "originSource": "4e4996d",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/synthetic-p04-worksheet-completed-dark-1280-status-help.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/images/synthetic-p04-worksheet-completed-dark-1280-status-help.png",
+      "sha256": "2536b7847559b74d7da1c5d376c78affed51618ffb3d4e9b567fdc8084a79c63",
+      "bytes": 73080,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "untouched original"
+    },
+    {
+      "path": "handoffs/bq-style-step1-visual-a4-20261203/images/synthetic-p05-evaluations-populated-dark-1280-bottom.png",
+      "publicSource": "https://github.com/pahlborn/bis-school-app_src/blob/0886e46ec3ea29fee71371f824ad8b3ce5c95359/docs/qa/paket-s-teil3-schritt1/final/8b26c9e/images/synthetic-p05-evaluations-populated-dark-1280-bottom.png",
+      "sha256": "e9d3b38413dde15f8e70853eb048d89752175fcebd6deb5a09c82fb2c05e202c",
+      "bytes": 76151,
+      "originSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+      "kind": "untouched original"
+    }
+  ],
+  "sourceScope": "Only three existing p2 help recipe mappings changed8b26 to e7. Whole-index comparison after precisely those substitutions equals entire current index; modules/protectedCSS unchanged. Other-page photographs stay honestly8b26, never relabelled; generated revision354to355 is separatemetadata.",
+  "initialActualRuns": [
+    47088307207,
+    47088410003,
+    47089196315
+  ],
+  "actualPages6to15CorrectionRun": 47093824856,
+  "observedPriorImageReads": [
+    31,
+    31,
+    31,
+    29
+  ],
+  "coverage": "16 fresh8b26 primary plates forpages1/3/4/5 all4configs plus4 currente7 p2help photos+2 currentclosed photos+2 legiblecanonicalhelp refs+2 actualworksheet+2 populatedevalbottom. All60truthfullycaptioned paired originals are public; actualfullsuite/independentQA separate."
+}

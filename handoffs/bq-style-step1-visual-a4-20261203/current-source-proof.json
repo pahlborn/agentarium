@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-03T11:24:25.711486+00:00",
+  "verifier": "Atlas publisher, independent Sentinel separately pending",
+  "previousSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+  "currentSource": "e7f2ff190c1d2e8b9cd8db4ee0ed5dddb95e1177",
+  "previousIndexSHA256": "a6364d4195ac389bcfe632db139cb44584b1e6ea1104272fdabe69328dae053b",
+  "currentIndexSHA256": "0c7cc7108315d9ae6c6d781ddb431ea6d33b9da95e695c00b1b382deb99448d9",
+  "method": "Compare entire index bytes after precisely the three observed help-recipe substitutions. Result equals entire current index, no excluded region. Separate Git path check for modules/protected directories.",
+  "outsideThreeHelpRecipeSubstitutionsByteIdentical": true,
+  "affectedSelectors": [
+    ".phelpq",
+    ".phelpq-body",
+    ".phelpq.need"
+  ],
+  "protectedAndModuleFilesUnchanged": true,
+  "canonicalCSSSHA256": "2962530e9bdde3d899611b760f00e45ade7acfae73d09696a85df0898de60b4d",
+  "currentOriginals": 16,
+  "inheritedEvidenceSource": "8b26c9ea4cc98b80ceee9f0cc24b2dbed129b78d",
+  "inheritedImagesRelabelled": false,
+  "standaloneBuildSHA256": "6ad716ea824b2c5b947f3a94618e243dc8472f9aef0a48c7c8d11457220e0afa",
+  "generatedVersionN": {
+    "previous": 354,
+    "current": 355
+  },
+  "limit": "Photos for other pages stay8b26. The generated build revision metadata advances355; no photograph is represented as a new e7 capture outside the16 listed p2 originals. No functional/visual acceptance inferred."
+}
