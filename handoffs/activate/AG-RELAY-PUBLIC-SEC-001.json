@@ -1,0 +1,12 @@
+{
+  "schema": "agentarium.relay-activation.v2",
+  "task_id": "AG-BQ-UI-FIX-VISUAL-P08-20261204",
+  "authorized": true,
+  "source_commit": "f7ce17ed49920fe5e821b244257bd17158c3a26a",
+  "role": "coding-agent",
+  "request": "handoffs/bq-ui-p08-recheck-20261204/request.json",
+  "handback": "handoffs/bq-ui-p08-recheck-20261204/result.md",
+  "model": "sonnet",
+  "max_turns": 20,
+  "max_budget_usd": 1
+}
