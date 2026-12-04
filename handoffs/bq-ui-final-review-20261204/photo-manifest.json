@@ -1,0 +1,1131 @@
+{
+  "schema": "bq.claude.representative-original-photo-pairs.v2",
+  "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+  "targetIndexSHA256": "9070468ab5c6d94015e846f13959cae102a0d27a93a6dba9f750bfb88f4552a2",
+  "scope": "16 representative anchors/32 untouched originals, not16 complete pages; provenance citations are data, not extra readable paths",
+  "actualCaptureHeads": {
+    "f41f3be4fa26b4865fbac23fec73c4b50f0203a6": 10,
+    "a119381ad419356bcb2953ca63cde6a3f06685dd": 2,
+    "8343a85e76b0143d12e56cf2e679108c6817bfcd": 3,
+    "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080": 1
+  },
+  "mediaCounts": {
+    "1280-light": 4,
+    "390-dark": 4,
+    "1280-dark": 4,
+    "390-light": 4
+  },
+  "finalCertificate": {
+    "path": "/workspace/work/bq-ui-fix-control-20261204/qa-r8-manual-chip/mixed-state-certificate-r8-v5.json",
+    "sha256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+    "summary": {
+      "logicalRecords": 300,
+      "caseCount": 75,
+      "mediaConfigurations": 4,
+      "directFinalSourceRecords": 12,
+      "retainedR6AuthoritativePASS": 44,
+      "retainedF41AuthoritativePASS": 228,
+      "actualConfigPhaseEntries": 1212,
+      "actualPrimaryViewportOriginals": 3118,
+      "oldFAILOrOPENPromoted": 0,
+      "actualSourceIdentityRelabelled": 0,
+      "finalIndependentVisualAcceptance": true,
+      "releaseOrMergeApproval": false,
+      "scopedQAVerdict": "PASS_WITH_LIMITS",
+      "scopedQARecordsPassed": 300,
+      "scopedQARecordsFailed": 0,
+      "scopedQARecordsUntested": 0,
+      "directFinalSourceActualViewRecords": 12,
+      "directFinalSourceActualViewOriginals": 146,
+      "finalCI": {
+        "tests": 1426,
+        "pass": 1426,
+        "fail": 0,
+        "head": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080"
+      },
+      "retainedA119AuthoritativePASS": 16,
+      "currentRuntimePassedRecords": 12,
+      "currentRuntimePhaseEntries": 44,
+      "currentPrimaryOriginals": 146,
+      "retainedPriorActualRecords": 288,
+      "scopedQARecordsPending": 0
+    }
+  },
+  "pairs": [
+    {
+      "page": 1,
+      "title": "Übersicht",
+      "caseId": "P01-filled",
+      "phase": "su-returning-delta-and-going-well",
+      "configuration": "1280-light",
+      "anchorId": "glance-and-learning-delta",
+      "appSHA256": "aa498181b5968345415cb1a26f925c4b1832d8697155c70684a3b7469e4b0597",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-1280-light-v4/review-ready-075.json",
+      "appOriginManifestSHA256": "98caf34b2bf95d5e554206c6f8610199f9d0b68e42d3ca58e9b2c83413a69202",
+      "appOriginRecordPointer": "/records/6",
+      "appOriginCapturePointer": "/records/6/captures/6",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 2072,
+        "rootTop": 18,
+        "rootBottom": 2023.75,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0
+      },
+      "referenceAnchorId": "SG-01-content-card-01-1280-light",
+      "referenceSHA256": "266a619bceb65e2b1faa048c79d115bddc5fdb9e983fcc37e02ac12c1a129465",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/316/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 240.328125,
+        "total": 240.328125
+      },
+      "whyThisState": "A real returning visit with populated overview, task/badge delta, title, strengths and learning target matches the canonical populated glance card. Fixture counts, child name, title and quest names remain real synthetic capture data.",
+      "scopeLimit": "Only the visible populated glance card is the representative page-1 anchor. The app frame also includes header/notices and the start of subjects; those extra regions and the lower feedback cards are not newly accepted by this pair. Canonical 24 tasks/2 badges differ from the actual 6 tasks/1 badge.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/01-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/01-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/A-overview-evidence/review.json",
+        "documentSHA256": "7fe109ea7846d0f83f097d8f9a76770ea5ae481199d217c09f20db42448bff70",
+        "jsonPointer": "/records/46",
+        "anchorPointer": "/records/46/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": null,
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/6",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 2,
+      "title": "Fachansicht Maths",
+      "caseId": "P02-evidence-2",
+      "phase": "actual-2",
+      "configuration": "390-dark",
+      "anchorId": "answer-meter-or-own-progress",
+      "appSHA256": "62f4fa3854544fb3466f326f9ae9de90c827a88028bb3186e769b396d98556da",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-390-dark-v4/review-ready-075.json",
+      "appOriginManifestSHA256": "5f97e20dcc989e09422085e924a185442463b512e72ed8a3eb36c86293b7f3be",
+      "appOriginRecordPointer": "/records/25",
+      "appOriginCapturePointer": "/records/25/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 3653,
+        "rootTop": 18,
+        "rootBottom": 3605.40625,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-02-quest-complete-01-390-dark",
+      "referenceSHA256": "aa7e561ef05c6febfb3a13462bb6ecbccbfef9979913e20f70fa3997eadc8009",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/170/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 899.859375,
+        "total": 1559.5
+      },
+      "whyThisState": "The passed two-answer Time & Numbers scene matches canonical Time & Numbers, the C evaluation starting point and the 2-of-6 answer meter more closely than the suggested six-answer scene. Both use phone dark media.",
+      "scopeLimit": "Only the visible school starting point and two-answer evidence meter are represented. The actual live focus/current journey follows the accepted runtime mapping; canonical demonstration waiting labels are not prescribed as new logic. Lower statistics/help, horizontal school-table columns and other answer counts remain in the full A review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/02-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/02-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/A-overview-evidence/review.json",
+        "documentSHA256": "7fe109ea7846d0f83f097d8f9a76770ea5ae481199d217c09f20db42448bff70",
+        "jsonPointer": "/records/36",
+        "anchorPointer": "/records/36/anchors/2",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": null,
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/25",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 3,
+      "title": "Hilfe",
+      "caseId": "P03-help-expanded",
+      "phase": "all-real-sections-open",
+      "configuration": "1280-dark",
+      "anchorId": "all-first-steps",
+      "appSHA256": "07eb7e3e1f30fbb00f5c8dea18e7a902a31bde3055b86b76eb2af54f5c118bda",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-1280-dark-v4/review-ready-030.json",
+      "appOriginManifestSHA256": "e3c6f31c2b2422e5de2df410f5c5a9f433bc955a6f88905b81fa5c55052cdf7f",
+      "appOriginRecordPointer": "/records/59",
+      "appOriginCapturePointer": "/records/59/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 5671,
+        "rootTop": 18,
+        "rootBottom": 5622.703125,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0
+      },
+      "referenceAnchorId": "SG-03-opened-help-section-01-1280-dark",
+      "referenceSHA256": "9292a62ca003672a4ad137c1e2b14881d7e043367595e3bde40000085b8d4227",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/477/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 799.125,
+        "total": 799.125
+      },
+      "whyThisState": "Both originals show the opened Erste Schritte help section in desktop dark, with numbered steps, explanatory copy and text links.",
+      "scopeLimit": "Only the visible top of the opened help section is represented. The reference is an element-range original and the app is a viewport original; app header and different line wrapping are retained. The complete FAQ, notices and lower help content remain covered by the cited B review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/03-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/03-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/B-help-control/review.json",
+        "documentSHA256": "367eadeb48ec376f26165fe875b78eb2d78eec61f492658c26f06bd530ddb641",
+        "jsonPointer": "/records/16",
+        "anchorPointer": "/records/16/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/16/requiredPhaseReviews/0",
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/59",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 4,
+      "title": "Evaluations & Aufgabensteuerung",
+      "caseId": "P04-auto-evals",
+      "phase": "real-active-waiting-closed",
+      "configuration": "390-light",
+      "anchorId": "practice-head-and-toggle",
+      "appSHA256": "248732efd92e7a7dbe21bc16ba6b7913e70f1133f32cc38294edb1b66e7734e9",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-390-light-v4/review-ready-030.json",
+      "appOriginManifestSHA256": "b4533f6d846aadc0bf382eb19cc795ce7d1fbcb20f6d927d5110e519d14fe14b",
+      "appOriginRecordPointer": "/records/64",
+      "appOriginCapturePointer": "/records/64/captures/1",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 746,
+        "span": 900,
+        "total": 2687,
+        "rootTop": 18,
+        "rootBottom": 2638.9375,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-04-main-card-02-390-light",
+      "referenceSHA256": "f694314dd7ae1210f78f5891c364f77023d3067ae2f3f30fb2a59df084468f2a",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/36/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 900.03125,
+        "total": 4767.875
+      },
+      "whyThisState": "The visible Automatic selection and active RS focus row match the canonical Automatic control with active evaluations. The adjacent waiting group starts in the app fragment.",
+      "scopeLimit": "Only the Automatic toggle and visible active-focus hierarchy are represented. The fixture has different subjects, evaluation dates and row counts. Waiting/closed lower groups, combined teacher origins and the full page ranges are in the existing B review; this is not the Manual or no-evaluation scene.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/04-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/04-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/B-help-control/review.json",
+        "documentSHA256": "367eadeb48ec376f26165fe875b78eb2d78eec61f492658c26f06bd530ddb641",
+        "jsonPointer": "/records/3",
+        "anchorPointer": "/records/3/anchors/1",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/3/requiredPhaseReviews/0",
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/64",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 5,
+      "title": "Evaluations",
+      "caseId": "P05-populated",
+      "phase": "multiple-subjects-details",
+      "configuration": "1280-dark",
+      "anchorId": "evaluation-card-heads",
+      "appSHA256": "07e31d26d2986b37570428eab560b6e6523a5822a0f17c162d7045ac350bcad5",
+      "appSourceCommitAtCapture": "a119381ad419356bcb2953ca63cde6a3f06685dd",
+      "appSourceIndexSHA256AtCapture": "2bfbceb250745a23a0f796f38d954d44c612a4ad190c4ccf26705a0c7740c293",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-a119381-fresh-1280-dark-v1/review-ready-004.json",
+      "appOriginManifestSHA256": "45fb578dee6a6a9a2000d43d7a43eea547f77dec220ce089b5fd07ca6c8a59b2",
+      "appOriginRecordPointer": "/records/83",
+      "appOriginCapturePointer": "/records/83/captures/2",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 1486,
+        "span": 900,
+        "total": 7528,
+        "rootTop": 18,
+        "rootBottom": 7479.71875,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0
+      },
+      "referenceAnchorId": "SG-05-evaluation-card-open-04-1280-dark",
+      "referenceSHA256": "68b686c5f9045b5e9f63e25ef25e071b974d1d759c7e318aace4be970cecef15",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/496/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 879.578125,
+        "total": 879.578125
+      },
+      "whyThisState": "Fresh a119381 R7 original of an opened English evaluation with C/M ratings, effects and expanded retained source content, paired with the canonical opened English C/M evaluation card. The quiet Schließen disclosure is visible after the R7 Details-shadow correction.",
+      "scopeLimit": "Only the visible opened English card header, C/M badges, effects and disclosure/source-content styling are represented. Actual synthetic criteria/goals and their Learning-goal/AoD effects differ from the static demo. Lower source-history/actions, awaiting cards and other evaluations are in the full R7 B review. No old f41/8343 shadow-failure image is used.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/05-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/05-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept-r7/B-help-control/review.json",
+        "documentSHA256": "59f76988579443f4c37dff62796bd4fab7fe5ad46b35e370a9f0b2faa4ca9a89",
+        "jsonPointer": "/records/1",
+        "anchorPointer": "/records/1/anchors/2",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/1/requiredPhaseReviews/0",
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/83",
+        "disposition": "RETAIN_ACTUAL_A119381_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "ACTUAL_A119381_NOVA_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 6,
+      "title": "Einstellungen",
+      "caseId": "P06-settings-open",
+      "phase": "all-settings-open",
+      "configuration": "390-light",
+      "anchorId": "personal-summary-and-actions",
+      "appSHA256": "72b37a88183c37fe0d055f2e22104b5a218afab4bc2e21a41d5bb1088fb89938",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-390-light-v4/review-ready-035.json",
+      "appOriginManifestSHA256": "217f4950141f3098b37c081a1c232535234e949dea017c8b59232eafb6ff2730",
+      "appOriginRecordPointer": "/records/88",
+      "appOriginCapturePointer": "/records/88/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 3360,
+        "rootTop": 18,
+        "rootBottom": 3311.625,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-06-major-settings-block-01-390-light",
+      "referenceSHA256": "c1403e14982ccc6fc4e08e07cb1b0d4d355cfd632020d7c2322077cca3f6799a",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/50/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 900.28125,
+        "total": 1240.578125
+      },
+      "whyThisState": "The actual all-settings-open state matches the expanded canonical personal settings/Extras block. This replaces the suggested closed case, whose disclosure state would not match this reference.",
+      "scopeLimit": "Only the visible expanded personal summary/actions and start of Extras are represented. Synthetic profile/school fields are blank instead of the canonical filled demo. The lower Extras limits, family/device block and all alternative settings states remain in the existing C review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/06-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/06-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/C-settings-family/review.json",
+        "documentSHA256": "71db4130de09e5dae66418807bdc2ef0e3effffc360a2ec43dff24dd41b8cf00",
+        "jsonPointer": "/records/1",
+        "anchorPointer": "/records/1/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/1/phaseReviews/0",
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/88",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 7,
+      "title": "Dialog Familie",
+      "caseId": "P07-family",
+      "phase": "family-list-open",
+      "configuration": "1280-light",
+      "anchorId": "family-list-open",
+      "appSHA256": "e8772902d7c88240a962b4317da67d02a54210a8253bd96e5829089a85692f46",
+      "appSourceCommitAtCapture": "8343a85e76b0143d12e56cf2e679108c6817bfcd",
+      "appSourceIndexSHA256AtCapture": "d883dad95aebb8fde0b5eb5db4b5358ef304113b0c2a45c55e7f3314638d6a2f",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-8343a85-fresh-1280-light-v1/review-ready-015.json",
+      "appOriginManifestSHA256": "7e5449b85022e61e2f085e0b1934387704283cd06f1eed056ac9bef107bc6911",
+      "appOriginRecordPointer": "/records/98",
+      "appOriginCapturePointer": "/records/98/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 0,
+        "span": 900,
+        "total": 900,
+        "rootTop": 18,
+        "rootBottom": 767.265625,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0
+      },
+      "referenceAnchorId": "SG-07-scene-7-1-1280-light",
+      "referenceSHA256": "78888ca3152f1d2a381f9ec0564cfeae7972a1603e57a2fdb9174ab624512407",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/352/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 431,
+        "total": 431
+      },
+      "whyThisState": "Both originals show the family children list expanded with two child rows and password/data/delete actions, plus add-child and invite-parent actions.",
+      "scopeLimit": "Only the expanded family-list scene is represented. The app has real synthetic family members and no outstanding invitation in this phase; the reference's extra invitation is fixture-dependent and not claimed as present. Create/invite/question/success/error phases and lower behavior are in the R6 C review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/07-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/07-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept-r6/C-settings-family/review.json",
+        "documentSHA256": "d5fa1c0ad5999b2a00f626cccc631126f2673421ea91e940944395d5f20954c8",
+        "jsonPointer": "/records/24",
+        "anchorPointer": "/records/24/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/24/phaseReviews/0",
+        "reviewerRole": "Nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/98",
+        "disposition": "RETAIN_ACTUAL_8343A85_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_8343_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 8,
+      "title": "Dialog Profil und Schule",
+      "caseId": "P08-profile",
+      "phase": "su-parent-current-profile",
+      "configuration": "390-dark",
+      "anchorId": "profile-form-birthday-emoji",
+      "appSHA256": "42d3cbab27abfd32d1075930766f136e990d60539170209f408c133d5fcd5ff7",
+      "appSourceCommitAtCapture": "8343a85e76b0143d12e56cf2e679108c6817bfcd",
+      "appSourceIndexSHA256AtCapture": "d883dad95aebb8fde0b5eb5db4b5358ef304113b0c2a45c55e7f3314638d6a2f",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-8343a85-fresh-390-dark-v1/review-ready-015.json",
+      "appOriginManifestSHA256": "6fa413ca34a6a2e59436272b37015a833745b1a249da89fb3b5f311d1575e758",
+      "appOriginRecordPointer": "/records/109",
+      "appOriginCapturePointer": "/records/109/captures/9",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 1607,
+        "rootTop": 18,
+        "rootBottom": 1559.4375,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-08-scene-8-2-390-dark",
+      "referenceSHA256": "812086e88cfa5f4a4dfad758217949866555b303b753364787ed29d1c8acc735",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/208/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 706.890625,
+        "total": 706.890625
+      },
+      "whyThisState": "The actual saved parent profile form has the child-selected fox emoji and 14 March birthday, matching the canonical open profile-edit scene. This uses the R6 supplement rather than the earlier empty-emoji form.",
+      "scopeLimit": "Only the visible saved profile form through birthday/emoji controls is represented. App disclosure and route framing are retained; the synthetic last name is blank. The save/footer lies below this viewport and is not proved by this photo. Validation, school form and clear-profile states remain in the R6 C review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/08-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/08-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept-r6/C-settings-family/review.json",
+        "documentSHA256": "d5fa1c0ad5999b2a00f626cccc631126f2673421ea91e940944395d5f20954c8",
+        "jsonPointer": "/records/18",
+        "anchorPointer": "/records/18/anchors/1",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/18/phaseReviews/5",
+        "reviewerRole": "Nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/109",
+        "disposition": "RETAIN_ACTUAL_8343A85_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_8343_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 9,
+      "title": "Dialog Evaluation übernehmen",
+      "caseId": "P09-mapping",
+      "phase": "effects-preview",
+      "configuration": "1280-light",
+      "anchorId": "target-effects-preview",
+      "appSHA256": "fa1e70194fbfb8716909d4e0fd34e3302a677c72ab3291efc7e60be000b0d41c",
+      "appSourceCommitAtCapture": "a119381ad419356bcb2953ca63cde6a3f06685dd",
+      "appSourceIndexSHA256AtCapture": "2bfbceb250745a23a0f796f38d954d44c612a4ad190c4ccf26705a0c7740c293",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-a119381-fresh-1280-light-v1/review-ready-004.json",
+      "appOriginManifestSHA256": "78360430f2d8dc773f613358791d299dc8a98dd7120188eeb22bff16ed21cacb",
+      "appOriginRecordPointer": "/records/122",
+      "appOriginCapturePointer": "/records/122/captures/4",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 1850,
+        "rootTop": 18,
+        "rootBottom": 1801.78125,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0
+      },
+      "referenceAnchorId": "SG-09-scene-9-3-1280-light",
+      "referenceSHA256": "265484ff8aaf0f060dd33f764ae34ff1b1b5d0d80992fa6c20cde93da73319e6",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/363/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 689.671875,
+        "total": 689.671875
+      },
+      "whyThisState": "Fresh a119381 R7 effects-preview stage is paired with the canonical stage-3 preview. Both show preserved original criteria, rating roles and mapped Big Quest areas before confirmation. The initial editable import form was deliberately not selected as a preview.",
+      "scopeLimit": "Only the visible preview title, retained source copy and upper criteria/rating/mapping rows are represented. Mapping editing lives in the preceding app stage, while the reference combines selectors into its demo preview. The lower override/locked-area explanation, confirm controls and final notice are in the full R7 C review. The old Details-shadow image is excluded.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/09-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/09-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept-r7/C-settings-family/review.json",
+        "documentSHA256": "00c6b1ad3fdb911c1a5565616b877197e4874aff9286de2687dae6f7a0acd645",
+        "jsonPointer": "/records/6",
+        "anchorPointer": "/records/6/anchors/1",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/6/phaseReviews/1",
+        "reviewerRole": "Nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/122",
+        "disposition": "RETAIN_ACTUAL_A119381_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "ACTUAL_A119381_NOVA_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 10,
+      "title": "Dialog Freigabe erteilen",
+      "caseId": "P10-history",
+      "phase": "active-grants",
+      "configuration": "390-dark",
+      "anchorId": "active-grants",
+      "appSHA256": "e084f5d65d4c911718dded5601448b71043655de41a7216ece67d2d00a876208",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-390-dark-v4/review-ready-045.json",
+      "appOriginManifestSHA256": "44a3c444291025cf0a33dc7008b91f7e46de42c7f8edeb3de916f72f26e4598d",
+      "appOriginRecordPointer": "/records/133",
+      "appOriginCapturePointer": "/records/133/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 1369,
+        "rootTop": 18,
+        "rootBottom": 1321.125,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-10-scene-10-1-390-dark",
+      "referenceSHA256": "c801989680c5b3ff915e4edfc883303ec6de9c8b76e2479f9dc9b3c2dfcb2d48",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/216/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 430.5,
+        "total": 430.5
+      },
+      "whyThisState": "The actual active-grant overview matches canonical scene 10-1: privacy explanation, active teacher grant and Beenden action. This replaces the preferred form case to avoid pairing its native duration validation with the reference's different unknown-recipient error.",
+      "scopeLimit": "Only the active grant/privacy scene is represented. The app has one synthetic learning-progress grant and a visible log; canonical teacher+admin rows, permissions and expiry dates are demo data. The form, replacement/revoke, controlled expiry and full protocol remain in the cited C review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/10-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/10-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/C-settings-family/review.json",
+        "documentSHA256": "71db4130de09e5dae66418807bdc2ef0e3effffc360a2ec43dff24dd41b8cf00",
+        "jsonPointer": "/records/42",
+        "anchorPointer": "/records/42/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/42/phaseReviews/0",
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/133",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 11,
+      "title": "Dialog Sicherung und Zurückspielen",
+      "caseId": "P11-backup",
+      "phase": "never-backed-up",
+      "configuration": "390-light",
+      "anchorId": "backup-actions-and-note",
+      "appSHA256": "2d14ad2c1c963418112f6a11c1833ebf9bf9ed2894c37201ab4929cecaf386d8",
+      "appSourceCommitAtCapture": "8343a85e76b0143d12e56cf2e679108c6817bfcd",
+      "appSourceIndexSHA256AtCapture": "d883dad95aebb8fde0b5eb5db4b5358ef304113b0c2a45c55e7f3314638d6a2f",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-8343a85-fresh-390-light-v1/review-ready-015.json",
+      "appOriginManifestSHA256": "d3a2a1a4cee9de684b458b902ca2dbca9315dba84fec3510d981e421e78ed9c3",
+      "appOriginRecordPointer": "/records/136",
+      "appOriginCapturePointer": "/records/136/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 1166,
+        "rootTop": 18,
+        "rootBottom": 1118.015625,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-11-scene-11-1-390-light",
+      "referenceSHA256": "806aee30c9a854c0f6c846241f29a2f495d8e0c9fdb2e259e46919195efaff56",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/69/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 356.6875,
+        "total": 356.6875
+      },
+      "whyThisState": "Both originals show the never-backed-up state, including explanatory backup copy, Letzte Sicherung: noch nie, primary save and secondary restore actions.",
+      "scopeLimit": "Only the visible never-backed-up backup card is represented. App heading and the start of export/delete content remain visible context. Saved date/counts, actual backup question, persisted return and all lower data actions remain in the R6 C review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/11-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/11-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept-r6/C-settings-family/review.json",
+        "documentSHA256": "d5fa1c0ad5999b2a00f626cccc631126f2673421ea91e940944395d5f20954c8",
+        "jsonPointer": "/records/6",
+        "anchorPointer": "/records/6/anchors/1",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/6/phaseReviews/0",
+        "reviewerRole": "Nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/136",
+        "disposition": "RETAIN_ACTUAL_8343A85_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_8343_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 12,
+      "title": "Abzeichen",
+      "caseId": "P12-badges",
+      "phase": "three-metals-inert",
+      "configuration": "1280-dark",
+      "anchorId": "earned-badge-strip",
+      "appSHA256": "eeefbb29b89d1ba6c838254d97a0a890105efdc2c000fdb126f7fcce186e9191",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-1280-dark-v4/review-ready-015.json",
+      "appOriginManifestSHA256": "2bc04c25703d68d54dc4f6a1b3bb2e2f049b5965d6c567ac2ed5ae53c132fd74",
+      "appOriginRecordPointer": "/records/147",
+      "appOriginCapturePointer": "/records/147/captures/3",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 1691,
+        "span": 900,
+        "total": 2591,
+        "rootTop": 18,
+        "rootBottom": 2543.390625,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0
+      },
+      "referenceAnchorId": "SG-12-badge-scene-01-1280-dark",
+      "referenceSHA256": "dd86181c6b2397b59364dca52b8677790e6be8369782338066dec94436e4e7fe",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/524/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 199.765625,
+        "total": 199.765625
+      },
+      "whyThisState": "Both originals show actual earned badges as bronze/silver/gold outlined pills in desktop dark. The app original contains the real three-metal strip within its retained knowledge-tree card.",
+      "scopeLimit": "This is explicitly the earned-badge strip anchor for page 12, not an ordinary-component substitute or a redesigned full badge page. The app's tree/calendar surrounding content is retained under the existing P4/P5 deferral and is outside this pair's acceptance scope. Badge names/counts are synthetic actual data; interaction proof stays in A's full review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/12-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/12-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/A-overview-evidence/review.json",
+        "documentSHA256": "7fe109ea7846d0f83f097d8f9a76770ea5ae481199d217c09f20db42448bff70",
+        "jsonPointer": "/records/28",
+        "anchorPointer": "/records/28/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": null,
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/147",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 13,
+      "title": "Practice your skills",
+      "caseId": "P13-practice",
+      "phase": "normal",
+      "configuration": "390-light",
+      "anchorId": "real-practice-tile",
+      "appSHA256": "0e82d9802d1bb382a7c11da8a9250156a254d2899d7a1cc99e1f0ac502924492",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-390-light-v4/review-ready-075.json",
+      "appOriginManifestSHA256": "1cc2c960d8c716817b140672ead50c0b4dda2ef77da2b0e0a5ca6bb9ee16f38e",
+      "appOriginRecordPointer": "/records/148",
+      "appOriginCapturePointer": "/records/148/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 2996,
+        "rootTop": 18,
+        "rootBottom": 2948.203125,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-13-practice-tile-02-390-light",
+      "referenceSHA256": "fa193193c8d86fc0296923fef49bfe6b5d44fe3fb8ba76e64f1aa460ab2a62da",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/78/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 80,
+        "total": 80
+      },
+      "whyThisState": "Both originals show the normal primary practice entry tile in phone light, with prominent blue treatment, eight-question sublabel and play affordance. The app retains the accepted Practice Today wording.",
+      "scopeLimit": "This is explicitly the real primary practice-tile anchor for canonical page 13, not the entire child home or a question runner. Child home subjects, calendar and other surrounding legacy content are outside the pair. Keyboard focus and behavior remain in the full D review; no separate page is fabricated.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/13-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/13-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/D-child-work/review.json",
+        "documentSHA256": "23360446e80e4ef148959297ef6802684caa0678980e24677bdbb9949c3b889b",
+        "jsonPointer": "/records/0",
+        "anchorPointer": "/records/0/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": null,
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/148",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 14,
+      "title": "Aufgabensteuerung weitere Zustände",
+      "caseId": "P14-manual",
+      "phase": "manual-goals-paused",
+      "configuration": "1280-dark",
+      "anchorId": "selected-manual-setting",
+      "appSHA256": "36f441239311f3ac178f7f312f986f869f202a3817436c39930e778ad751ca67",
+      "appSourceCommitAtCapture": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+      "appSourceIndexSHA256AtCapture": "9070468ab5c6d94015e846f13959cae102a0d27a93a6dba9f750bfb88f4552a2",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-7c5b26e-fresh-1280-dark-v1/app-raw-manifest.json",
+      "appOriginManifestSHA256": "3ad6a33a1ba72afdcc0abd2539da782e48cae6ebca59eafca059b78b81f53ee9",
+      "appOriginRecordPointer": "/records/159",
+      "appOriginCapturePointer": "/records/159/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 1937,
+        "rootTop": 18,
+        "rootBottom": 1889.234375,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0,
+        "scrollY": 6,
+        "documentHeight": 1937,
+        "documentWidth": 1280,
+        "modal": null,
+        "dialogs": []
+      },
+      "referenceAnchorId": "SG-14-manual-primary-1280-dark",
+      "referenceSHA256": "84c98d9168c3f9e801cb63b436ddb99929461d0d99369cc6f9ca3b4686d3a7b0",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/530/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 576.15625,
+        "total": 576.15625
+      },
+      "whyThisState": "The actual selected Manual setting and chosen-focus group match the canonical Manual primary scene, with no pending confirmation question. The Manual toggle is clearly visible in this desktop-dark original.",
+      "scopeLimit": "Only the selected Manual toggle and visible top chosen-focus group are represented. The app frame contains the evaluation summary above the control; paused goals and lower hierarchy are below this viewport. Their full ranges and all question/confirm/cancel alternatives remain in B's review. No Automatic/question reference is substituted.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/14-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/14-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept-r8/B-manual-chip/review.json",
+        "documentSHA256": "3e3209e229f5665c9825a37c71a0ba6e9ffc3452be3123ee4931fea643474fbb",
+        "jsonPointer": "/records/3",
+        "verdictAtCaptureSource": "passed",
+        "reviewerRole": "Nova",
+        "scope": "actualbounded12R8Manual-gaprecords; nooldPASSwaiver"
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/159",
+        "disposition": "DIRECT_7C5B26E_MANUAL_CONSUMER",
+        "actualViewStatus": "ACTUAL_7C5B26E_NOVA_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 15,
+      "title": "Ausblick",
+      "caseId": "P15-child-list",
+      "phase": "genuine-best-and-new",
+      "configuration": "1280-light",
+      "anchorId": "open-quest-list",
+      "appSHA256": "a6d574340ae3b2fec785d31c9844b6fe2b6715156f740fae1356d1fbcfe8d08f",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-1280-light-v4/review-ready-060.json",
+      "appOriginManifestSHA256": "7df0d275f35ed1669e9aae136872de10962bf2ebf90a801e365ffe2c34e9512c",
+      "appOriginRecordPointer": "/records/170",
+      "appOriginCapturePointer": "/records/170/captures/2",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 1569,
+        "rootTop": 18,
+        "rootBottom": 1521.265625,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "hoverNone": false,
+        "pointerCoarse": false,
+        "touchPoints": 0
+      },
+      "referenceAnchorId": "SG-15-child-quest-list-01-1280-light",
+      "referenceSHA256": "53429f265138cefa17fc36a97cc5780999c63e444a320eb0e8ab9bc443afe258",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/385/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 397.421875,
+        "total": 397.421875
+      },
+      "whyThisState": "The real child Maths list shows a genuine Best 8/8 row and genuine New rows, matching the canonical open quest-list hierarchy in desktop light.",
+      "scopeLimit": "Only the visible open quest-list anchor is represented. The actual completed quest, Best counts, focus/star annotations, icons and New distribution reflect synthetic runtime data and retained child UI. Lower Coming Up/locked content and responsive ranges remain in the D review. This is not a fabricated page-15 scene.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/15-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/15-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/D-child-work/review.json",
+        "documentSHA256": "23360446e80e4ef148959297ef6802684caa0678980e24677bdbb9949c3b889b",
+        "jsonPointer": "/records/31",
+        "anchorPointer": "/records/31/anchors/1",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": null,
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/170",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    },
+    {
+      "page": 16,
+      "title": "Über Big Quest",
+      "caseId": "P16-about",
+      "phase": "all-about-sections",
+      "configuration": "390-dark",
+      "anchorId": "description-top",
+      "appSHA256": "26a85c12806ef01902dd4b083fdbdb143225c17392d98a593c2452b887b99a10",
+      "appSourceCommitAtCapture": "f41f3be4fa26b4865fbac23fec73c4b50f0203a6",
+      "appSourceIndexSHA256AtCapture": "53d3327765ba1295a10eb9239766c2904b58fc6cc9387d1c45e61a6a40dd308c",
+      "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-f41f3be-390-dark-v4/review-ready-030.json",
+      "appOriginManifestSHA256": "22f73d51603234f5b2232fc0f35290dae308848dcc52b8bbaf5163ee04bee1ea",
+      "appOriginRecordPointer": "/records/177",
+      "appOriginCapturePointer": "/records/177/captures/0",
+      "appCaptureMethod": "original-viewport",
+      "appOriginalRange": {
+        "at": 6,
+        "span": 900,
+        "total": 3078,
+        "rootTop": 18,
+        "rootBottom": 3030.46875,
+        "internal": false
+      },
+      "appMedia": {
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "theme": "dark",
+        "hoverNone": true,
+        "pointerCoarse": true,
+        "touchPoints": 1
+      },
+      "referenceAnchorId": "SG-16-full-default-390-dark",
+      "referenceSHA256": "9a8ce527e4e7c98971246504bb011ac8f2aa4650199521fa320afb59574a260c",
+      "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+      "referencePreset": "Auswahl Peter (02.12.)",
+      "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+      "referenceIndexPointer": "/entries/165/fragments/0",
+      "referenceOriginalRange": {
+        "start": 0,
+        "end": 899.90625,
+        "total": 959.8125
+      },
+      "whyThisState": "Both originals show the About description and guiding-principles cards in phone dark. The app retains its actual captured version/build stamp.",
+      "scopeLimit": "Only the visible description/principles portion of page 16 is represented. The image visibly belongs to f41 and is not relabelled as a119381; the canonical demo version also differs. Complete legal/data/license links and their lower ranges remain in the existing B review.",
+      "appPath": "handoffs/bq-ui-final-review-20261204/images/16-app.png",
+      "referencePath": "handoffs/bq-ui-final-review-20261204/images/16-reference.png",
+      "actualPriorReview": {
+        "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept/B-help-control/review.json",
+        "documentSHA256": "367eadeb48ec376f26165fe875b78eb2d78eec61f492658c26f06bd530ddb641",
+        "jsonPointer": "/records/42",
+        "anchorPointer": "/records/42/anchors/0",
+        "verdictAtCaptureSource": "passed",
+        "phasePointer": "/records/42/requiredPhaseReviews/0",
+        "reviewerRole": "nova",
+        "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+      },
+      "finalQualification": {
+        "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "recordPointer": "/records/177",
+        "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+        "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
+        "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+      }
+    }
+  ]
+}
