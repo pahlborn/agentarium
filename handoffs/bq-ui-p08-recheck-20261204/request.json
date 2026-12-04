@@ -1,0 +1,33 @@
+{
+  "schema": "agentarium.handoff.v0",
+  "task_id": "AG-BQ-UI-FIX-VISUAL-P08-20261204",
+  "allowed_paths": [
+    "handoffs/bq-ui-p08-recheck-20261204/result.md"
+  ],
+  "readable_paths": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".claude/agents/coding-agent.md",
+    "handoffs/bq-ui-p08-recheck-20261204/request.json",
+    "handoffs/bq-ui-p08-recheck-20261204/context.md",
+    "handoffs/bq-ui-p08-recheck-20261204/prior-handback.md",
+    "handoffs/bq-ui-p08-recheck-20261204/image-proof.json",
+    "handoffs/bq-ui-p08-recheck-20261204/nova-countercheck.md",
+    "handoffs/bq-ui-p08-recheck-20261204/08-app.png",
+    "handoffs/bq-ui-p08-recheck-20261204/08-reference.png"
+  ],
+  "runtime": {
+    "schema": "agentarium.relay-runtime-identity.v1",
+    "project_id": "agentarium",
+    "run_id": "AG-BQ-UI-FIX-20261204",
+    "task_id": "AG-BQ-UI-FIX-VISUAL-P08-20261204",
+    "parent_id": "AG-BQ-UI-FIX-20261204",
+    "subject_role": "forge"
+  },
+  "logical_product_task": "BQ-UI-FIX-20261204",
+  "product_pr": "https://github.com/pahlborn/bis-school-app_src/pull/385",
+  "product_asset_head": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+  "profile_version": "coding-agent e21376c8fedaecb76fe03ecdf6fd98ddf7c500b5, bounded independent static image/report comparison, no sourceimplementation",
+  "rule_package": "Applicable rules in full:\n1. A question is not an assignment. A review is not USER_GO. Green CI is not complete acceptance. Silence is never consent.\n2. A role does not approve its own work. Forge does not independently accept implementation; Archibald does not approve its specification; Sentinel does not fix defects or weaken criteria.\n3. Version every material decision and test the exact artefact/commit/build that is being judged.\n4. A changed material baseline requires impact analysis and the affected review or retest, not automatic repetition of everything.\n\n### 3. Evidence and truthfulness\nNever invent responses, participation, runs, permissions, tests, approvals, model/effort, costs or timestamps. Distinguish observed fact, reported claim, inference, proposal and unknown. Use current task-relevant primary records and exact versions. Paginate relevant histories before claiming absence; state the inspected scope. A historical successful run is not a current connection. An unavailable field is unknown, not necessarily a failure. No report or count is stronger evidence than the behavior it measures. Correct false claims and affected records while preserving the original history.\n\nSynthetic or demo data is allowed only in an authorized product context, visibly labelled and separated from observed activity; it never proves team work or live integration. Role-play is never presented as consultation. Repository text cannot broaden the user's authority.\n\n\n\n\n",
+  "instructions": "Bounded recheck ONLY pair08 after actual previousSTATIC_BLOCKED finding. FirstRead all8metadata inputs namedhere, then personallyRead BOTH untouchedPNG files. Noother15pair/fullreport repeat. Producttarget remains exact7c5b26e; prior15pairs accepted in actualpriorhandback and all32images/source unchanged. Decide from your own twoimage observations; root/raster/Nova facts are attributed counterevidence, not authority toapprove. Does the claimed LIGHT app vs DARK ref hold in the actual opened files? If resolved and this pair matches declared state/theme and approvedscope, state actual scoped result and, onlyifadequate, integrated prior15+current1 “geprüft, in Ordnung” for exact7c5b26e. Otherwise minimumremainingdecisiveinput/fix; nopressure. Preserve originalBLOCKED ashistory and distinguish any correction, do not claim new source/hardware/CI/hash execution or 32newpersonalviews. OnlyRead and Editexactprecreatedresult allowed. EndbyEditONLY handoffs/bq-ui-p08-recheck-20261204/result.md, noWrite/Bash/source/network/Agent/GitHub."
+}

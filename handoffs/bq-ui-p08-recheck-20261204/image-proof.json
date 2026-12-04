@@ -1,0 +1,164 @@
+{
+  "actualPreviousWorkflow": 47333229734,
+  "actualTask": "AG-BQ-UI-FIX-VISUAL-20261204",
+  "actualPacketSource": "9292c942837b47f7cb55acbd19849ad11717e64e",
+  "actualActivation": "39965ee141b25f73f7ea5787c971c51c86dfee29",
+  "actualHandbackSHA256": "832de2757be51aead458a8c54806bd1f9e852ea677281d2e027f48c767779b25",
+  "actualAll32ReturnedReadPNGBytesEqualOriginals": true,
+  "pair08ActualRuntimeReadPayloads": [
+    {
+      "file": "handoffs/bq-ui-final-review-20261204/images/08-app.png",
+      "readToolUse": "toolu_013HmX6DAxYw2FG91r9uNbkA",
+      "toolMediaType": "image/png",
+      "runtimeImageSHA256": "42d3cbab27abfd32d1075930766f136e990d60539170209f408c133d5fcd5ff7",
+      "exactOriginalSHA256": "42d3cbab27abfd32d1075930766f136e990d60539170209f408c133d5fcd5ff7",
+      "byteIdentical": true,
+      "size": [
+        390,
+        900
+      ],
+      "topLeftRGB": [
+        15,
+        22,
+        38
+      ],
+      "dominantRGB": [
+        [
+          [
+            26,
+            35,
+            56
+          ],
+          243092
+        ],
+        [
+          [
+            15,
+            22,
+            38
+          ],
+          73232
+        ],
+        [
+          [
+            82,
+            98,
+            122
+          ],
+          5486
+        ]
+      ]
+    },
+    {
+      "file": "handoffs/bq-ui-final-review-20261204/images/08-reference.png",
+      "readToolUse": "toolu_01WS8BXiqE94EmEab7jwXPtc",
+      "toolMediaType": "image/png",
+      "runtimeImageSHA256": "812086e88cfa5f4a4dfad758217949866555b303b753364787ed29d1c8acc735",
+      "exactOriginalSHA256": "812086e88cfa5f4a4dfad758217949866555b303b753364787ed29d1c8acc735",
+      "byteIdentical": true,
+      "size": [
+        338,
+        706
+      ],
+      "topLeftRGB": [
+        15,
+        22,
+        38
+      ],
+      "dominantRGB": [
+        [
+          [
+            26,
+            35,
+            56
+          ],
+          213715
+        ],
+        [
+          [
+            157,
+            176,
+            255
+          ],
+          4231
+        ],
+        [
+          [
+            82,
+            98,
+            122
+          ],
+          3654
+        ]
+      ]
+    }
+  ],
+  "unchangedOriginalPairManifest": {
+    "page": 8,
+    "title": "Dialog Profil und Schule",
+    "caseId": "P08-profile",
+    "phase": "su-parent-current-profile",
+    "configuration": "390-dark",
+    "anchorId": "profile-form-birthday-emoji",
+    "appSHA256": "42d3cbab27abfd32d1075930766f136e990d60539170209f408c133d5fcd5ff7",
+    "appSourceCommitAtCapture": "8343a85e76b0143d12e56cf2e679108c6817bfcd",
+    "appSourceIndexSHA256AtCapture": "d883dad95aebb8fde0b5eb5db4b5358ef304113b0c2a45c55e7f3314638d6a2f",
+    "appOriginManifestABS": "/workspace/work/bq-ui-fix-control-20261204/qa-final-8343a85-fresh-390-dark-v1/review-ready-015.json",
+    "appOriginManifestSHA256": "6fa413ca34a6a2e59436272b37015a833745b1a249da89fb3b5f311d1575e758",
+    "appOriginRecordPointer": "/records/109",
+    "appOriginCapturePointer": "/records/109/captures/9",
+    "appCaptureMethod": "original-viewport",
+    "appOriginalRange": {
+      "at": 6,
+      "span": 900,
+      "total": 1607,
+      "rootTop": 18,
+      "rootBottom": 1559.4375,
+      "internal": false
+    },
+    "appMedia": {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "theme": "dark",
+      "hoverNone": true,
+      "pointerCoarse": true,
+      "touchPoints": 1
+    },
+    "referenceAnchorId": "SG-08-scene-8-2-390-dark",
+    "referenceSHA256": "812086e88cfa5f4a4dfad758217949866555b303b753364787ed29d1c8acc735",
+    "referenceSourceCommit": "4e4996d73fa3da544a77ce160732b78ffe80bc8d",
+    "referencePreset": "Auswahl Peter (02.12.)",
+    "referenceIndexSHA256": "a3b83da67f719f56bcfbf8c4da550f10d639acb7621d992d6e65acde66cdaa4b",
+    "referenceIndexPointer": "/entries/208/fragments/0",
+    "referenceOriginalRange": {
+      "start": 0,
+      "end": 706.890625,
+      "total": 706.890625
+    },
+    "whyThisState": "The actual saved parent profile form has the child-selected fox emoji and 14 March birthday, matching the canonical open profile-edit scene. This uses the R6 supplement rather than the earlier empty-emoji form.",
+    "scopeLimit": "Only the visible saved profile form through birthday/emoji controls is represented. App disclosure and route framing are retained; the synthetic last name is blank. The save/footer lies below this viewport and is not proved by this photo. Validation, school form and clear-profile states remain in the R6 C review.",
+    "appPath": "handoffs/bq-ui-final-review-20261204/images/08-app.png",
+    "referencePath": "handoffs/bq-ui-final-review-20261204/images/08-reference.png",
+    "actualPriorReview": {
+      "documentABS": "/workspace/work/bq-ui-fix-control-20261204/visual-accept-r6/C-settings-family/review.json",
+      "documentSHA256": "d5fa1c0ad5999b2a00f626cccc631126f2673421ea91e940944395d5f20954c8",
+      "jsonPointer": "/records/18",
+      "anchorPointer": "/records/18/anchors/1",
+      "verdictAtCaptureSource": "passed",
+      "phasePointer": "/records/18/phaseReviews/5",
+      "reviewerRole": "Nova",
+      "attribution": "Existing actual regular Nova review of the stated capture source; this packaging task adds no visual acceptance verdict."
+    },
+    "finalQualification": {
+      "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
+      "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
+      "recordPointer": "/records/109",
+      "disposition": "RETAIN_ACTUAL_8343A85_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
+      "actualViewStatus": "PRIOR_8343_AUTHORITATIVE_PASS",
+      "interpretation": "Actual original capture identity retained. Current equivalence and actual view gates are independently certified, not a relabelled final-source rerun."
+    }
+  },
+  "limits": "Pixel counts and tool payload hashes checked by Atlas, read-only. Not a new render, new source or Claude personal source/CI execution."
+}
