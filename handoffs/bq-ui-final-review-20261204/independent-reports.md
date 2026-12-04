@@ -702,8 +702,8 @@ No new user decision required for this bounded correction. Atlas retains the act
 **RA_AGREED** only exact **7c5b26efa833a19f1479b34a6f5cbdb99c8a3080** and exact certificate V4 SHA **54abbdfa42a9d417f5256f5f73180bda67090703b63b0fc94b88ba670f3be5a3**, within the finite source/test-purpose and qualified source/state evidence scope above. Next owner Atlas coordinates the actual remaining decision gates. Stop after actual report/OWN/contribution delivery. A material new source or affected-state change requires explicit delta review, with no future-head or release approval carried automatically.
 
 
-## FINAL R8 original `qa-r8-manual-chip/QA_REPORT_R8.md`
-Original SHA256: `8ab403146578ac149d47f029e7685fe25a30044524c4adb18c00b6eaf5eeea43`. Full original report follows, verbatim.
+## FINAL R8 original `qa-r8-manual-chip/QA_REPORT.md`
+Original SHA256: `2b1fd41daf4ff994618b49820c1752821af3c83389b869193a02be6f165a263e`. Full original report follows, verbatim.
 
 # Sentinel R8 — final scoped QA
 
@@ -733,7 +733,7 @@ The final qualified cohorts are:
 
 Argus independently agreed to the precise R8 source/test-purpose and per-phase reuse/gate scope: all 288 retained records/1,168 phases/2,972 original images preserve their actual source/actor/root/state/image bindings. Six explicit guards distinguish Automatic practice, other selected parent routes, child/hidden-parent output, K-common phases, K-header's uncaptured transient Manual action and exit-question Auto contexts. P15's actual Manual parent setup supplies only child-subject photographs. PDF/backup/BQ1001/grantee/exit-question evidence retains its original source and disjoint-output qualifications; whole-script equality is not used.
 
-[Final certificate V5](mixed-state-certificate-r8-v5.json), SHA256 **9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3**, binds actual Nova source/reference/view identities, exact CI and the actual Argus R8 audit. [Argus audit](../argus-r5/probe-r8-final-certificate-audit.json), SHA256 `25677a96d745d6dc7cc657d988b8b271ac5f4d1f6b8e19508d3fd7d20aa4a440`, explicitly reports `RA_AGREED/PASS_WITH_NOTES` within that finite scope. It grants no Claude/Peter release authorization.
+[Final certificate V6](mixed-state-certificate-r8-v6.json), SHA256 **9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705**, binds actual Nova source/reference/view identities, exact CI and the actual Argus R8 audit. [Argus audit](../argus-r5/probe-r8-final-certificate-audit.json), SHA256 `25677a96d745d6dc7cc657d988b8b271ac5f4d1f6b8e19508d3fd7d20aa4a440`, explicitly reports `RA_AGREED/PASS_WITH_NOTES` within that finite scope. The [role-authored final Argus report](../argus-r5/probe-r8-review-final.md), SHA256 `eea9302c230f2f7aa6719e91cd0aeeaab2c679bef5c782546fadfd205ae3b312`, confirms that same finite signal. It grants no Claude/Peter release authorization.
 
 Known limits remain: synthetic Chromium 141 desktop/touch emulation, no physical Safari/device/printing claim; the tested faint 155-task dark-paper rendering is inherited for that task; the published short Advent story is the checked edition, with long-story PR #347 separate. No new editor, educational rule or data migration was introduced. UI017's approved preview-text exception remains; a prototype dropdown was not added.
 

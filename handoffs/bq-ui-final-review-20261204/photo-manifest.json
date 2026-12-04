@@ -16,8 +16,8 @@
     "390-light": 4
   },
   "finalCertificate": {
-    "path": "/workspace/work/bq-ui-fix-control-20261204/qa-r8-manual-chip/mixed-state-certificate-r8-v5.json",
-    "sha256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+    "path": "/workspace/work/bq-ui-fix-control-20261204/qa-r8-manual-chip/mixed-state-certificate-r8-v6.json",
+    "sha256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
     "summary": {
       "logicalRecords": 300,
       "caseCount": 75,
@@ -112,7 +112,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/6",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -179,7 +179,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/25",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -246,7 +246,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/59",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -313,7 +313,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/64",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -380,7 +380,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/83",
         "disposition": "RETAIN_ACTUAL_A119381_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "ACTUAL_A119381_NOVA_PASS",
@@ -447,7 +447,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/88",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -514,7 +514,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/98",
         "disposition": "RETAIN_ACTUAL_8343A85_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_8343_AUTHORITATIVE_PASS",
@@ -581,7 +581,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/109",
         "disposition": "RETAIN_ACTUAL_8343A85_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_8343_AUTHORITATIVE_PASS",
@@ -648,7 +648,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/122",
         "disposition": "RETAIN_ACTUAL_A119381_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "ACTUAL_A119381_NOVA_PASS",
@@ -715,7 +715,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/133",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -782,7 +782,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/136",
         "disposition": "RETAIN_ACTUAL_8343A85_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_8343_AUTHORITATIVE_PASS",
@@ -849,7 +849,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/147",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -916,7 +916,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/148",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -986,7 +986,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/159",
         "disposition": "DIRECT_7C5B26E_MANUAL_CONSUMER",
         "actualViewStatus": "ACTUAL_7C5B26E_NOVA_PASS",
@@ -1053,7 +1053,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/170",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
@@ -1120,7 +1120,7 @@
       },
       "finalQualification": {
         "targetHead": "7c5b26efa833a19f1479b34a6f5cbdb99c8a3080",
-        "certificateSHA256": "9d062fc91234fde1d3e841c6cd2817957def3740cd1b3fd2de45a7e05bc237b3",
+        "certificateSHA256": "9d1fa915ac4188044d7b937d7b162a87f35a67904c360632e27258ea86f66705",
         "recordPointer": "/records/177",
         "disposition": "RETAIN_ACTUAL_F41F3BE_PASS_ONLY_WITH_R8_PER_PHASE_BRANCH_CLOSURE",
         "actualViewStatus": "PRIOR_F41_AUTHORITATIVE_PASS",
