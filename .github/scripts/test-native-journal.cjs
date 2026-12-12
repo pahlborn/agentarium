@@ -44,4 +44,30 @@ test('missing start is an explicit gap while truthful final can return',()=>asse
 test('partial final cannot finish another holder after transfer',()=>{const move=event('reassigned',{actor:'atlas',reporter:'atlas',recipient:'scout',previous_holder:'sentinel',checkpoint_ref:'https://github.com/pahlborn/agentarium/commit/'+'a'.repeat(40),stop_ref:'https://github.com/pahlborn/agentarium/issues/2#issuecomment-900001'});reject(input('final',[terminal,contribution],ht.concat(history([move]))),/elsewhere/);});
 test('own start cannot predate assignment',()=>reject(input('start',[event('started',{occurred_at:'2026-11-16T19:59:00Z'})]),/predates matching assignment/));
 test('own terminal without start cannot predate assignment',()=>reject(input('final',[event('delivered',{occurred_at:'2026-11-16T19:59:00Z'}),event('contribution')]),/predates matching assignment/));
+test('LEXA dispatch, status, return and current journal',()=>{
+ const run=(phase,events,previous)=>prepare({phase,binding:{...b,role:'lexa'},events,history:history(previous)});
+ const jobs=dispatch.map(e=>({...e,recipient:'lexa'}));
+ const own=kind=>event(kind,{actor:'lexa',reporter:'lexa'});
+ const receipt=own('started'),end=[own('delivered'),own('contribution')];
+ const messages=[...run('dispatch',jobs,[]).comments,...run('start',[receipt],jobs).comments,...run('final',end,[...jobs,receipt]).comments];
+ assert.equal(messages.length,5);
+ const active=require('../../journal/quellen.json').quellen.filter(x=>x.status==='aktiv');
+ assert.equal(active.length,1);
+ for(const m of messages) assert.equal(m.pr_number,active[0].issue);
+});
+test('LEXA has a permanent place and matches routing in both monitors',()=>{
+ const route=require('../../relay/role-routing.json').roles.lexa;
+ for(const dir of ['feld','pilot/github-live']){
+  const html=require('node:fs').readFileSync(require('node:path').join(__dirname,'../..',dir,'index.html'),'utf8');
+  const roles=JSON.parse(html.match(/var AGENTEN = (\[[^\n]+\]);/)[1]);
+  const editors=roles.filter(r=>r.name==='lexa');
+  assert.equal(editors.length,1);
+  const a=editors[0];
+  assert.equal(a.kennung,route.technical_id);
+  assert.deepEqual(a.bereich,route.scope);
+  assert.deepEqual(a.verbote,route.forbidden);
+  assert.equal(a.rolle,'Redaktion');
+  assert.equal(roles.filter(r=>r.winkel===a.winkel&&r.nah===a.nah).length,1);
+ }
+});
 console.log(count+' guard checks passed; all fixtures local/synthetic.');

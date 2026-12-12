@@ -27,6 +27,7 @@ Peter and Atlas are joint Process Owners. Every member contributes professional 
 |---|---|---|
 | Peter | human | Customer and commissioning sponsor (§1) |
 | Atlas | ChatGPT / operate-as-atlas | Product Owner: value, goal, backlog, routing, evidence, integration, honest reporting |
+| LEXA | ChatGPT / edit-with-lexa | Product copy, language guides, glossary, manuals and localization across projects. Atlas checks facts, Nova coordinates visual fit, independent review stays separate. |
 | Nova | ChatGPT / create-vision-with-nova | Vision, experience, coherence, vision drift |
 | Scout | ChatGPT / build-research-knowledge | Research, sources, counterevidence, knowledge gaps |
 | Archibald | Claude Code / spec-agent | Proportionate, traceable, testable requirements |
