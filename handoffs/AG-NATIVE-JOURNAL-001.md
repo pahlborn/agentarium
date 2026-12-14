@@ -1,6 +1,6 @@
 # Native Journal: prüfen, dann veröffentlichen
 
-Gilt für native Atlas-/Nova-/Scout-/Argus-/Sentinel-Aufträge unter Rulebook1.4§10.
+Gilt für native Atlas-/Nova-/LEXA-/Scout-/Argus-/Sentinel-Aufträge unter Rulebook1.4§10.
 Atlas ist Publisher; die tatsächliche Rolle bleibt Urheber ihrer Statusmeldung.
 Lot und bestehende Claude-/Relayverträge bleiben ausgeklammert.
 

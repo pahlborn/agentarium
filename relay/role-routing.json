@@ -173,6 +173,23 @@
       "state": "definition_documented_current_execution_requires_evidence",
       "definition_path": "LOT.md",
       "transport_note": "Started exclusively by Peter. Time-limited monitor maintainer; team processes do not depend on Lot. A PR comment is not authorization or proof of worker start."
+    },
+    "lexa": {
+      "platform": "chatgpt",
+      "technical_id": "edit-with-lexa",
+      "state": "registered",
+      "scope": [
+        "editorial",
+        "localization",
+        "terminology",
+        "user_guides"
+      ],
+      "forbidden": [
+        "code",
+        "merge",
+        "publish",
+        "approve_release"
+      ]
     }
   },
   "routing_rules": [

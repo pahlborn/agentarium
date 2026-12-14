@@ -2205,7 +2205,7 @@
      nicht veralten.
      ==================================================================== */
 
-  var AGENTEN = [{"name": "peter", "farbe": 0.11, "winkel": 180, "nah": 1.28, "rolle": "Auftraggeber", "platt": "mensch", "weise": "kreisen", "kennung": "", "bereich": [], "verbote": [], "auftrag": "Entscheidet. Ohne ihn wird nichts zusammengef\u00fchrt und nichts ver\u00f6ffentlicht."}, {"name": "nova", "farbe": 0.86, "winkel": 22.5, "nah": 1.0, "rolle": "Vision", "platt": "chatgpt", "weise": "erfinden", "kennung": "create-vision-with-nova", "bereich": ["vision", "experience", "vision_drift"], "verbote": ["code", "merge", "publish", "approve_release"], "auftrag": "Erlebnis und Vision entwickeln; eigene Vorschl\u00e4ge und R\u00fcckfragen erw\u00fcnscht."}, {"name": "atlas", "farbe": 0.15, "winkel": 67.5, "nah": 1.0, "rolle": "Orchestrator", "platt": "chatgpt", "weise": "kreisen", "kennung": "operate-as-atlas", "bereich": [], "verbote": [], "auftrag": "Koordiniert, aktiviert und motiviert. Routet Gegenfragen und gibt Antworten zur\u00fcck; offene Kl\u00e4rung wird nicht durch eine erfundene Antwort ersetzt."}, {"name": "cadence", "farbe": 0.6, "winkel": 112.5, "nah": 1.0, "rolle": "Prozess", "platt": "claude", "weise": "ordnen", "kennung": "process-agent", "bereich": ["process_maintenance", "process_improvement"], "verbote": [], "auftrag": "H\u00e4lt den Prozess instand und verbessert ihn; erkennt doppelte Arbeit."}, {"name": "scout", "farbe": 0.41, "winkel": 157.5, "nah": 1.0, "rolle": "Recherche", "platt": "chatgpt", "weise": "holen", "kennung": "build-research-knowledge", "bereich": [], "verbote": [], "auftrag": "Baut Wissen auf. Sortiert Fundst\u00fccke aus und revidiert Regeln an Gegenbeispielen."}, {"name": "forge", "farbe": 0.02, "winkel": 202.5, "nah": 1.0, "rolle": "Entwicklung", "platt": "claude", "weise": "bauen", "kennung": "coding-agent", "bereich": ["implementation"], "verbote": [], "auftrag": "Baut. Meldet technische Abh\u00e4ngigkeiten selbst, statt sie zu umgehen."}, {"name": "sentinel", "farbe": 0.34, "winkel": 247.5, "nah": 1.0, "rolle": "Qualit\u00e4t", "platt": "chatgpt", "weise": "takten", "kennung": "qa-agent-sentinel", "bereich": [], "verbote": [], "auftrag": "Stellt Fehler nach, pr\u00fcft Regressionen und benennt die Grenzen der Pr\u00fcfung."}, {"name": "archibald", "farbe": 0.5, "winkel": 292.5, "nah": 1.0, "rolle": "Spezifikation", "platt": "claude", "weise": "schaerfen", "kennung": "spec-agent", "bereich": ["specification"], "verbote": [], "auftrag": "Macht Anforderungen pr\u00fcfbar und verlangt unterscheidbare Ergebnisse."}, {"name": "argus", "farbe": 0.73, "winkel": 337.5, "nah": 1.0, "rolle": "Review", "platt": "chatgpt", "weise": "pruefen", "kennung": "review-agent-argus", "bereich": [], "verbote": [], "auftrag": "Hinterfragt aktiv, auch scheinbar Harmloses; liefert Gegenbeispiele statt Meinungen."}];
+  var AGENTEN = [{"name": "peter", "farbe": 0.11, "winkel": 180, "nah": 1.28, "rolle": "Auftraggeber", "platt": "mensch", "weise": "kreisen", "kennung": "", "bereich": [], "verbote": [], "auftrag": "Entscheidet. Ohne ihn wird nichts zusammengef\u00fchrt und nichts ver\u00f6ffentlicht."}, {"name": "nova", "farbe": 0.86, "winkel": 22.5, "nah": 1.0, "rolle": "Vision", "platt": "chatgpt", "weise": "erfinden", "kennung": "create-vision-with-nova", "bereich": ["vision", "experience", "vision_drift"], "verbote": ["code", "merge", "publish", "approve_release"], "auftrag": "Erlebnis und Vision entwickeln; eigene Vorschl\u00e4ge und R\u00fcckfragen erw\u00fcnscht."}, {"name": "atlas", "farbe": 0.15, "winkel": 67.5, "nah": 1.0, "rolle": "Orchestrator", "platt": "chatgpt", "weise": "kreisen", "kennung": "operate-as-atlas", "bereich": [], "verbote": [], "auftrag": "Koordiniert, aktiviert und motiviert. Routet Gegenfragen und gibt Antworten zur\u00fcck; offene Kl\u00e4rung wird nicht durch eine erfundene Antwort ersetzt."}, {"name": "cadence", "farbe": 0.6, "winkel": 112.5, "nah": 1.0, "rolle": "Prozess", "platt": "claude", "weise": "ordnen", "kennung": "process-agent", "bereich": ["process_maintenance", "process_improvement"], "verbote": [], "auftrag": "H\u00e4lt den Prozess instand und verbessert ihn; erkennt doppelte Arbeit."}, {"name": "scout", "farbe": 0.41, "winkel": 157.5, "nah": 1.0, "rolle": "Recherche", "platt": "chatgpt", "weise": "holen", "kennung": "build-research-knowledge", "bereich": [], "verbote": [], "auftrag": "Baut Wissen auf. Sortiert Fundst\u00fccke aus und revidiert Regeln an Gegenbeispielen."}, {"name": "forge", "farbe": 0.02, "winkel": 202.5, "nah": 1.0, "rolle": "Entwicklung", "platt": "claude", "weise": "bauen", "kennung": "coding-agent", "bereich": ["implementation"], "verbote": [], "auftrag": "Baut. Meldet technische Abh\u00e4ngigkeiten selbst, statt sie zu umgehen."}, {"name": "sentinel", "farbe": 0.34, "winkel": 247.5, "nah": 1.0, "rolle": "Qualit\u00e4t", "platt": "chatgpt", "weise": "takten", "kennung": "qa-agent-sentinel", "bereich": [], "verbote": [], "auftrag": "Stellt Fehler nach, pr\u00fcft Regressionen und benennt die Grenzen der Pr\u00fcfung."}, {"name": "archibald", "farbe": 0.5, "winkel": 292.5, "nah": 1.0, "rolle": "Spezifikation", "platt": "claude", "weise": "schaerfen", "kennung": "spec-agent", "bereich": ["specification"], "verbote": [], "auftrag": "Macht Anforderungen pr\u00fcfbar und verlangt unterscheidbare Ergebnisse."}, {"name": "argus", "farbe": 0.73, "winkel": 337.5, "nah": 1.0, "rolle": "Review", "platt": "chatgpt", "weise": "pruefen", "kennung": "review-agent-argus", "bereich": [], "verbote": [], "auftrag": "Hinterfragt aktiv, auch scheinbar Harmloses; liefert Gegenbeispiele statt Meinungen."}, {"name": "lexa", "farbe": 0.94, "winkel": 45, "nah": 1.0, "rolle": "Redaktion", "platt": "chatgpt", "weise": "redigieren", "kennung": "edit-with-lexa", "bereich": ["editorial", "localization", "terminology", "user_guides"], "verbote": ["code", "merge", "publish", "approve_release"], "auftrag": "Verfasst Produkttexte, Anleitungen und Meldungen. Pflegt Sprachleitfäden und Glossare. Stimmt Wortwahl und Platz mit Nova ab."}];
   var ARTEN = {"request": {"abgabe": 0.0, "nachhall": 3.8, "gestalt": "sonne", "kraft": 0.95, "tempo": 0.55, "gross": 1.0, "was": "Peter wirft den goldenen Ball an"}, "handoff": {"abgabe": 0.0, "nachhall": 3.2, "gestalt": "sonne", "kraft": 0.72, "tempo": 0.85, "gross": 0.48, "was": "Ein St\u00fcck vom Ball wird abgeworfen"}, "answer": {"abgabe": 0.0, "nachhall": 3.0, "gestalt": "pfeil", "kraft": 0.62, "tempo": 1.2, "was": "Antwort auf eine R\u00fcckfrage"}, "contribution": {"abgabe": 0.0, "nachhall": 3.0, "gestalt": "wurf", "kraft": 0.62, "tempo": 1.0, "was": "Beitrag zur\u00fcckgegeben"}, "proposal": {"abgabe": 0.0, "nachhall": 3.6, "gestalt": "wurf", "kraft": 0.68, "tempo": 1.0, "was": "Vorschlag, noch nicht beschlossen"}, "recommendation": {"abgabe": 0.0, "nachhall": 3.6, "gestalt": "wurf", "kraft": 0.64, "tempo": 1.0, "was": "Empfehlung, noch nicht beschlossen"}, "question": {"abgabe": 0.0, "nachhall": 0.9, "gestalt": "pfeil", "kraft": 0.45, "tempo": 1.5, "was": "R\u00fcckfrage, noch unbeantwortet"}, "objection": {"abgabe": 0.0, "nachhall": 1.1, "gestalt": "gegen", "kraft": 0.85, "tempo": 1.5, "was": "Widerspruch aus dem Review"}, "change_request": {"abgabe": 0.0, "nachhall": 1.1, "gestalt": "gegen", "kraft": 0.7, "tempo": 1.3, "was": "\u00c4nderung verlangt"}, "defect": {"abgabe": 0.0, "nachhall": 0.8, "gestalt": "bersten", "kraft": 0.9, "tempo": 1.8, "was": "Fehler gefunden"}, "open_state": {"abgabe": 0.0, "nachhall": 0.9, "gestalt": "pfeil", "kraft": 0.38, "tempo": 0.6, "was": "etwas bleibt offen"}, "stop": {"abgabe": 0.0, "nachhall": 0.0, "gestalt": "zustand", "kraft": 0.0, "tempo": 1.0, "was": "Ein Stop: der Betroffene kann nicht weiter"}, "resume": {"abgabe": 0.0, "nachhall": 0.0, "gestalt": "zustand", "kraft": 0.0, "tempo": 1.0, "was": "Der Stop ist aufgehoben"}, "artifact": {"abgabe": 4.0, "nachhall": 2.6, "gestalt": "wurf", "kraft": 0.95, "tempo": 0.9, "was": "Ergebnis geliefert: Epics, Stories, Code"}, "decision": {"abgabe": 4.0, "nachhall": 2.6, "gestalt": "wurf", "kraft": 1.0, "tempo": 0.8, "was": "Peter entscheidet"}, "test_result": {"abgabe": 4.0, "nachhall": 2.4, "gestalt": "wurf", "kraft": 0.8, "tempo": 1.1, "was": "Pr\u00fcfung bestanden"}, "review_result": {"abgabe": 4.0, "nachhall": 2.4, "gestalt": "wurf", "kraft": 0.8, "tempo": 1.1, "was": "Review abgeschlossen"}};
   /* Mehrere Stücke auf derselben Bühne. Das war von Anfang an die
      Aufgabe — „je nachdem umschaltbar auf Protokolldaten" —, und es ist
@@ -2222,7 +2222,7 @@
 
      Der Bauzeitpunkt kommt beim Bauen aus der Uhr. Von Hand gepflegte
      Datumsangaben sind nach der zweiten Änderung falsch. */
-  var FASSUNG = '48', GEBAUT = '2026-10-28T14:26Z';
+  var FASSUNG = '49', GEBAUT = '2026-12-12T12:39Z';
 
   /* DIE BETRIEBSART. Sie kommt aus den Daten; fehlt sie, gilt `demo`.
      Alles, was sich zwischen Prototyp und Produktivbetrieb unterscheidet,
@@ -4054,6 +4054,14 @@
         }
       }
 
+      if (A.weise === 'redigieren' && !S.aus) {
+        var radiusText = Math.min(W(), H()) * 0.024;
+        var zeile = (S.t * 1.6) % 3;
+        window.__feld.strang(p[0] + radiusText * (2 * (zeile % 1) - 1),
+          p[1] + radiusText * (Math.floor(zeile) - 1) * 0.45,
+          radiusText * 0.55, 0, 0.28, 0.42, A.farbe, 0);
+      }
+
       /* Cadence ORDNET. Ein völlig gleichmäßiger Ring, ohne Atem und ohne
          Herzschlag — das Metronom im Bild. Die Regelmäßigkeit IST die
          Aussage; alles andere hier atmet. */
@@ -5204,7 +5212,7 @@
            '<td class="gRes">' + ({mensch: 'Mensch', chatgpt: 'ChatGPT',
              claude: 'Claude Code'}[a.platt] || a.platt) + '</td>' +
            '<td class="gDau">' + ({holen: 'holt von außen',
-             erfinden: 'erzeugt aus nichts'}[a.weise] || '') + '</td></tr>';
+             redigieren: 'formuliert und prüft Texte', erfinden: 'erzeugt aus nichts'}[a.weise] || '') + '</td></tr>';
     });
     h += '</table>';
 
@@ -5298,6 +5306,7 @@
       e.className = 'agName' + (a.nah && a.nah > 1.05 ? ' agDraussen' : '');
       e.style.left = p[0] + 'px'; e.style.top = p[1] + 'px';
       e.style.color = hex(a.farbe);
+      e.setAttribute('data-wer', a.name);
       e.textContent = a.name;
       e.__rolle = 0;
       /* Das Schild ins Band klemmen. Peter steht mit 1,28 Radien genau auf
@@ -5311,8 +5320,14 @@
       e.style.pointerEvents = 'auto';
       (function (A, el) {
         var ort = function () { return heimat(A); };
-        el.addEventListener('mouseenter', function () { steckbrief(A, ort()); });
-        el.addEventListener('mouseleave', steckWeg);
+        /* Touch erzeugt teils ein mouseleave nach dem Klick. Nur echte
+           Mauszeiger bedienen den Steckbrief über die Zeigerposition. */
+        el.addEventListener('pointerenter', function (ev) {
+          if (ev.pointerType === 'mouse') steckbrief(A, ort());
+        });
+        el.addEventListener('pointerleave', function (ev) {
+          if (ev.pointerType === 'mouse') steckWeg();
+        });
         el.addEventListener('click', function (ev) {
           ev.stopPropagation();
           if (steckEl.classList.contains('auf') && steckEl.__wer === A.name) steckWeg();
@@ -5603,9 +5618,11 @@
     steckEl.innerHTML = h;
     /* Zur Bildmitte hin öffnen, damit das Blatt nie über den Rand läuft. */
     var links = p0[0] > W() / 2;
-    steckEl.style.left = (links ? (p0[0] - 18) : (p0[0] + 18)) + 'px';
+    var breite = steckEl.offsetWidth;
+    var linksRand = links ? p0[0] - 18 - breite : p0[0] + 18;
+    steckEl.style.left = Math.max(6, Math.min(linksRand, W() - breite - 6)) + 'px';
     steckEl.style.top = p0[1] + 'px';
-    steckEl.style.transform = 'translate(' + (links ? '-100%' : '0') + ',-50%)';
+    steckEl.style.transform = 'translateY(-50%)';
     steckEl.classList.add('auf');
   }
   function steckWeg() { steckEl.classList.remove('auf'); }

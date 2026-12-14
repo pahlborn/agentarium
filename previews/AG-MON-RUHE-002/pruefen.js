@@ -181,7 +181,15 @@ const NACHGEBAUT = ['stroemung', 'schleife', 'sog', 'stoss', 'stimmen', 'strang'
     await o.s.evaluate(() => window.__agRuhe.still());
     await o.s.waitForTimeout(10000);
     for (const art of pult) {
-      const grund = await leuchtend(o.s, rechner);
+      /* 14.12., lokaler Volllauf: Vor pult-strang stand der Grund bei
+         22 474, obwohl `still()` schon galt -- eine Erscheinung, die vor
+         `still()` begonnen hatte, klang noch nach, und der Ausschlag ging
+         darin unter. Darum vor jeder Vorfuehrung warten, bis das Feld
+         wirklich ruhig ist (hoechstens 15 s); der Grund bleibt gemessen. */
+      let grund = await leuchtend(o.s, rechner);
+      for (const tR = Date.now(); grund > 300 && Date.now() - tR < 15000;) {
+        await o.s.waitForTimeout(500); grund = await leuchtend(o.s, rechner);
+      }
       await o.s.evaluate(() => { window.__geistZeiger = 0; window.__t0 = performance.now(); });
       const ok = await o.s.evaluate((a) => !!window.__agRuhe.zeigen(a), art);
       let hoch = 0; const t0 = Date.now();

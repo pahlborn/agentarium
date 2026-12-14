@@ -2,8 +2,14 @@
 'use strict';
 // Native producer preflight. No network, tokens, or invented role observations.
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
-const NATIVE=new Set(['atlas','nova','scout','argus','sentinel']);
+const NATIVE=new Set(['atlas','lexa','nova','scout','argus','sentinel']);
 const REPO='pahlborn/agentarium';
+function activeJournal(root=path.resolve(__dirname,'../..')){
+ const {quellen}=JSON.parse(fs.readFileSync(path.join(root,'journal/quellen.json'),'utf8'));
+ const active=quellen.filter(x=>x.status==='aktiv');
+ if(active.length!==1||active[0]!==quellen.at(-1)||!Number.isSafeInteger(active[0].issue)||active[0].issue<=0)fail('ambiguous journal destination');
+ return active[0].issue;
+}
 function fail(message){throw new Error(message);}
 function object(value,label){if(!value||typeof value!=='object'||Array.isArray(value))fail(label+' must be an object');}
 function canonical(v){if(Array.isArray(v))return '['+v.map(canonical).join(',')+']';if(v&&typeof v==='object')return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canonical(v[k])).join(',')+'}';return JSON.stringify(v);}
@@ -14,7 +20,7 @@ function consumer(root=path.resolve(__dirname,'../..')){
  const roles=html.match(/var AGENTEN = (\[[^\n]+\]);/);
  if(!roles)fail('consumer role source changed');
  const actors=JSON.parse(roles[1]).map(a=>a.name).concat('springer');
- const c={KANN_KOMM:true,KANN_LEBEN:true,AKTEURE:Object.fromEntries(actors.map(a=>[a,1])),
+ const c={URL,location:{href:'https://localhost/pilot/github-live/'},KANN_KOMM:true,KANN_LEBEN:true,AKTEURE:Object.fromEntries(actors.map(a=>[a,1])),
   window:{__agWorkStatus:require(path.join(root,'pilot/github-live/work-status.js'))},
   basisGrenzen:{fremdaussagen:0,selbstannahmen:0,konflikte:0}};
  vm.createContext(c);
@@ -71,7 +77,7 @@ function prepare(input,options={}){
   const time=Date.parse(e.occurred_at);if(time<previousTime)fail('batch event times go backwards');previousTime=time;
   const old=known.get(e.id);
   if(old){if(canonical(old)!==canonical(e))fail('same id has different content: '+e.id);skipped.push(e.id);}
-  else comments.push({repo_full_name:REPO,pr_number:2,comment});
+  else comments.push({repo_full_name:REPO,pr_number:activeJournal(options.root),comment});
  }
  const scope=parsed.filter(x=>key(x.ev));
  if(p==='dispatch'){
