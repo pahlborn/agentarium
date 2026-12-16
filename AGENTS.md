@@ -1,8 +1,8 @@
 # Agentarium working instructions
 
-[Atlas-Entwicklungsleitfaden](https://github.com/pahlborn/agentarium/blob/main/ATLAS-ENTWICKLUNGSLEITFADEN.md) · [ATLAS-EL R02 vom 16.12.2026](https://github.com/pahlborn/agentarium/blob/0dfc67139e541221f3686f68c33b159e82002b89/ATLAS-ENTWICKLUNGSLEITFADEN.md). Verbindlich für **alle bestehenden und künftigen Atlas-Projekte**, auch ohne Registereintrag oder eigenes Repository. Bei jedem Start und jeder Wiederaufnahme die aktuelle Fassung prüfen, im Projekt verankern und den tatsächlichen Zugriff jeder beauftragten Rolle nachweisen. Bei fehlendem Direktzugriff den geprüften Volltext mitgeben.
+[Atlas-Entwicklungsleitfaden](https://github.com/pahlborn/agentarium/blob/main/ATLAS-ENTWICKLUNGSLEITFADEN.md) · [ATLAS-EL R03 vom 16.12.2026](https://github.com/pahlborn/agentarium/blob/26bc7fc687b1be84e3d17f30dbabedfeb1d06713/ATLAS-ENTWICKLUNGSLEITFADEN.md). Verbindlich für **alle bestehenden und künftigen Atlas-Projekte**, auch ohne Registereintrag oder eigenes Repository. Bei jedem Start und jeder Wiederaufnahme die aktuelle Fassung prüfen, im Projekt verankern und den tatsächlichen Zugriff jeder beauftragten Rolle nachweisen. Bei fehlendem Direktzugriff den geprüften Volltext mitgeben.
 
-Der folgende Anhang am Dateiende enthält R02 für den Offline-Zugriff.
+Der folgende Anhang am Dateiende enthält R03 für den Offline-Zugriff.
 
 
 Peter’s decision of 2026-11-16 applies to Atlas and every agent: own the authorized outcome; diagnose problems, pursue safe mitigations and bring missing decisions to the proper owner instead of leaving a bare blocker. Formulate complete bounded tasks and verify actual inputs/execution paths before dispatch. Monetary/turn caps do not define task completion; the former USD5 approval threshold is superseded. Record actual available costs after runs for Cadence; do not invent missing values. Preserve checkpoints and handle real host limits without abandoning work or bypassing permissions. Read `governance/ergebnisverantwortung-und-kosten-2026-11-16.md`; no unlimited retries, substitution authority or runtime limit changes follow from this editorial rule.
@@ -21,12 +21,12 @@ Peter’s latest explicit decision of 2026-11-15 supersedes earlier blanket subs
 
 Bounded substitute profiles: `handoffs/AG-MON-VERTRETUNG-001-vertretungsprofile-v1.md`. The event contract is still the journal; a GitHub URL validates syntax, not its factual stop/checkpoint content.
 
-<!-- ATLAS-EL:R02:BEGIN -->
+<!-- ATLAS-EL:R03:BEGIN -->
 # Atlas-Entwicklungsleitfaden
 
 **Verbindliche Regeln für Produktziele, Entwicklung, Qualitätssicherung und Freigabe**
 
-ATLAS-EL · R02 · 16.12.2026 · Entscheidung von Peter · Pflege durch Atlas · [Aktuelle Fassung](https://github.com/pahlborn/agentarium/blob/main/ATLAS-ENTWICKLUNGSLEITFADEN.md)
+ATLAS-EL · R03 · 16.12.2026 · Entscheidung von Peter · Pflege durch Atlas · [Aktuelle Fassung](https://github.com/pahlborn/agentarium/blob/main/ATLAS-ENTWICKLUNGSLEITFADEN.md)
 
 ## Geltung für alle Atlas-Projekte
 
@@ -42,6 +42,20 @@ Dieser Leitfaden gilt ab sofort für jedes bestehende und künftige Atlas-Projek
 **Vorlage für die Übergabe**
 
 > Projekt und Auftrag … · ATLAS-EL Revision und Commit … · Quelle oder beigefügter Volltext … · Kapitel und Epic … · Zielrevision und Freigabe … · Story und Referenzstand … · Testfälle … · Empfang durch Rolle, gelesene Revision und maßgebliche Vorgabe … · offene Punkte …
+
+## End-to-End-Prozess je Initiative
+
+Jede Initiative (PI) beschreibt, welches Problem für wen gelöst wird und woran der Nutzen erkennbar ist. Mit der ersten Bearbeitung oder Wiederaufnahme dokumentiert der verantwortliche Atlas die Zielrevision, die Quelle der Entscheidung, das Startdatum der Arbeit und den fachlichen Ablauf vom auslösenden Ereignis bis zum beobachtbaren Ergebnis. Ruhende Initiativen erhalten diese Angaben bei Wiederaufnahme. Ab sofort gilt die Regel für alle Atlas-Projekte.
+
+- Für jeden Schritt das verantwortliche Epic, die beteiligte Rolle und die Übergabe zum nächsten Schritt benennen. Übergreifende Abläufe dürfen auf bestehende Epics anderer Initiativen verweisen. Lücken und offene Entscheidungen mit Verantwortlichen ausweisen. Die eindeutige Zuordnung jeder Story und jedes Kapitels bleibt erhalten.
+- Je Ablauf Hilfe, FAQ, Anwenderhandbuch und gegebenenfalls weitere relevante Referenzen mit Abschnitt und Fassung abgleichen. Abweichungen mit Verantwortlichen und Folgeschritt vermerken. Fehlt eine passende Referenz, den Grund benennen. Vorhandene Themen weiterführen, Doppelungen vermeiden.
+- Den gesamten Ablauf über die Epic-Grenzen hinweg prüfen. Für jeden Ablauf mindestens einen Normalfall und einen Fehler- oder Ausnahmefall mit Ausgangsdaten, Schritten, Testumgebung, erwarteter Wirkung und Prüfnachweis festhalten. Bei nur einem Epic den gesamten Ablauf innerhalb dieses Epics prüfen. Die Abnahme der Initiative setzt den belegten Gesamtablauf voraus. Offene Abweichungen bleiben sichtbar.
+
+## Verantwortung vor Entwurf und Abnahme
+
+Jeder Auftrag benennt vor dem ersten Entwurf die verantwortliche Fachrolle. Atlas koordiniert, klärt den Auftrag und prüft das Ergebnis. Die beauftragten Fachrollen erarbeiten die Konzeption von Anfang an, insbesondere Nova für Gestaltung und Nutzerführung sowie LEXA für Sprache, Hilfe und Handbuch. Auch bei reinen Dokumentations- und Testarbeiten hält Atlas vor Vergabe knapp fest, welches Ziel gilt und warum der Beitrag dazu passt oder zunächst ins Backlog gehört.
+
+Vor jeder Vorlage an Peter dokumentiert Atlas am tatsächlich vorgelegten Stand Zielprüfung, Fachautorschaft, Prüfung der Abnahmekriterien, erforderliche unabhängige Rückgaben und Status der Nacharbeit. Fehlende Prüfungen bleiben offen. Beim nächsten regulären Cadence-Review nach fünf abgeschlossenen Aufgaben diese fünf Nachweise und etwaige nötige Erinnerungen prüfen.
 
 ## Struktur jetzt, Ziele bei Bearbeitung
 
@@ -69,8 +83,10 @@ Echten Empfang, Lauf, Bericht, Entscheidung, Verantwortlichen und spätere Wirks
 
 ## Änderungshistorie
 
+- **R03 · 16.12.2026 · Atlas nach Peters Entscheidung.** End-to-End-Verantwortung je Initiative, Fachautorschaft und Zielprüfung für jede Auftragsart. [Vorgänger R02](https://github.com/pahlborn/agentarium/blob/0dfc67139e541221f3686f68c33b159e82002b89/ATLAS-ENTWICKLUNGSLEITFADEN.md). Keine neuen Zugriffsrechte.
+
 - **R02 · 16.12.2026 · Atlas auf Weisung von Peter.** Zentraler Einstieg und verbindlicher Zugangsnachweis für alle Atlas-Projekte. Die fachlichen Vorgaben aus R01 bleiben erhalten. Ergänzt die Anwendung von Rulebook 1.4 §§ 1, 3, 5–8 und Process 1.4 §5. Bestehende Berechtigungen bleiben unverändert.
 - **[R01 · 16.12.2026 · ursprüngliche Entscheidung](https://github.com/pahlborn/agentarium/blob/c9e47ecbafe42f3b0a1303dd598bcb05cc05b2e8/governance/atlas-zielbindung-2026-12-16-r01.md)** · Zielbindung, Nachweise, Versionierung und Einbeziehung von Cadence.
 
 Bei jeder Fortschreibung die feste Adresse erhalten, Revision erhöhen, Vorgänger dauerhaft verlinken, Anlass und Auswirkungen dokumentieren und alle mitgelieferten Fassungen abgleichen.
-<!-- ATLAS-EL:R02:END -->
+<!-- ATLAS-EL:R03:END -->
