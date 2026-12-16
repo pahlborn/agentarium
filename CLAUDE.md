@@ -1,6 +1,6 @@
 # Absprachen für Claude-Sitzungen in diesem Repository
 
-[Atlas-Entwicklungsleitfaden](https://github.com/pahlborn/agentarium/blob/main/ATLAS-ENTWICKLUNGSLEITFADEN.md) · [ATLAS-EL R02 vom 16.12.2026](https://github.com/pahlborn/agentarium/blob/0dfc67139e541221f3686f68c33b159e82002b89/ATLAS-ENTWICKLUNGSLEITFADEN.md). Verbindlich für **alle bestehenden und künftigen Atlas-Projekte**, auch ohne Registereintrag oder eigenes Repository. Bei jedem Start und jeder Wiederaufnahme die aktuelle Fassung prüfen, im Projekt verankern und den tatsächlichen Zugriff jeder beauftragten Rolle nachweisen. Bei fehlendem Direktzugriff den geprüften Volltext mitgeben.
+[Atlas-Entwicklungsleitfaden](https://github.com/pahlborn/agentarium/blob/main/ATLAS-ENTWICKLUNGSLEITFADEN.md) · [ATLAS-EL R03 vom 16.12.2026](https://github.com/pahlborn/agentarium/blob/26bc7fc687b1be84e3d17f30dbabedfeb1d06713/ATLAS-ENTWICKLUNGSLEITFADEN.md). Verbindlich für **alle bestehenden und künftigen Atlas-Projekte**, auch ohne Registereintrag oder eigenes Repository. Bei jedem Start und jeder Wiederaufnahme die aktuelle Fassung prüfen, im Projekt verankern und den tatsächlichen Zugriff jeder beauftragten Rolle nachweisen. Bei fehlendem Direktzugriff den geprüften Volltext mitgeben.
 
 
 Gilt für jede Claude-Sitzung hier: Forge, Archibald, Cadence und Lot. Bewusst kurz, weil diese Datei bei jedem Lauf automatisch mitgeladen wird. Die tatsächliche Ladung im Relay wird bei der Übernahme geprüft.
