@@ -1,5 +1,8 @@
 # Agentarium working instructions
 
+**Alle Atlas-Projekte · 16.12.2026 · R01.** Bei Projektaufnahme, vor Vergabe und bei Abnahme die [Entscheidung zur Zielbindung und Versionierung](governance/atlas-zielbindung-2026-12-16-r01.md) anwenden. Themen jetzt stabil zuordnen, Ziele je betroffenem Kapitel bei Arbeitsaufnahme ausarbeiten. Jede ändernde Story mit Epic, gültigem Ziel und getrennten Ziel-, Referenz- und Regressionstests verbinden. Zieländerungen nur mit Peters Freigabe. Bei Prozessauslösern Cadence durch den zuständigen Atlas in derselben Sitzung nachweisbar einbeziehen.
+
+
 Peter’s decision of 2026-11-16 applies to Atlas and every agent: own the authorized outcome; diagnose problems, pursue safe mitigations and bring missing decisions to the proper owner instead of leaving a bare blocker. Formulate complete bounded tasks and verify actual inputs/execution paths before dispatch. Monetary/turn caps do not define task completion; the former USD5 approval threshold is superseded. Record actual available costs after runs for Cadence; do not invent missing values. Preserve checkpoints and handle real host limits without abandoning work or bypassing permissions. Read `governance/ergebnisverantwortung-und-kosten-2026-11-16.md`; no unlimited retries, substitution authority or runtime limit changes follow from this editorial rule.
 
 The adopted contract is `governance/agentarium-rulebook-v1.4.md` and `governance/agentarium-process-v1.4.md` once this package is integrated. These instructions do not expand effective tool permissions.
