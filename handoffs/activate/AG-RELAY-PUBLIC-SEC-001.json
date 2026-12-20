@@ -1,0 +1,41 @@
+{
+  "schema": "agentarium.relay-activation.v3",
+  "task_id": "AG-GOV-001-05",
+  "authorized": true,
+  "source_commit": "0d02c6d49a510ce340425dc0f513aafd6c22ce23",
+  "role": "process-agent",
+  "request": "handoffs/AG-GOV-001-05.json",
+  "handback": "handoffs/AG-GOV-001-05-handback.md",
+  "model": "opus",
+  "max_turns": 8,
+  "max_budget_usd": 3,
+  "contract": {
+    "schema": "agentarium.project-packet.v1",
+    "repository": "pahlborn/agentarium",
+    "project_id": "agentarium",
+    "target_commit": "6b321cdfbfd12bd53513593101fe8397f84bbdff",
+    "mode": "analysis",
+    "read_files": [
+      {
+        "path": "README.md",
+        "git_blob": "7fbbea5d9707e2f8f359266b8a371198ea6fd7ad",
+        "sha256": "bb20c52572f84fc6130e3ef05399e1f060d51c29f250340474f9fde57638095a"
+      }
+    ],
+    "edit_paths": [],
+    "create_paths": [],
+    "synthetic_files": [],
+    "identity": {
+      "schema": "agentarium.relay-runtime-identity.v1",
+      "project_id": "agentarium",
+      "run_id": "AG-GOV-001",
+      "task_id": "AG-GOV-001-05",
+      "parent_id": "AG-GOV-001",
+      "subject_role": "cadence"
+    },
+    "max_seconds": 360,
+    "test_profile": "none",
+    "artifact_publication": "host-approved-exact-paths",
+    "journal_delivery": "archive"
+  }
+}
