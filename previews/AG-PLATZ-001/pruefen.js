@@ -131,7 +131,8 @@ const TYPEN = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
       e => e.map(x => x.getAttribute('data-wer')).sort());
     zeile('als draußen gezeichnet', draussen.join(',') || '(keine)', 'lot,peter');
     const anzahl = await s.$$eval('.agName', e => e.length);
-    zeile('Namen im Feld', anzahl, 10);
+    /* Elf seit AG-LEXA-001 (#152): lexa hat einen eigenen Platz bei 45°. */
+    zeile('Namen im Feld', anzahl, 11);
     const knopfVor = await s.$eval('#agPlatz', e => e.hidden);
     zeile('Knopf „Plätze zurück" verborgen', knopfVor, true);
 

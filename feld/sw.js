@@ -1,4 +1,4 @@
-/* Der Arbeiter. Fassung 48.
+/* Der Arbeiter. Fassung 49.
 
    Zwei Dinge sind hier mit Absicht so und nicht anders:
 
@@ -22,7 +22,7 @@
    zu Ende laufen duerfen.
 */
 const EIGEN = 'agentarium-feld-v';
-const VORRAT = EIGEN + '48';
+const VORRAT = EIGEN + '49';
 const STUECKE = ['./', 'index.html', 'manifest.webmanifest',
                  'icon-120.png', 'icon-152.png', 'icon-180.png',
                  'icon-192.png', 'icon-512.png'];

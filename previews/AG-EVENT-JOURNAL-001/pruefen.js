@@ -164,9 +164,10 @@ function koerper(f) {
      zeigen, der ihn gebaut hat, und Weg A war fuer ihn verschlossen. Peter
      hat am 23.10. aufgenommen; geprueft wird deshalb die GANZE Liste, denn
      ein stiller Verlust eines anderen Namens waere dieselbe Sperre fuer
-     den Betroffenen. */
+     den Betroffenen. Am 12.12. kam `lexa` dazu (AG-LEXA-001, #152): Ohne
+     sie wies Fassung 110 alle LEXA-Meldungen in #147 ab. */
   zeile('Akteure (die Liste des Adapters)', z.akteure.join(','),
-        'archibald,argus,atlas,cadence,forge,lot,nova,peter,scout,sentinel,springer');
+        'archibald,argus,atlas,cadence,forge,lexa,lot,nova,peter,scout,sentinel,springer');
 
   /* ===== SCHRITT 2b: WAS BEIM VERBINDEN SCHON OFFEN WAR =====
      Eine Historie mit drei Aufgaben, die sich unterscheiden MUESSEN:
